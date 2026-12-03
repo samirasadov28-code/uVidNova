@@ -678,6 +678,16 @@ body.asset-page .asset-main {
   margin-top: 0.1rem;
 }
 .disclaimer-inline-dismiss:hover { background: #f0d080; }
+.cost-benchmark-note {
+  font-size: 0.75rem;
+  color: var(--colour-text-muted);
+  line-height: 1.5;
+  border-left: 3px solid var(--colour-border);
+  padding: 0.3rem 0.6rem;
+  margin: 0.5rem 0 0.75rem;
+  word-break: break-word;
+}
+.cost-benchmark-note strong { color: var(--colour-text); }
 .cost-path-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
 .cost-card {
   border: 1px solid var(--colour-border);

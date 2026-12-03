@@ -226,6 +226,7 @@ function renderCostPaths(a) {
         All amounts in USD millions.
         <button class="disclaimer-inline-dismiss" onclick="this.closest('#costDisclaimer').remove()" aria-label="Dismiss">Understood</button>
       </div>
+      ${a.cost_benchmark ? `<p class="cost-benchmark-note"><strong>Cost basis:</strong> ${escHtml(a.cost_benchmark)}</p>` : ''}
       <div class="cost-path-grid">
         ${paths.map(path => {
           const t = cp?.[path];
