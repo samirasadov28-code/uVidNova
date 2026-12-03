@@ -25,13 +25,13 @@
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine Humanitarian Situation Report — April 2022 Donetsk",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-humanitarian-situation-report-april-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Donetsk Oblast Education Infrastructure Damage — 2022",
-        "url": "https://kse.ua/wp-content/uploads/2022/09/KSE_Donetsk_Education_Damage_2022.pdf",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -61,19 +61,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 14,
-      "central_usd_m": 24,
-      "high_usd_m": 35
+      "low_usd_m": 16.9,
+      "central_usd_m": 29.1,
+      "high_usd_m": 42.3
     },
     "code_compliant": {
-      "low_usd_m": 16,
-      "central_usd_m": 29,
-      "high_usd_m": 43
+      "low_usd_m": 19.4,
+      "central_usd_m": 35.1,
+      "high_usd_m": 52.1
     },
     "build_back_better": {
-      "low_usd_m": 18,
-      "central_usd_m": 36,
-      "high_usd_m": 54,
+      "low_usd_m": 21.8,
+      "central_usd_m": 43.5,
+      "high_usd_m": 65.3,
       "tech_overlays": [
         "passive_house_standard",
         "microgrid",
@@ -184,6 +184,7 @@
     "artillery_strike",
     "severe"
   ],
-  "last_reviewed": "2026-05-19",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

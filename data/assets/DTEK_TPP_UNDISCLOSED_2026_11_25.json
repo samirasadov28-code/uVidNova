@@ -1,0 +1,78 @@
+{
+  "asset_id": "DTEK_TPP_UNDISCLOSED_2026_11_25",
+  "reporting_status": "not_yet_assessed",
+  "name": {
+    "en": "DTEK Thermal Power Plant (Location Undisclosed) — November 2026 Strike",
+    "uk": "ТЕС ДТЕК (місцезнаходження не розкрито) — удар листопад 2026"
+  },
+  "location": {
+    "lat": 48.4,
+    "lon": 34.9,
+    "oblast": "Undisclosed",
+    "raion": null,
+    "settlement": "Undisclosed",
+    "address_en": "Location withheld by DTEK for operational security"
+  },
+  "asset_type": "energy.thermal_power_plant",
+  "sector": "energy_and_power",
+  "damage": {
+    "incident_date": "2026-11-25",
+    "incident_type": "missile_strike",
+    "destruction_level": "severe",
+    "re_damage_count": 0,
+    "verified_by": [
+      "DTEK_PRESS",
+      "PRESS"
+    ],
+    "evidence_sources": [
+      {
+        "title": "US News / Reuters: Russian attack damages Ukraine's energy and gas sites, cuts power in five regions (25 Nov 2026)",
+        "url": "https://www.usnews.com/news/world/articles/2026-11-25/russian-attack-damages-ukraines-energy-and-gas-sites-cuts-power-in-five-regions",
+        "source_code": "PRESS"
+      },
+      {
+        "title": "QNCNews: Russian strikes halt generation at DTEK plant and set gas production site ablaze in Ukraine (25 Nov 2026)",
+        "url": "https://qncnews.com/2026/11/26/russian-strikes-halt-generation-at-dtek-plant-and-set-gas-production-site-ablaze-in-ukraine/",
+        "source_code": "PRESS"
+      }
+    ]
+  },
+  "wartime_status": {
+    "lifecycle": "documented",
+    "rebuildability": "rebuildable",
+    "de_risking": [
+      "MIGA_WAR",
+      "UKEF"
+    ],
+    "sovereign_risk_band": "elevated"
+  },
+  "physical_specs": {
+    "installed_capacity_mw": {
+      "value": null,
+      "unit": "MW",
+      "source": "pending_data",
+      "ref": "Plant identity and capacity not publicly disclosed by DTEK"
+    }
+  },
+  "cost_paths": {
+    "not_yet_assessed": true,
+    "note": "Cost assessment pending. Plant location and identity have not been publicly disclosed. DTEK confirmed equipment sustained severe damage and generation was halted."
+  },
+  "financing_structures": {},
+  "donor_pathway": {
+    "united24_url": null,
+    "mriya_url": null,
+    "vetted_ngos": []
+  },
+  "tags": [
+    "energy",
+    "thermal_power",
+    "dtek",
+    "not_yet_assessed",
+    "november_2026",
+    "escalation_2026"
+  ],
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "Not yet assessed. Source: DTEK press release and credible news reporting, 25 Nov 2026."
+}

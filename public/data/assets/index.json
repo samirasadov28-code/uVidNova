@@ -21,9 +21,9 @@
       "destruction_level": "destroyed",
       "re_damage_count": 3,
       "verified_by": [
-        "UA_GOV",
-        "BELLINGCAT",
-        "KSE"
+        "KSE",
+        "PRESS",
+        "UA_GOV"
       ],
       "evidence_sources": [
         {
@@ -63,19 +63,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 502.9,
-        "central_usd_m": 1271.1,
-        "high_usd_m": 2039.3
+        "low_usd_m": 620.6,
+        "central_usd_m": 1568.5,
+        "high_usd_m": 2516.5
       },
       "code_compliant": {
-        "low_usd_m": 578.8,
-        "central_usd_m": 1563.2,
-        "high_usd_m": 2548.6
+        "low_usd_m": 714.2,
+        "central_usd_m": 1929.0,
+        "high_usd_m": 3145.0
       },
       "build_back_better": {
-        "low_usd_m": 653.7,
-        "central_usd_m": 1958.0,
-        "high_usd_m": 3262.3
+        "low_usd_m": 806.7,
+        "central_usd_m": 2416.2,
+        "high_usd_m": 4025.7
       }
     },
     "financing_structures": {
@@ -180,9 +180,9 @@
       "strategic",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ANTONOV_AN225_2022_02_27",
@@ -206,9 +206,10 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
+        "KSE",
+        "PRESS",
         "UA_GOV",
-        "BELLINGCAT",
-        "KSE"
+        "UNOSAT"
       ],
       "evidence_sources": [
         {
@@ -264,19 +265,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 311.4,
-        "central_usd_m": 652.7,
-        "high_usd_m": 995.1
+        "low_usd_m": 384.3,
+        "central_usd_m": 805.4,
+        "high_usd_m": 1228.0
       },
       "code_compliant": {
-        "low_usd_m": 357.4,
-        "central_usd_m": 800.3,
-        "high_usd_m": 1243.3
+        "low_usd_m": 441.0,
+        "central_usd_m": 987.6,
+        "high_usd_m": 1534.2
       },
       "build_back_better": {
-        "low_usd_m": 404.4,
-        "central_usd_m": 998.3,
-        "high_usd_m": 1592.1,
+        "low_usd_m": 499.0,
+        "central_usd_m": 1231.9,
+        "high_usd_m": 1964.7,
         "tech_overlays": [
           "hydrogen_propulsion_readiness",
           "advanced_avionics",
@@ -387,9 +388,9 @@
       "industrial_heritage",
       "unique_asset"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "AVDIIVKA_COKE_PLANT_2022_02_24",
@@ -412,10 +413,7 @@
       "incident_type": "artillery_shelling",
       "destruction_level": "destroyed",
       "re_damage_count": 3,
-      "verified_by": [
-        "KSE",
-        "BELLINGCAT"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "KSE Russia Will Pay — Avdiivka Coke Plant",
@@ -447,19 +445,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 886.6,
-        "central_usd_m": 1952.0,
-        "high_usd_m": 3017.4
+        "low_usd_m": 882.2,
+        "central_usd_m": 1942.2,
+        "high_usd_m": 3002.3
       },
       "code_compliant": {
-        "low_usd_m": 1020.2,
-        "central_usd_m": 2396.2,
-        "high_usd_m": 3772.2
+        "low_usd_m": 1015.1,
+        "central_usd_m": 2384.2,
+        "high_usd_m": 3753.3
       },
       "build_back_better": {
-        "low_usd_m": 1152.9,
-        "central_usd_m": 2990.1,
-        "high_usd_m": 4828.2
+        "low_usd_m": 1147.1,
+        "central_usd_m": 2975.1,
+        "high_usd_m": 4804.1
       }
     },
     "financing_structures": {
@@ -574,9 +572,9 @@
       "avdiivka",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "AVDIIVKA_RESIDENTIAL_2023_10_01",
@@ -601,8 +599,7 @@
       "re_damage_count": 2,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -642,19 +639,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 187.1,
-        "central_usd_m": 344.7,
-        "high_usd_m": 501.4
+        "low_usd_m": 200.0,
+        "central_usd_m": 368.5,
+        "high_usd_m": 536.0
       },
       "code_compliant": {
-        "low_usd_m": 214.6,
-        "central_usd_m": 421.0,
-        "high_usd_m": 627.5
+        "low_usd_m": 229.4,
+        "central_usd_m": 450.0,
+        "high_usd_m": 670.8
       },
       "build_back_better": {
-        "low_usd_m": 243.1,
-        "central_usd_m": 522.7,
-        "high_usd_m": 803.4,
+        "low_usd_m": 259.9,
+        "central_usd_m": 558.8,
+        "high_usd_m": 858.8,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -763,9 +760,9 @@
       "re_damaged",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "AZOVSTAL_STEEL_2022_03_01",
@@ -788,10 +785,7 @@
       "incident_type": "artillery_shelling",
       "destruction_level": "destroyed",
       "re_damage_count": 0,
-      "verified_by": [
-        "KSE",
-        "BELLINGCAT"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "KSE Russia Will Pay — Azovstal industrial damage",
@@ -829,19 +823,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 3342.1,
-        "central_usd_m": 7001.4,
-        "high_usd_m": 10659.8
+        "low_usd_m": 3325.4,
+        "central_usd_m": 6966.4,
+        "high_usd_m": 10606.5
       },
       "code_compliant": {
-        "low_usd_m": 3842.8,
-        "central_usd_m": 8584.5,
-        "high_usd_m": 13325.2
+        "low_usd_m": 3823.6,
+        "central_usd_m": 8541.6,
+        "high_usd_m": 13258.6
       },
       "build_back_better": {
-        "low_usd_m": 4344.5,
-        "central_usd_m": 10700.2,
-        "high_usd_m": 17056.0
+        "low_usd_m": 4322.8,
+        "central_usd_m": 10646.7,
+        "high_usd_m": 16970.7
       }
     },
     "financing_structures": {
@@ -956,9 +950,9 @@
       "mariupol",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "BAKHMUT_WATER_SANITATION_2022_08_01",
@@ -981,10 +975,7 @@
       "incident_type": "artillery_shelling",
       "destruction_level": "destroyed",
       "re_damage_count": 0,
-      "verified_by": [
-        "KSE",
-        "BELLINGCAT"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "KSE Russia Will Pay — Bakhmut damage assessment",
@@ -1016,19 +1007,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 86.3,
-        "central_usd_m": 201.6,
-        "high_usd_m": 318.1
+        "low_usd_m": 134.1,
+        "central_usd_m": 313.3,
+        "high_usd_m": 494.3
       },
       "code_compliant": {
-        "low_usd_m": 99.2,
-        "central_usd_m": 248.0,
-        "high_usd_m": 396.8
+        "low_usd_m": 154.2,
+        "central_usd_m": 385.4,
+        "high_usd_m": 616.6
       },
       "build_back_better": {
-        "low_usd_m": 112.1,
-        "central_usd_m": 310.5,
-        "high_usd_m": 507.8
+        "low_usd_m": 174.2,
+        "central_usd_m": 482.5,
+        "high_usd_m": 789.1
       }
     },
     "financing_structures": {
@@ -1132,9 +1123,9 @@
       "artillery_strike",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "BORODYANKA_RESIDENTIAL_2022_03_27",
@@ -1159,9 +1150,9 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
         "UA_GOV",
-        "BELLINGCAT"
+        "UNOSAT",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -1206,19 +1197,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 94.6,
-        "central_usd_m": 168.8,
-        "high_usd_m": 243.1
+        "low_usd_m": 101.1,
+        "central_usd_m": 180.4,
+        "high_usd_m": 259.9
       },
       "code_compliant": {
-        "low_usd_m": 108.8,
-        "central_usd_m": 206.4,
-        "high_usd_m": 304.1
+        "low_usd_m": 116.3,
+        "central_usd_m": 220.6,
+        "high_usd_m": 325.1
       },
       "build_back_better": {
-        "low_usd_m": 123.1,
-        "central_usd_m": 256.3,
-        "high_usd_m": 389.5
+        "low_usd_m": 131.6,
+        "central_usd_m": 274.0,
+        "high_usd_m": 416.4
       }
     },
     "financing_structures": {
@@ -1303,7 +1294,7 @@
       "applies": true,
       "commissioning_year": 2028,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.25,
       "rationale": "District-scale housing; rental revenue insufficient at wartime income levels; Trust bridges debt-service gap",
       "supportable_debt_usd_m": 50.4,
@@ -1321,9 +1312,9 @@
       "liberated",
       "large_scale"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "BUCHA_RESIDENTIAL_2022_03_05",
@@ -1347,10 +1338,10 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
+        "HRW",
         "KSE",
-        "UN_OCHA",
         "UA_GOV",
-        "BELLINGCAT"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -1395,19 +1386,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 174.9,
-        "central_usd_m": 361.0,
-        "high_usd_m": 548.1
+        "low_usd_m": 187.0,
+        "central_usd_m": 385.9,
+        "high_usd_m": 585.9
       },
       "code_compliant": {
-        "low_usd_m": 201.4,
-        "central_usd_m": 443.4,
-        "high_usd_m": 685.4
+        "low_usd_m": 215.3,
+        "central_usd_m": 474.0,
+        "high_usd_m": 732.7
       },
       "build_back_better": {
-        "low_usd_m": 227.8,
-        "central_usd_m": 552.2,
-        "high_usd_m": 876.6
+        "low_usd_m": 243.5,
+        "central_usd_m": 590.3,
+        "high_usd_m": 937.1
       }
     },
     "financing_structures": {
@@ -1492,7 +1483,7 @@
       "applies": true,
       "commissioning_year": 2028,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.25,
       "rationale": "District-scale housing; rental revenue insufficient at wartime income levels; Trust bridges debt-service gap",
       "supportable_debt_usd_m": 108.6,
@@ -1510,9 +1501,9 @@
       "liberated",
       "war_crime_documented"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHASIV_YAR_DISTRICT_HOSPITAL_2023_07_09",
@@ -1577,19 +1568,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 15.1,
-        "central_usd_m": 27.0,
-        "high_usd_m": 38.8
+        "low_usd_m": 16.9,
+        "central_usd_m": 30.3,
+        "high_usd_m": 43.5
       },
       "code_compliant": {
-        "low_usd_m": 17.3,
-        "central_usd_m": 33.4,
-        "high_usd_m": 48.5
+        "low_usd_m": 19.4,
+        "central_usd_m": 37.5,
+        "high_usd_m": 54.4
       },
       "build_back_better": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 41.0,
-        "high_usd_m": 62.5,
+        "low_usd_m": 21.8,
+        "central_usd_m": 46.0,
+        "high_usd_m": 70.1,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -1680,7 +1671,7 @@
       "applies": true,
       "commissioning_year": 2031,
       "construction_period_years": 2,
-      "coupon_pct": 6,
+      "coupon_pct": 6.0,
       "dscr": 1.1,
       "rationale": "Frontline-adjacent district hospital; reconstruction deeply contingent on stabilisation; limited debt-service capacity",
       "supportable_debt_usd_m": 8,
@@ -1700,9 +1691,9 @@
       "destroyed",
       "frontline_adjacent"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHASIV_YAR_RESIDENTIAL_2023_07_01",
@@ -1767,19 +1758,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 170.8,
-        "central_usd_m": 335.6,
-        "high_usd_m": 500.3
+        "low_usd_m": 182.6,
+        "central_usd_m": 358.8,
+        "high_usd_m": 534.8
       },
       "code_compliant": {
-        "low_usd_m": 196.3,
-        "central_usd_m": 409.8,
-        "high_usd_m": 625.4
+        "low_usd_m": 209.8,
+        "central_usd_m": 438.1,
+        "high_usd_m": 668.6
       },
       "build_back_better": {
-        "low_usd_m": 221.7,
-        "central_usd_m": 503.4,
-        "high_usd_m": 785.1,
+        "low_usd_m": 237.0,
+        "central_usd_m": 538.1,
+        "high_usd_m": 839.3,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -1890,9 +1881,9 @@
       "destroyed",
       "frontline_adjacent"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_NORTH_RESIDENTIAL_2022_03_09",
@@ -1917,8 +1908,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -1958,19 +1949,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 231.9,
-        "central_usd_m": 492.2,
-        "high_usd_m": 751.5
+        "low_usd_m": 247.9,
+        "central_usd_m": 526.2,
+        "high_usd_m": 803.4
       },
       "code_compliant": {
-        "low_usd_m": 266.4,
-        "central_usd_m": 603.1,
-        "high_usd_m": 939.7
+        "low_usd_m": 284.8,
+        "central_usd_m": 644.7,
+        "high_usd_m": 1004.5
       },
       "build_back_better": {
-        "low_usd_m": 302.0,
-        "central_usd_m": 752.5,
-        "high_usd_m": 1202.0
+        "low_usd_m": 322.8,
+        "central_usd_m": 804.4,
+        "high_usd_m": 1284.9
       }
     },
     "financing_structures": {
@@ -2072,9 +2063,9 @@
       "aerial_bomb",
       "liberated"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_POWER_SUBSTATION_2022_03_03",
@@ -2098,8 +2089,7 @@
       "destruction_level": "moderate",
       "re_damage_count": 0,
       "verified_by": [
-        "KSE",
-        "UN_OCHA",
+        "IEA",
         "UA_GOV"
       ],
       "evidence_sources": [
@@ -2135,19 +2125,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 8.4,
-        "central_usd_m": 25.2,
-        "high_usd_m": 42.0
+        "low_usd_m": 11.2,
+        "central_usd_m": 33.6,
+        "high_usd_m": 55.9
       },
       "code_compliant": {
-        "low_usd_m": 9.8,
-        "central_usd_m": 30.8,
-        "high_usd_m": 53.2
+        "low_usd_m": 13.1,
+        "central_usd_m": 41.0,
+        "high_usd_m": 70.9
       },
       "build_back_better": {
-        "low_usd_m": 11.2,
-        "central_usd_m": 39.2,
-        "high_usd_m": 68.6,
+        "low_usd_m": 14.9,
+        "central_usd_m": 52.2,
+        "high_usd_m": 91.4,
         "tech_overlays": [
           "smart_grid_automation",
           "digital_relay_protection"
@@ -2263,9 +2253,9 @@
       "grid_critical",
       "ukrenergo"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_REGIONAL_LIBRARY_2022_03_03",
@@ -2289,8 +2279,7 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
-        "KSE",
-        "BELLINGCAT"
+        "KSE"
       ],
       "evidence_sources": [
         {
@@ -2324,19 +2313,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 7.5,
-        "central_usd_m": 17.3,
-        "high_usd_m": 25.9
+        "low_usd_m": 8.4,
+        "central_usd_m": 19.4,
+        "high_usd_m": 29.1
       },
       "code_compliant": {
-        "low_usd_m": 8.6,
-        "central_usd_m": 20.5,
-        "high_usd_m": 32.3
+        "low_usd_m": 9.6,
+        "central_usd_m": 23.0,
+        "high_usd_m": 36.2
       },
       "build_back_better": {
-        "low_usd_m": 9.7,
-        "central_usd_m": 25.9,
-        "high_usd_m": 42.0
+        "low_usd_m": 10.9,
+        "central_usd_m": 29.1,
+        "high_usd_m": 47.1
       }
     },
     "financing_structures": {
@@ -2429,9 +2418,9 @@
       "library",
       "air_strike"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_RESIDENTIAL_2022_03_10",
@@ -2455,10 +2444,9 @@
       "destruction_level": "moderate",
       "re_damage_count": 0,
       "verified_by": [
+        "HRW",
         "KSE",
-        "UN_OCHA",
-        "UA_GOV",
-        "BELLINGCAT"
+        "UA_GOV"
       ],
       "evidence_sources": [
         {
@@ -2498,19 +2486,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 112.9,
-        "central_usd_m": 293.9,
-        "high_usd_m": 474.9
+        "low_usd_m": 120.7,
+        "central_usd_m": 314.2,
+        "high_usd_m": 507.7
       },
       "code_compliant": {
-        "low_usd_m": 130.2,
-        "central_usd_m": 362.0,
-        "high_usd_m": 592.9
+        "low_usd_m": 139.2,
+        "central_usd_m": 387.0,
+        "high_usd_m": 633.8
       },
       "build_back_better": {
-        "low_usd_m": 147.5,
-        "central_usd_m": 453.6,
-        "high_usd_m": 759.7,
+        "low_usd_m": 157.7,
+        "central_usd_m": 484.9,
+        "high_usd_m": 812.1,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -2619,9 +2607,9 @@
       "large_scale",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_SCHOOL_18_2022_03_03",
@@ -2645,9 +2633,9 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
+        "KSE",
         "UA_GOV",
-        "KSE"
+        "UNICEF"
       ],
       "evidence_sources": [
         {
@@ -2687,19 +2675,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 4.3,
-        "central_usd_m": 9.7,
-        "high_usd_m": 15.1
+        "low_usd_m": 4.8,
+        "central_usd_m": 10.9,
+        "high_usd_m": 16.9
       },
       "code_compliant": {
-        "low_usd_m": 5.4,
-        "central_usd_m": 11.9,
-        "high_usd_m": 18.3
+        "low_usd_m": 6.1,
+        "central_usd_m": 13.4,
+        "high_usd_m": 20.5
       },
       "build_back_better": {
-        "low_usd_m": 5.4,
-        "central_usd_m": 15.1,
-        "high_usd_m": 23.7
+        "low_usd_m": 6.1,
+        "central_usd_m": 16.9,
+        "high_usd_m": 26.6
       }
     },
     "financing_structures": {
@@ -2802,9 +2790,9 @@
       "chernihiv",
       "shelling"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "DNIPRO_AMUR_NIZHNODNIPROVSKYI_BRIDGE_2024_07_08",
@@ -2829,8 +2817,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -2871,19 +2859,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 44.9,
-        "central_usd_m": 77.0,
-        "high_usd_m": 109.1
+        "low_usd_m": 55.4,
+        "central_usd_m": 95.0,
+        "high_usd_m": 134.6
       },
       "code_compliant": {
-        "low_usd_m": 51.4,
-        "central_usd_m": 94.2,
-        "high_usd_m": 137.0
+        "low_usd_m": 63.4,
+        "central_usd_m": 116.2,
+        "high_usd_m": 169.1
       },
       "build_back_better": {
-        "low_usd_m": 57.8,
-        "central_usd_m": 115.6,
-        "high_usd_m": 173.3,
+        "low_usd_m": 71.3,
+        "central_usd_m": 142.7,
+        "high_usd_m": 213.9,
         "tech_overlays": [
           "seismic_resilience",
           "smart_monitoring",
@@ -2977,7 +2965,7 @@
       "applies": true,
       "commissioning_year": 2027,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.2,
       "rationale": "Urban bridge; no direct toll revenue; availability payment from Dnipro City budget",
       "supportable_debt_usd_m": 32,
@@ -2995,9 +2983,9 @@
       "missile_strike",
       "moderate"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "DNIPRO_OKHMATDYT_CHILDREN_2024_04_08",
@@ -3021,6 +3009,7 @@
       "destruction_level": "moderate",
       "re_damage_count": 1,
       "verified_by": [
+        "PRESS",
         "UA_GOV",
         "UN_OCHA"
       ],
@@ -3063,19 +3052,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 27.0,
-        "central_usd_m": 56.1,
-        "high_usd_m": 85.2
+        "low_usd_m": 30.3,
+        "central_usd_m": 62.9,
+        "high_usd_m": 95.6
       },
       "code_compliant": {
-        "low_usd_m": 31.3,
-        "central_usd_m": 69.0,
-        "high_usd_m": 106.7
+        "low_usd_m": 35.1,
+        "central_usd_m": 77.4,
+        "high_usd_m": 119.7
       },
       "build_back_better": {
-        "low_usd_m": 34.5,
-        "central_usd_m": 86.3,
-        "high_usd_m": 136.9
+        "low_usd_m": 38.7,
+        "central_usd_m": 96.8,
+        "high_usd_m": 153.6
       }
     },
     "financing_structures": {
@@ -3179,9 +3168,9 @@
       "missile_strike",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "DNIPRO_RESIDENTIAL_2023_01_14",
@@ -3205,9 +3194,9 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
-        "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "PRESS",
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -3247,19 +3236,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 23.4,
-        "central_usd_m": 50.8,
-        "high_usd_m": 78.3
+        "low_usd_m": 25.0,
+        "central_usd_m": 54.3,
+        "high_usd_m": 83.7
       },
       "code_compliant": {
-        "low_usd_m": 27.5,
-        "central_usd_m": 62.0,
-        "high_usd_m": 97.6
+        "low_usd_m": 29.4,
+        "central_usd_m": 66.3,
+        "high_usd_m": 104.3
       },
       "build_back_better": {
-        "low_usd_m": 30.5,
-        "central_usd_m": 77.3,
-        "high_usd_m": 125.1,
+        "low_usd_m": 32.6,
+        "central_usd_m": 82.6,
+        "high_usd_m": 133.7,
         "tech_overlays": [
           "passive_house_standard",
           "energy_efficiency_envelope"
@@ -3366,9 +3355,87 @@
       "apartment_blocks",
       "single_building"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+  },
+  {
+    "asset_id": "DTEK_TPP_UNDISCLOSED_2026_11_25",
+    "reporting_status": "not_yet_assessed",
+    "name": {
+      "en": "DTEK Thermal Power Plant (Location Undisclosed) — November 2026 Strike",
+      "uk": "ТЕС ДТЕК (місцезнаходження не розкрито) — удар листопад 2026"
+    },
+    "location": {
+      "lat": 48.4,
+      "lon": 34.9,
+      "oblast": "Undisclosed",
+      "raion": null,
+      "settlement": "Undisclosed",
+      "address_en": "Location withheld by DTEK for operational security"
+    },
+    "asset_type": "energy.thermal_power_plant",
+    "sector": "energy_and_power",
+    "damage": {
+      "incident_date": "2026-11-25",
+      "incident_type": "missile_strike",
+      "destruction_level": "severe",
+      "re_damage_count": 0,
+      "verified_by": [
+        "DTEK_PRESS",
+        "PRESS"
+      ],
+      "evidence_sources": [
+        {
+          "title": "US News / Reuters: Russian attack damages Ukraine's energy and gas sites, cuts power in five regions (25 Nov 2026)",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-25/russian-attack-damages-ukraines-energy-and-gas-sites-cuts-power-in-five-regions",
+          "source_code": "PRESS"
+        },
+        {
+          "title": "QNCNews: Russian strikes halt generation at DTEK plant and set gas production site ablaze in Ukraine (25 Nov 2026)",
+          "url": "https://qncnews.com/2026/11/26/russian-strikes-halt-generation-at-dtek-plant-and-set-gas-production-site-ablaze-in-ukraine/",
+          "source_code": "PRESS"
+        }
+      ]
+    },
+    "wartime_status": {
+      "lifecycle": "documented",
+      "rebuildability": "rebuildable",
+      "de_risking": [
+        "MIGA_WAR",
+        "UKEF"
+      ],
+      "sovereign_risk_band": "elevated"
+    },
+    "physical_specs": {
+      "installed_capacity_mw": {
+        "value": null,
+        "unit": "MW",
+        "source": "pending_data",
+        "ref": "Plant identity and capacity not publicly disclosed by DTEK"
+      }
+    },
+    "cost_paths": {
+      "not_yet_assessed": true,
+      "note": "Cost assessment pending. Plant location and identity have not been publicly disclosed. DTEK confirmed equipment sustained severe damage and generation was halted."
+    },
+    "financing_structures": {},
+    "donor_pathway": {
+      "united24_url": null,
+      "mriya_url": null,
+      "vetted_ngos": []
+    },
+    "tags": [
+      "energy",
+      "thermal_power",
+      "dtek",
+      "not_yet_assessed",
+      "november_2026",
+      "escalation_2026"
+    ],
+    "last_reviewed": "2026-12-03",
+    "version": "1.0.0",
+    "cost_benchmark": "Not yet assessed. Source: DTEK press release and credible news reporting, 25 Nov 2026."
   },
   {
     "asset_id": "HOSTOMEL_AIRPORT_2022_02_24",
@@ -3392,9 +3459,9 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UA_GOV",
         "KSE",
-        "BELLINGCAT"
+        "UA_GOV",
+        "UNOSAT"
       ],
       "evidence_sources": [
         {
@@ -3441,19 +3508,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 18.2,
-        "central_usd_m": 37.4,
-        "high_usd_m": 56.7
+        "low_usd_m": 22.5,
+        "central_usd_m": 46.2,
+        "high_usd_m": 70.0
       },
       "code_compliant": {
-        "low_usd_m": 20.3,
-        "central_usd_m": 46.0,
-        "high_usd_m": 70.6
+        "low_usd_m": 25.1,
+        "central_usd_m": 56.8,
+        "high_usd_m": 87.1
       },
       "build_back_better": {
-        "low_usd_m": 23.5,
-        "central_usd_m": 56.7,
-        "high_usd_m": 90.9
+        "low_usd_m": 29.0,
+        "central_usd_m": 70.0,
+        "high_usd_m": 112.2
       }
     },
     "financing_structures": {
@@ -3569,9 +3636,94 @@
       "ground_combat",
       "strategic"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+  },
+  {
+    "asset_id": "HV_SUBSTATIONS_6REGIONS_2026_11_30",
+    "reporting_status": "not_yet_assessed",
+    "name": {
+      "en": "High-Voltage Substations — Six Regions, 30 November 2026 Strike",
+      "uk": "Високовольтні підстанції — шість областей, удар 30 листопада 2026"
+    },
+    "location": {
+      "lat": 49.0,
+      "lon": 32.0,
+      "oblast": "Multiple",
+      "raion": null,
+      "settlement": "Multiple (Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne, Sumy oblasts)",
+      "address_en": "Six substations across Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy oblasts (specific locations not disclosed)"
+    },
+    "asset_type": "energy.transmission_substation",
+    "sector": "energy_and_power",
+    "damage": {
+      "incident_date": "2026-11-30",
+      "incident_type": "missile_strike",
+      "destruction_level": "moderate",
+      "re_damage_count": 0,
+      "verified_by": [
+        "UA_GOV",
+        "PRESS"
+      ],
+      "evidence_sources": [
+        {
+          "title": "LB.ua: Russia strikes energy infrastructure in multiple regions (30 Nov 2026)",
+          "url": "https://en.lb.ua/news/2026/11/30/52146_russia_strikes_energy.html",
+          "source_code": "PRESS"
+        },
+        {
+          "title": "Yahoo News / Reuters: Russia hits energy sites in six regions (30 Nov 2026)",
+          "url": "https://www.yahoo.com/news/world/articles/russia-hits-energy-sites-six-131957733.html",
+          "source_code": "PRESS"
+        }
+      ]
+    },
+    "wartime_status": {
+      "lifecycle": "documented",
+      "rebuildability": "rebuildable",
+      "de_risking": [
+        "MIGA_WAR",
+        "EU_FACILITY_FIRST_LOSS"
+      ],
+      "sovereign_risk_band": "elevated"
+    },
+    "physical_specs": {
+      "substation_count": {
+        "value": 6,
+        "unit": "units",
+        "source": "extracted_from_source",
+        "ref": "PM Koretskyi Telegram, 30 Nov 2026: six major high-voltage substations targeted; outages confirmed in up to nine regions"
+      }
+    },
+    "cost_paths": {
+      "not_yet_assessed": true,
+      "note": "Cost assessment pending. Six separate high-voltage substations in six different oblasts. Individual substation identities not publicly disclosed. External power to Zaporizhzhia NPP cut (17th time in 2026). PM Koretskyi confirmed damage in 12 regions total."
+    },
+    "financing_structures": {},
+    "donor_pathway": {
+      "united24_url": null,
+      "mriya_url": null,
+      "vetted_ngos": []
+    },
+    "tags": [
+      "energy",
+      "substation",
+      "transmission",
+      "dnipropetrovsk",
+      "zhytomyr",
+      "kirovohrad",
+      "mykolaiv",
+      "rivne",
+      "sumy",
+      "not_yet_assessed",
+      "november_2026",
+      "escalation_2026",
+      "zaporizhzhia_npp"
+    ],
+    "last_reviewed": "2026-12-03",
+    "version": "1.0.0",
+    "cost_benchmark": "Not yet assessed. Source: PM Koretskyi Telegram and credible news reporting, 30 Nov 2026."
   },
   {
     "asset_id": "ILLICH_STEEL_MARIUPOL_2022_03_01",
@@ -3594,10 +3746,7 @@
       "incident_type": "artillery_shelling",
       "destruction_level": "destroyed",
       "re_damage_count": 0,
-      "verified_by": [
-        "KSE",
-        "BELLINGCAT"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "KSE Russia Will Pay — Illich industrial damage",
@@ -3629,19 +3778,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 2159.1,
-        "central_usd_m": 4523.3,
-        "high_usd_m": 6888.5
+        "low_usd_m": 2148.3,
+        "central_usd_m": 4500.7,
+        "high_usd_m": 6854.1
       },
       "code_compliant": {
-        "low_usd_m": 2482.8,
-        "central_usd_m": 5546.4,
-        "high_usd_m": 8609.9
+        "low_usd_m": 2470.4,
+        "central_usd_m": 5518.7,
+        "high_usd_m": 8566.9
       },
       "build_back_better": {
-        "low_usd_m": 2807.5,
-        "central_usd_m": 6913.9,
-        "high_usd_m": 11021.2
+        "low_usd_m": 2793.5,
+        "central_usd_m": 6879.3,
+        "high_usd_m": 10966.1
       }
     },
     "financing_structures": {
@@ -3756,9 +3905,9 @@
       "mariupol",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "INHULETS_MYKOLAIV_WATER_2022_03_01",
@@ -3781,10 +3930,7 @@
       "incident_type": "ground_combat",
       "destruction_level": "severe",
       "re_damage_count": 2,
-      "verified_by": [
-        "KSE",
-        "UN_OCHA"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "KSE Ukraine damage assessment — Mykolaiv water crisis",
@@ -3818,19 +3964,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 209.2,
-        "central_usd_m": 568.2,
-        "high_usd_m": 927.2
+        "low_usd_m": 325.1,
+        "central_usd_m": 883.0,
+        "high_usd_m": 1440.9
       },
       "code_compliant": {
-        "low_usd_m": 240.4,
-        "central_usd_m": 699.7,
-        "high_usd_m": 1159.1
+        "low_usd_m": 373.6,
+        "central_usd_m": 1087.3,
+        "high_usd_m": 1801.2
       },
       "build_back_better": {
-        "low_usd_m": 272.8,
-        "central_usd_m": 877.6,
-        "high_usd_m": 1483.6
+        "low_usd_m": 423.9,
+        "central_usd_m": 1363.8,
+        "high_usd_m": 2305.5
       }
     },
     "financing_structures": {
@@ -3933,9 +4079,9 @@
       "ground_combat",
       "infrastructure"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "IRPIN_RESIDENTIAL_2022_02_27",
@@ -3960,8 +4106,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -4001,19 +4147,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 140.3,
-        "central_usd_m": 288.8,
-        "high_usd_m": 438.3
+        "low_usd_m": 150.0,
+        "central_usd_m": 308.7,
+        "high_usd_m": 468.5
       },
       "code_compliant": {
-        "low_usd_m": 160.7,
-        "central_usd_m": 354.9,
-        "high_usd_m": 548.1
+        "low_usd_m": 171.8,
+        "central_usd_m": 379.4,
+        "high_usd_m": 585.9
       },
       "build_back_better": {
-        "low_usd_m": 182.0,
-        "central_usd_m": 441.4,
-        "high_usd_m": 701.7
+        "low_usd_m": 194.6,
+        "central_usd_m": 471.9,
+        "high_usd_m": 750.1
       }
     },
     "financing_structures": {
@@ -4098,7 +4244,7 @@
       "applies": true,
       "commissioning_year": 2028,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.25,
       "rationale": "District-scale housing; rental revenue insufficient at wartime income levels; Trust bridges debt-service gap",
       "supportable_debt_usd_m": 86.8,
@@ -4115,9 +4261,9 @@
       "ground_combat",
       "liberated"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "IZMAIL_GRAIN_TERMINAL_2023_07_26",
@@ -4141,9 +4287,9 @@
       "destruction_level": "moderate",
       "re_damage_count": 2,
       "verified_by": [
-        "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "PRESS",
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -4178,18 +4324,18 @@
     "cost_paths": {
       "baseline": {
         "low_usd_m": 7.5,
-        "central_usd_m": 23.6,
-        "high_usd_m": 38.7
+        "central_usd_m": 23.5,
+        "high_usd_m": 38.5
       },
       "code_compliant": {
         "low_usd_m": 8.5,
-        "central_usd_m": 28.3,
-        "high_usd_m": 49.1
+        "central_usd_m": 28.2,
+        "high_usd_m": 48.9
       },
       "build_back_better": {
         "low_usd_m": 9.4,
-        "central_usd_m": 35.8,
-        "high_usd_m": 62.3,
+        "central_usd_m": 35.6,
+        "high_usd_m": 62.0,
         "tech_overlays": [
           "automated_handling",
           "dust_suppression",
@@ -4300,9 +4446,9 @@
       "re_damaged",
       "food_security"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "IZMAIL_SUVOROV_MUSEUM_2024_07_14",
@@ -4327,8 +4473,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -4368,19 +4514,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 5.4,
-        "central_usd_m": 9.7,
-        "high_usd_m": 14.0
+        "low_usd_m": 6.1,
+        "central_usd_m": 10.9,
+        "high_usd_m": 15.7
       },
       "code_compliant": {
-        "low_usd_m": 6.5,
-        "central_usd_m": 11.9,
-        "high_usd_m": 17.3
+        "low_usd_m": 7.3,
+        "central_usd_m": 13.4,
+        "high_usd_m": 19.4
       },
       "build_back_better": {
-        "low_usd_m": 8.6,
-        "central_usd_m": 16.2,
-        "high_usd_m": 23.7,
+        "low_usd_m": 9.6,
+        "central_usd_m": 18.2,
+        "high_usd_m": 26.6,
         "tech_overlays": [
           "heritage_conservation_premium",
           "digital_twin_documentation",
@@ -4489,9 +4635,9 @@
       "drone_strike",
       "moderate"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "IZYUM_DISTRICT_HOSPITAL_2022_04_01",
@@ -4515,9 +4661,9 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
+        "KSE",
         "UA_GOV",
-        "UN_OCHA",
-        "KSE"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -4557,19 +4703,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 18.3,
-        "central_usd_m": 39.9,
-        "high_usd_m": 60.4
+        "low_usd_m": 20.5,
+        "central_usd_m": 44.8,
+        "high_usd_m": 67.8
       },
       "code_compliant": {
-        "low_usd_m": 20.5,
-        "central_usd_m": 48.5,
-        "high_usd_m": 75.5
+        "low_usd_m": 23.0,
+        "central_usd_m": 54.4,
+        "high_usd_m": 84.7
       },
       "build_back_better": {
-        "low_usd_m": 23.7,
-        "central_usd_m": 60.4,
-        "high_usd_m": 97.0
+        "low_usd_m": 26.6,
+        "central_usd_m": 67.8,
+        "high_usd_m": 108.8
       }
     },
     "financing_structures": {
@@ -4674,9 +4820,9 @@
       "shelling",
       "liberated"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KAKHOVKA_HPP_2023_06_06",
@@ -4700,9 +4846,9 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
         "KSE",
-        "BELLINGCAT"
+        "PRESS",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -4759,19 +4905,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 734.6,
-        "central_usd_m": 1444.0,
-        "high_usd_m": 2151.9
+        "low_usd_m": 978.5,
+        "central_usd_m": 1923.4,
+        "high_usd_m": 2866.3
       },
       "code_compliant": {
-        "low_usd_m": 845.1,
-        "central_usd_m": 1767.2,
-        "high_usd_m": 2689.2
+        "low_usd_m": 1125.7,
+        "central_usd_m": 2353.9,
+        "high_usd_m": 3582.0
       },
       "build_back_better": {
-        "low_usd_m": 955.6,
-        "central_usd_m": 2199.5,
-        "high_usd_m": 3443.4,
+        "low_usd_m": 1272.9,
+        "central_usd_m": 2929.7,
+        "high_usd_m": 4586.6,
         "tech_overlays": [
           "run_of_river_redesign",
           "fish_passage",
@@ -4893,9 +5039,9 @@
       "occupied",
       "catastrophic"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KARAZIN_KHARKIV_UNIVERSITY_2022_03_01",
@@ -4920,8 +5066,8 @@
       "re_damage_count": 4,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -4961,19 +5107,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 92.7,
-        "central_usd_m": 227.5,
-        "high_usd_m": 361.2
+        "low_usd_m": 104.0,
+        "central_usd_m": 255.3,
+        "high_usd_m": 405.3
       },
       "code_compliant": {
-        "low_usd_m": 106.7,
-        "central_usd_m": 279.3,
-        "high_usd_m": 451.8
+        "low_usd_m": 119.7,
+        "central_usd_m": 313.4,
+        "high_usd_m": 506.9
       },
       "build_back_better": {
-        "low_usd_m": 119.7,
-        "central_usd_m": 349.3,
-        "high_usd_m": 579.0
+        "low_usd_m": 134.3,
+        "central_usd_m": 391.9,
+        "high_usd_m": 649.6
       }
     },
     "financing_structures": {
@@ -5078,9 +5224,9 @@
       "heritage",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_CHP_2022_03_24",
@@ -5104,8 +5250,8 @@
       "destruction_level": "severe",
       "re_damage_count": 4,
       "verified_by": [
-        "UA_GOV",
         "KSE",
+        "UA_GOV",
         "UN_OCHA"
       ],
       "evidence_sources": [
@@ -5140,19 +5286,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 239.3,
-        "central_usd_m": 503.7,
-        "high_usd_m": 768.1
+        "low_usd_m": 318.7,
+        "central_usd_m": 670.9,
+        "high_usd_m": 1023.1
       },
       "code_compliant": {
-        "low_usd_m": 275.6,
-        "central_usd_m": 618.4,
-        "high_usd_m": 959.8
+        "low_usd_m": 367.1,
+        "central_usd_m": 823.7,
+        "high_usd_m": 1278.5
       },
       "build_back_better": {
-        "low_usd_m": 312.0,
-        "central_usd_m": 770.9,
-        "high_usd_m": 1228.5
+        "low_usd_m": 415.6,
+        "central_usd_m": 1026.8,
+        "high_usd_m": 1636.4
       }
     },
     "financing_structures": {
@@ -5269,9 +5415,9 @@
       "re_damaged",
       "municipal"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_HISTORICAL_CENTRE_2022_03_01",
@@ -5296,8 +5442,8 @@
       "re_damage_count": 4,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UNESCO",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -5343,19 +5489,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 198.4,
-        "central_usd_m": 373.1,
-        "high_usd_m": 547.7
+        "low_usd_m": 222.6,
+        "central_usd_m": 418.6,
+        "high_usd_m": 614.5
       },
       "code_compliant": {
-        "low_usd_m": 228.6,
-        "central_usd_m": 447.4,
-        "high_usd_m": 684.7
+        "low_usd_m": 256.5,
+        "central_usd_m": 502.0,
+        "high_usd_m": 768.2
       },
       "build_back_better": {
-        "low_usd_m": 297.6,
-        "central_usd_m": 597.3,
-        "high_usd_m": 985.5,
+        "low_usd_m": 333.9,
+        "central_usd_m": 670.2,
+        "high_usd_m": 1105.7,
         "tech_overlays": [
           "heritage_conservation_premium",
           "digital_twin_documentation",
@@ -5467,9 +5613,9 @@
       "heritage_cluster",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_INDUSTRIAL_DISTRICT_RESIDENTIAL_2022_04_01",
@@ -5535,19 +5681,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 198.3,
-        "central_usd_m": 347.8,
-        "high_usd_m": 498.3
+        "low_usd_m": 212.0,
+        "central_usd_m": 371.8,
+        "high_usd_m": 532.7
       },
       "code_compliant": {
-        "low_usd_m": 227.8,
-        "central_usd_m": 425.1,
-        "high_usd_m": 622.4
+        "low_usd_m": 243.5,
+        "central_usd_m": 454.4,
+        "high_usd_m": 665.3
       },
       "build_back_better": {
-        "low_usd_m": 257.3,
-        "central_usd_m": 521.7,
-        "high_usd_m": 786.1,
+        "low_usd_m": 275.1,
+        "central_usd_m": 557.7,
+        "high_usd_m": 840.3,
         "tech_overlays": [
           "passive_house_standard",
           "district_heat_metering",
@@ -5658,9 +5804,9 @@
       "severe",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_METRO_2022_03_01",
@@ -5684,8 +5830,8 @@
       "destruction_level": "moderate",
       "re_damage_count": 5,
       "verified_by": [
-        "UA_GOV",
         "KSE",
+        "UA_GOV",
         "UN_OCHA"
       ],
       "evidence_sources": [
@@ -5727,19 +5873,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 24.6,
-        "central_usd_m": 113.4,
-        "high_usd_m": 201.2
+        "low_usd_m": 30.4,
+        "central_usd_m": 139.9,
+        "high_usd_m": 248.3
       },
       "code_compliant": {
-        "low_usd_m": 27.8,
-        "central_usd_m": 140.2,
-        "high_usd_m": 252.5
+        "low_usd_m": 34.3,
+        "central_usd_m": 173.0,
+        "high_usd_m": 311.6
       },
       "build_back_better": {
-        "low_usd_m": 32.1,
-        "central_usd_m": 177.6,
-        "high_usd_m": 323.1
+        "low_usd_m": 39.6,
+        "central_usd_m": 219.2,
+        "high_usd_m": 398.7
       }
     },
     "financing_structures": {
@@ -5844,9 +5990,9 @@
       "re_damaged",
       "civilian_shelter"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_METRO_LINE1_2022_04_01",
@@ -5871,8 +6017,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UA_GOV",
-        "UN_OCHA"
+        "PRESS",
+        "UA_GOV"
       ],
       "evidence_sources": [
         {
@@ -5913,19 +6059,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 10.7,
-        "central_usd_m": 51.4,
-        "high_usd_m": 90.9
+        "low_usd_m": 13.2,
+        "central_usd_m": 63.4,
+        "high_usd_m": 112.2
       },
       "code_compliant": {
-        "low_usd_m": 12.8,
-        "central_usd_m": 63.1,
-        "high_usd_m": 114.5
+        "low_usd_m": 15.8,
+        "central_usd_m": 77.9,
+        "high_usd_m": 141.3
       },
       "build_back_better": {
-        "low_usd_m": 13.9,
-        "central_usd_m": 80.2,
-        "high_usd_m": 146.6,
+        "low_usd_m": 17.2,
+        "central_usd_m": 99.0,
+        "high_usd_m": 180.9,
         "tech_overlays": [
           "etcs_signalling",
           "smart_station_systems",
@@ -6037,9 +6183,9 @@
       "shelling",
       "under_reconstruction"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_NATIONAL_AEROSPACE_UNIVERSITY_2022_03_01",
@@ -6064,8 +6210,8 @@
       "re_damage_count": 2,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -6106,19 +6252,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 73.3,
-        "central_usd_m": 129.4,
-        "high_usd_m": 186.5
+        "low_usd_m": 82.2,
+        "central_usd_m": 145.2,
+        "high_usd_m": 209.3
       },
       "code_compliant": {
-        "low_usd_m": 84.1,
-        "central_usd_m": 157.4,
-        "high_usd_m": 232.9
+        "low_usd_m": 94.4,
+        "central_usd_m": 176.6,
+        "high_usd_m": 261.3
       },
       "build_back_better": {
-        "low_usd_m": 94.9,
-        "central_usd_m": 195.2,
-        "high_usd_m": 295.4,
+        "low_usd_m": 106.5,
+        "central_usd_m": 219.0,
+        "high_usd_m": 331.4,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -6229,9 +6375,9 @@
       "severe",
       "aerospace"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_OBLAST_ADMIN_2022_03_01",
@@ -6255,8 +6401,7 @@
       "destruction_level": "severe",
       "re_damage_count": 1,
       "verified_by": [
-        "KSE",
-        "BELLINGCAT"
+        "KSE"
       ],
       "evidence_sources": [
         {
@@ -6290,19 +6435,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 43.1,
-        "central_usd_m": 90.6,
-        "high_usd_m": 138.0
+        "low_usd_m": 48.4,
+        "central_usd_m": 101.7,
+        "high_usd_m": 154.8
       },
       "code_compliant": {
-        "low_usd_m": 49.6,
-        "central_usd_m": 111.1,
-        "high_usd_m": 172.5
+        "low_usd_m": 55.7,
+        "central_usd_m": 124.7,
+        "high_usd_m": 193.5
       },
       "build_back_better": {
-        "low_usd_m": 56.1,
-        "central_usd_m": 138.0,
-        "high_usd_m": 221.0
+        "low_usd_m": 62.9,
+        "central_usd_m": 154.8,
+        "high_usd_m": 248.0
       }
     },
     "financing_structures": {
@@ -6381,7 +6526,7 @@
       "coupon_pct": 4.5,
       "dscr": 1.2,
       "rationale": "Public administration; no revenue; Trust enables capital-market financing of civic rebuilding",
-      "supportable_debt_usd_m": 23,
+      "supportable_debt_usd_m": 23.0,
       "tenor_years": 20
     },
     "donor_pathway": {
@@ -6395,9 +6540,9 @@
       "government",
       "missile_strike"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_POLYTECHNIC_INSTITUTE_2022_02_28",
@@ -6421,8 +6566,8 @@
       "destruction_level": "moderate",
       "re_damage_count": 6,
       "verified_by": [
-        "UN_OCHA",
         "KSE",
+        "PRESS",
         "UA_GOV"
       ],
       "evidence_sources": [
@@ -6457,19 +6602,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 154.2,
-        "central_usd_m": 378.4,
-        "high_usd_m": 602.7
+        "low_usd_m": 173.0,
+        "central_usd_m": 424.6,
+        "high_usd_m": 676.2
       },
       "code_compliant": {
-        "low_usd_m": 176.8,
-        "central_usd_m": 465.8,
-        "high_usd_m": 753.7
+        "low_usd_m": 198.4,
+        "central_usd_m": 522.6,
+        "high_usd_m": 845.7
       },
       "build_back_better": {
-        "low_usd_m": 200.5,
-        "central_usd_m": 582.2,
-        "high_usd_m": 965.0
+        "low_usd_m": 225.0,
+        "central_usd_m": 653.2,
+        "high_usd_m": 1082.7
       }
     },
     "financing_structures": {
@@ -6574,9 +6719,9 @@
       "re_damaged",
       "technical"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_REGIONAL_CHILDRENS_HOSPITAL_2022_03_06",
@@ -6600,9 +6745,9 @@
       "destruction_level": "moderate",
       "re_damage_count": 3,
       "verified_by": [
-        "UN_OCHA",
+        "KSE",
         "UA_GOV",
-        "KSE"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -6643,19 +6788,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 35.6,
-        "central_usd_m": 76.6,
-        "high_usd_m": 117.5
+        "low_usd_m": 39.9,
+        "central_usd_m": 85.9,
+        "high_usd_m": 131.8
       },
       "code_compliant": {
-        "low_usd_m": 41.0,
-        "central_usd_m": 94.9,
-        "high_usd_m": 147.7
+        "low_usd_m": 46.0,
+        "central_usd_m": 106.5,
+        "high_usd_m": 165.7
       },
       "build_back_better": {
-        "low_usd_m": 46.4,
-        "central_usd_m": 117.5,
-        "high_usd_m": 188.7
+        "low_usd_m": 52.1,
+        "central_usd_m": 131.8,
+        "high_usd_m": 211.7
       }
     },
     "financing_structures": {
@@ -6759,9 +6904,9 @@
       "shelling",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_REGIONAL_HOSPITAL_2022_03_01",
@@ -6786,8 +6931,7 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_MoH"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -6827,19 +6971,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 72.2,
-        "central_usd_m": 166.0,
-        "high_usd_m": 260.9
+        "low_usd_m": 81.0,
+        "central_usd_m": 186.3,
+        "high_usd_m": 292.7
       },
       "code_compliant": {
-        "low_usd_m": 83.0,
-        "central_usd_m": 203.8,
-        "high_usd_m": 325.6
+        "low_usd_m": 93.1,
+        "central_usd_m": 228.7,
+        "high_usd_m": 365.3
       },
       "build_back_better": {
-        "low_usd_m": 93.8,
-        "central_usd_m": 255.5,
-        "high_usd_m": 417.3,
+        "low_usd_m": 105.2,
+        "central_usd_m": 286.7,
+        "high_usd_m": 468.2,
         "tech_overlays": [
           "microgrid",
           "telemedicine",
@@ -6947,9 +7091,9 @@
       "kharkiv_oblast",
       "shelling"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_SALTIVKA_PHASE2_2022_09_01",
@@ -6974,8 +7118,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -7016,19 +7160,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 220.7,
-        "central_usd_m": 568.5,
-        "high_usd_m": 915.3
+        "low_usd_m": 235.9,
+        "central_usd_m": 607.7,
+        "high_usd_m": 978.5
       },
       "code_compliant": {
-        "low_usd_m": 254.2,
-        "central_usd_m": 699.7,
-        "high_usd_m": 1144.1
+        "low_usd_m": 271.7,
+        "central_usd_m": 748.0,
+        "high_usd_m": 1223.0
       },
       "build_back_better": {
-        "low_usd_m": 286.8,
-        "central_usd_m": 875.6,
-        "high_usd_m": 1465.4,
+        "low_usd_m": 306.6,
+        "central_usd_m": 936.0,
+        "high_usd_m": 1566.5,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -7139,9 +7283,9 @@
       "apartment_blocks",
       "saltivka_adjacent"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_ANTONIVSKYI_RAILWAY_BRIDGE_2022_08_27",
@@ -7166,8 +7310,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "PRESS",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -7213,19 +7357,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 72.8,
-        "central_usd_m": 129.5,
-        "high_usd_m": 186.2
+        "low_usd_m": 89.8,
+        "central_usd_m": 159.8,
+        "high_usd_m": 229.8
       },
       "code_compliant": {
-        "low_usd_m": 83.5,
-        "central_usd_m": 158.4,
-        "high_usd_m": 232.2
+        "low_usd_m": 103.0,
+        "central_usd_m": 195.5,
+        "high_usd_m": 286.5
       },
       "build_back_better": {
-        "low_usd_m": 94.2,
-        "central_usd_m": 193.7,
-        "high_usd_m": 293.2,
+        "low_usd_m": 116.2,
+        "central_usd_m": 239.0,
+        "high_usd_m": 361.8,
         "tech_overlays": [
           "seismic_resilience",
           "smart_monitoring",
@@ -7318,7 +7462,7 @@
       "applies": true,
       "commissioning_year": 2028,
       "construction_period_years": 3,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.2,
       "rationale": "Railway bridge; freight revenue via Ukrzaliznytsia supports partial debt service post-reconstruction",
       "supportable_debt_usd_m": 52,
@@ -7336,9 +7480,9 @@
       "precision_strike",
       "destroyed"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_CENTRAL_RESIDENTIAL_2022_11_11",
@@ -7363,8 +7507,8 @@
       "re_damage_count": 3,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -7405,19 +7549,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 391.5,
-        "central_usd_m": 843.1,
-        "high_usd_m": 1294.6
+        "low_usd_m": 418.5,
+        "central_usd_m": 901.3,
+        "high_usd_m": 1383.9
       },
       "code_compliant": {
-        "low_usd_m": 450.5,
-        "central_usd_m": 1034.2,
-        "high_usd_m": 1618.0
+        "low_usd_m": 481.6,
+        "central_usd_m": 1105.6,
+        "high_usd_m": 1729.6
       },
       "build_back_better": {
-        "low_usd_m": 509.5,
-        "central_usd_m": 1289.5,
-        "high_usd_m": 2070.5,
+        "low_usd_m": 544.7,
+        "central_usd_m": 1378.5,
+        "high_usd_m": 2213.4,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -7527,9 +7671,9 @@
       "re_damaged",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_OLESHKY_WATER_PLANT_2022_11_01",
@@ -7553,9 +7697,8 @@
       "destruction_level": "moderate",
       "re_damage_count": 0,
       "verified_by": [
-        "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -7590,19 +7733,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 53.9,
-        "central_usd_m": 187.6,
-        "high_usd_m": 321.3
+        "low_usd_m": 83.8,
+        "central_usd_m": 291.5,
+        "high_usd_m": 499.3
       },
       "code_compliant": {
-        "low_usd_m": 61.5,
-        "central_usd_m": 231.8,
-        "high_usd_m": 401.1
+        "low_usd_m": 95.6,
+        "central_usd_m": 360.2,
+        "high_usd_m": 623.3
       },
       "build_back_better": {
-        "low_usd_m": 70.1,
-        "central_usd_m": 291.1,
-        "high_usd_m": 513.2,
+        "low_usd_m": 108.9,
+        "central_usd_m": 452.4,
+        "high_usd_m": 797.5,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -7712,9 +7855,9 @@
       "liberated",
       "multiple"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_POST_KAKHOVKA_WATER_2023_06_06",
@@ -7737,10 +7880,7 @@
       "incident_type": "sabotage",
       "destruction_level": "severe",
       "re_damage_count": 0,
-      "verified_by": [
-        "KSE",
-        "UN_OCHA"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "UN OCHA Ukraine Flash Update #49 — Kakhovka dam collapse",
@@ -7773,19 +7913,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 207.0,
-        "central_usd_m": 574.7,
-        "high_usd_m": 941.3
+        "low_usd_m": 321.7,
+        "central_usd_m": 893.1,
+        "high_usd_m": 1462.8
       },
       "code_compliant": {
-        "low_usd_m": 238.3,
-        "central_usd_m": 707.3,
-        "high_usd_m": 1176.3
+        "low_usd_m": 370.3,
+        "central_usd_m": 1099.1,
+        "high_usd_m": 1828.0
       },
       "build_back_better": {
-        "low_usd_m": 269.5,
-        "central_usd_m": 887.3,
-        "high_usd_m": 1506.2
+        "low_usd_m": 418.8,
+        "central_usd_m": 1378.9,
+        "high_usd_m": 2340.6
       }
     },
     "financing_structures": {
@@ -7888,9 +8028,9 @@
       "kakhovka",
       "sabotage"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_REGIONAL_HOSPITAL_2022_11_11",
@@ -7914,9 +8054,10 @@
       "destruction_level": "severe",
       "re_damage_count": 5,
       "verified_by": [
-        "UN_OCHA",
+        "KSE",
+        "MSF",
         "UA_GOV",
-        "KSE"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -7961,19 +8102,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 96.0,
-        "central_usd_m": 174.7,
-        "high_usd_m": 252.3
+        "low_usd_m": 107.7,
+        "central_usd_m": 196.0,
+        "high_usd_m": 283.1
       },
       "code_compliant": {
-        "low_usd_m": 111.1,
-        "central_usd_m": 213.5,
-        "high_usd_m": 315.9
+        "low_usd_m": 124.7,
+        "central_usd_m": 239.5,
+        "high_usd_m": 354.4
       },
       "build_back_better": {
-        "low_usd_m": 125.1,
-        "central_usd_m": 264.2,
-        "high_usd_m": 403.2
+        "low_usd_m": 140.4,
+        "central_usd_m": 296.4,
+        "high_usd_m": 452.4
       }
     },
     "financing_structures": {
@@ -8079,9 +8220,9 @@
       "re_damaged",
       "high_priority"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_SHIPYARD_2022_11_11",
@@ -8106,8 +8247,8 @@
       "re_damage_count": 3,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UNOSAT",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -8153,19 +8294,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 92.2,
-        "central_usd_m": 174.1,
-        "high_usd_m": 256.0
+        "low_usd_m": 91.7,
+        "central_usd_m": 173.2,
+        "high_usd_m": 254.7
       },
       "code_compliant": {
-        "low_usd_m": 106.4,
-        "central_usd_m": 212.7,
-        "high_usd_m": 320.0
+        "low_usd_m": 105.9,
+        "central_usd_m": 211.6,
+        "high_usd_m": 318.4
       },
       "build_back_better": {
-        "low_usd_m": 119.5,
-        "central_usd_m": 261.6,
-        "high_usd_m": 402.8,
+        "low_usd_m": 118.9,
+        "central_usd_m": 260.3,
+        "high_usd_m": 400.8,
         "tech_overlays": [
           "process_electrification",
           "modular_prefabrication",
@@ -8265,7 +8406,7 @@
       "applies": true,
       "commissioning_year": 2029,
       "construction_period_years": 4,
-      "coupon_pct": 7,
+      "coupon_pct": 7.0,
       "dscr": 1.3,
       "rationale": "Commercial shipyard with order-book revenue potential; private-sector led; higher coupon reflecting industrial risk and ongoing shelling exposure",
       "supportable_debt_usd_m": 82,
@@ -8284,9 +8425,9 @@
       "severe",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_STATE_UNIVERSITY_2022_03_02",
@@ -8310,9 +8451,9 @@
       "destruction_level": "moderate",
       "re_damage_count": 2,
       "verified_by": [
-        "UN_OCHA",
+        "KSE",
         "UA_GOV",
-        "KSE"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -8346,19 +8487,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 28.0,
-        "central_usd_m": 71.2,
-        "high_usd_m": 113.2
+        "low_usd_m": 31.4,
+        "central_usd_m": 79.9,
+        "high_usd_m": 127.0
       },
       "code_compliant": {
-        "low_usd_m": 32.3,
-        "central_usd_m": 87.3,
-        "high_usd_m": 142.3
+        "low_usd_m": 36.2,
+        "central_usd_m": 98.0,
+        "high_usd_m": 159.7
       },
       "build_back_better": {
-        "low_usd_m": 36.7,
-        "central_usd_m": 108.9,
-        "high_usd_m": 182.2
+        "low_usd_m": 41.2,
+        "central_usd_m": 122.2,
+        "high_usd_m": 204.4
       }
     },
     "financing_structures": {
@@ -8463,9 +8604,9 @@
       "frontline",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KRAMATORSK_RESIDENTIAL_2022_04_08",
@@ -8490,8 +8631,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -8531,19 +8672,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 104.7,
-        "central_usd_m": 276.6,
-        "high_usd_m": 447.5
+        "low_usd_m": 111.9,
+        "central_usd_m": 295.7,
+        "high_usd_m": 478.4
       },
       "code_compliant": {
-        "low_usd_m": 121.0,
-        "central_usd_m": 340.7,
-        "high_usd_m": 559.3
+        "low_usd_m": 129.3,
+        "central_usd_m": 364.2,
+        "high_usd_m": 597.9
       },
       "build_back_better": {
-        "low_usd_m": 137.3,
-        "central_usd_m": 426.1,
-        "high_usd_m": 715.9,
+        "low_usd_m": 146.8,
+        "central_usd_m": 455.5,
+        "high_usd_m": 765.3,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -8650,9 +8791,9 @@
       "missile_strike",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KREMENCHUK_KREMEN_OIL_REFINERY_2022_06_27",
@@ -8676,9 +8817,9 @@
       "destruction_level": "severe",
       "re_damage_count": 2,
       "verified_by": [
+        "HRW",
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -8724,19 +8865,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1091.4,
-        "central_usd_m": 1735.0,
-        "high_usd_m": 2378.6
+        "low_usd_m": 1453.7,
+        "central_usd_m": 2311.0,
+        "high_usd_m": 3168.3
       },
       "code_compliant": {
-        "low_usd_m": 1255.1,
-        "central_usd_m": 2082.0,
-        "high_usd_m": 2973.3
+        "low_usd_m": 1671.8,
+        "central_usd_m": 2773.2,
+        "high_usd_m": 3960.4
       },
       "build_back_better": {
-        "low_usd_m": 1418.8,
-        "central_usd_m": 2504.5,
-        "high_usd_m": 3567.9,
+        "low_usd_m": 1889.8,
+        "central_usd_m": 3336.0,
+        "high_usd_m": 4752.4,
         "tech_overlays": [
           "low_sulphur_compliance",
           "waste_heat_recovery",
@@ -8855,9 +8996,9 @@
       "missile_strike",
       "industrial"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KREMENCHUK_STROYMASH_PLANT_2022_06_27",
@@ -8882,8 +9023,8 @@
       "re_damage_count": 1,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "PRESS",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -8929,19 +9070,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 48.9,
-        "central_usd_m": 98.8,
-        "high_usd_m": 148.7
+        "low_usd_m": 48.7,
+        "central_usd_m": 98.3,
+        "high_usd_m": 148.0
       },
       "code_compliant": {
-        "low_usd_m": 56.5,
-        "central_usd_m": 120.5,
-        "high_usd_m": 185.4
+        "low_usd_m": 56.2,
+        "central_usd_m": 119.9,
+        "high_usd_m": 184.5
       },
       "build_back_better": {
-        "low_usd_m": 64.0,
-        "central_usd_m": 147.8,
-        "high_usd_m": 231.5,
+        "low_usd_m": 63.7,
+        "central_usd_m": 147.1,
+        "high_usd_m": 230.3,
         "tech_overlays": [
           "process_electrification",
           "smart_manufacturing",
@@ -9038,7 +9179,7 @@
       "applies": true,
       "commissioning_year": 2028,
       "construction_period_years": 3,
-      "coupon_pct": 7,
+      "coupon_pct": 7.0,
       "dscr": 1.35,
       "rationale": "Commercial manufacturing plant; strong revenue prospects post-reconstruction; higher coupon reflecting industrial-sector risk",
       "supportable_debt_usd_m": 52,
@@ -9057,9 +9198,9 @@
       "missile_strike",
       "destroyed"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KRYVORIZKA_TPP_2022_10_18",
@@ -9084,6 +9225,7 @@
       "re_damage_count": 3,
       "verified_by": [
         "KSE",
+        "PRESS",
         "UA_GOV",
         "UN_OCHA"
       ],
@@ -9125,19 +9267,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1088.6,
-        "central_usd_m": 2241.5,
-        "high_usd_m": 3394.4
+        "low_usd_m": 1450.0,
+        "central_usd_m": 2985.7,
+        "high_usd_m": 4521.3
       },
       "code_compliant": {
-        "low_usd_m": 1252.3,
-        "central_usd_m": 2748.0,
-        "high_usd_m": 4242.3
+        "low_usd_m": 1668.1,
+        "central_usd_m": 3660.3,
+        "high_usd_m": 5650.7
       },
       "build_back_better": {
-        "low_usd_m": 1416.0,
-        "central_usd_m": 3423.8,
-        "high_usd_m": 5430.2
+        "low_usd_m": 1886.1,
+        "central_usd_m": 4560.5,
+        "high_usd_m": 7233.0
       }
     },
     "financing_structures": {
@@ -9253,9 +9395,9 @@
       "large_scale",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KUINDZHI_MUSEUM_MARIUPOL_2022_03_25",
@@ -9279,9 +9421,7 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
-        "BELLINGCAT",
-        "KSE"
+        "UNESCO"
       ],
       "evidence_sources": [
         {
@@ -9315,19 +9455,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 28.0,
-        "central_usd_m": 80.9,
-        "high_usd_m": 133.7
+        "low_usd_m": 31.4,
+        "central_usd_m": 90.8,
+        "high_usd_m": 150.0
       },
       "code_compliant": {
-        "low_usd_m": 31.3,
-        "central_usd_m": 100.3,
-        "high_usd_m": 168.2
+        "low_usd_m": 35.1,
+        "central_usd_m": 112.5,
+        "high_usd_m": 188.7
       },
       "build_back_better": {
-        "low_usd_m": 35.6,
-        "central_usd_m": 125.1,
-        "high_usd_m": 214.6
+        "low_usd_m": 39.9,
+        "central_usd_m": 140.4,
+        "high_usd_m": 240.8
       }
     },
     "financing_structures": {
@@ -9433,9 +9573,9 @@
       "occupied",
       "art_collection"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KUPYANSK_RESIDENTIAL_2022_02_28",
@@ -9459,9 +9599,9 @@
       "destruction_level": "severe",
       "re_damage_count": 2,
       "verified_by": [
-        "UN_OCHA",
         "KSE",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -9500,19 +9640,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 108.8,
-        "central_usd_m": 228.8,
-        "high_usd_m": 348.8
+        "low_usd_m": 116.3,
+        "central_usd_m": 244.6,
+        "high_usd_m": 372.9
       },
       "code_compliant": {
-        "low_usd_m": 125.1,
-        "central_usd_m": 280.7,
-        "high_usd_m": 436.3
+        "low_usd_m": 133.7,
+        "central_usd_m": 300.1,
+        "high_usd_m": 466.4
       },
       "build_back_better": {
-        "low_usd_m": 141.4,
-        "central_usd_m": 349.8,
-        "high_usd_m": 558.3
+        "low_usd_m": 151.2,
+        "central_usd_m": 373.9,
+        "high_usd_m": 596.8
       }
     },
     "financing_structures": {
@@ -9616,9 +9756,9 @@
       "frontline",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KUPYANSK_SCHOOL_COMPLEX_2022_09_10",
@@ -9642,9 +9782,9 @@
       "destruction_level": "severe",
       "re_damage_count": 1,
       "verified_by": [
-        "UN_OCHA",
+        "KSE",
         "UA_GOV",
-        "KSE"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -9678,19 +9818,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 11.9,
-        "central_usd_m": 25.9,
-        "high_usd_m": 39.9
+        "low_usd_m": 13.4,
+        "central_usd_m": 29.1,
+        "high_usd_m": 44.8
       },
       "code_compliant": {
-        "low_usd_m": 14.0,
-        "central_usd_m": 31.3,
-        "high_usd_m": 49.6
+        "low_usd_m": 15.7,
+        "central_usd_m": 35.1,
+        "high_usd_m": 55.7
       },
       "build_back_better": {
-        "low_usd_m": 16.2,
-        "central_usd_m": 39.9,
-        "high_usd_m": 63.6
+        "low_usd_m": 18.2,
+        "central_usd_m": 44.8,
+        "high_usd_m": 71.4
       }
     },
     "financing_structures": {
@@ -9795,9 +9935,9 @@
       "shelling",
       "frontline"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LADYZHYNSKA_TPP_2024_04_11",
@@ -9822,8 +9962,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UA_GOV",
-        "BELLINGCAT"
+        "PRESS",
+        "UA_GOV"
       ],
       "evidence_sources": [
         {
@@ -9858,19 +9998,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1045.2,
-        "central_usd_m": 1860.9,
-        "high_usd_m": 2676.6
+        "low_usd_m": 1392.2,
+        "central_usd_m": 2478.7,
+        "high_usd_m": 3565.2
       },
       "code_compliant": {
-        "low_usd_m": 1201.9,
-        "central_usd_m": 2273.7,
-        "high_usd_m": 3345.4
+        "low_usd_m": 1600.9,
+        "central_usd_m": 3028.6,
+        "high_usd_m": 4456.1
       },
       "build_back_better": {
-        "low_usd_m": 1358.6,
-        "central_usd_m": 2820.7,
-        "high_usd_m": 4281.5
+        "low_usd_m": 1809.7,
+        "central_usd_m": 3757.2,
+        "high_usd_m": 5703.0
       }
     },
     "financing_structures": {
@@ -9986,9 +10126,9 @@
       "large_scale",
       "grid_critical"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_DISTRICT_HOSPITAL_2022_05_20",
@@ -10053,19 +10193,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 36.7,
-        "high_usd_m": 53.9
+        "low_usd_m": 21.8,
+        "central_usd_m": 41.2,
+        "high_usd_m": 60.5
       },
       "code_compliant": {
-        "low_usd_m": 22.6,
-        "central_usd_m": 44.2,
-        "high_usd_m": 67.9
+        "low_usd_m": 25.4,
+        "central_usd_m": 49.6,
+        "high_usd_m": 76.2
       },
       "build_back_better": {
-        "low_usd_m": 25.9,
-        "central_usd_m": 55.0,
-        "high_usd_m": 84.1,
+        "low_usd_m": 29.1,
+        "central_usd_m": 61.7,
+        "high_usd_m": 94.4,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -10177,9 +10317,9 @@
       "destroyed",
       "recently_liberated"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_RESIDENTIAL_2022_05_20",
@@ -10204,8 +10344,7 @@
       "re_damage_count": 1,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "PRESS"
       ],
       "evidence_sources": [
         {
@@ -10245,19 +10384,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 138.3,
-        "central_usd_m": 295.9,
-        "high_usd_m": 453.6
+        "low_usd_m": 147.8,
+        "central_usd_m": 316.3,
+        "high_usd_m": 484.9
       },
       "code_compliant": {
-        "low_usd_m": 158.6,
-        "central_usd_m": 363.1,
-        "high_usd_m": 567.5
+        "low_usd_m": 169.5,
+        "central_usd_m": 388.2,
+        "high_usd_m": 606.7
       },
       "build_back_better": {
-        "low_usd_m": 180.0,
-        "central_usd_m": 452.5,
-        "high_usd_m": 726.1,
+        "low_usd_m": 192.4,
+        "central_usd_m": 483.7,
+        "high_usd_m": 776.2,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -10366,9 +10505,9 @@
       "re_damaged",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_RESIDENTIAL_DISTRICT_2022_05_20",
@@ -10433,19 +10572,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 73.2,
-        "central_usd_m": 128.1,
-        "high_usd_m": 183.1
+        "low_usd_m": 78.3,
+        "central_usd_m": 136.9,
+        "high_usd_m": 195.7
       },
       "code_compliant": {
-        "low_usd_m": 84.4,
-        "central_usd_m": 156.6,
-        "high_usd_m": 228.8
+        "low_usd_m": 90.2,
+        "central_usd_m": 167.4,
+        "high_usd_m": 244.6
       },
       "build_back_better": {
-        "low_usd_m": 95.6,
-        "central_usd_m": 192.2,
-        "high_usd_m": 288.8,
+        "low_usd_m": 102.2,
+        "central_usd_m": 205.5,
+        "high_usd_m": 308.7,
         "tech_overlays": [
           "passive_house_standard",
           "district_heat_metering",
@@ -10557,9 +10696,9 @@
       "severe",
       "recently_liberated"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_WATER_TREATMENT_2022_05_01",
@@ -10624,19 +10763,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 15.1,
-        "central_usd_m": 27.0,
-        "high_usd_m": 38.8
+        "low_usd_m": 23.5,
+        "central_usd_m": 42.0,
+        "high_usd_m": 60.3
       },
       "code_compliant": {
-        "low_usd_m": 17.3,
-        "central_usd_m": 33.4,
-        "high_usd_m": 48.5
+        "low_usd_m": 26.9,
+        "central_usd_m": 51.9,
+        "high_usd_m": 75.4
       },
       "build_back_better": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 41.0,
-        "high_usd_m": 62.5,
+        "low_usd_m": 30.1,
+        "central_usd_m": 63.7,
+        "high_usd_m": 97.1,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -10728,7 +10867,7 @@
       "applies": true,
       "commissioning_year": 2029,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.15,
       "rationale": "Water tariff revenues provide partial debt service; Trust covers ramp-up and tariff reform gap",
       "supportable_debt_usd_m": 10,
@@ -10748,9 +10887,9 @@
       "destroyed",
       "recently_liberated"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_DRAMA_THEATRE_2022_03_16",
@@ -10774,9 +10913,6 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
-        "BELLINGCAT",
-        "HUMAN_RIGHTS_WATCH",
         "AMNESTY"
       ],
       "evidence_sources": [
@@ -10817,19 +10953,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 59.3,
-        "central_usd_m": 162.8,
-        "high_usd_m": 267.4
+        "low_usd_m": 66.5,
+        "central_usd_m": 182.7,
+        "high_usd_m": 300.0
       },
       "code_compliant": {
-        "low_usd_m": 69.0,
-        "central_usd_m": 201.6,
-        "high_usd_m": 334.2
+        "low_usd_m": 77.4,
+        "central_usd_m": 226.2,
+        "high_usd_m": 375.0
       },
       "build_back_better": {
-        "low_usd_m": 77.6,
-        "central_usd_m": 252.3,
-        "high_usd_m": 427.0,
+        "low_usd_m": 87.1,
+        "central_usd_m": 283.1,
+        "high_usd_m": 479.1,
         "tech_overlays": [
           "passive_building_standard",
           "cultural_heritage_bim",
@@ -10941,9 +11077,9 @@
       "occupied",
       "war_crime_documented"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_LIVOBEREZHNYI_RESIDENTIAL_2022_03_01",
@@ -10968,8 +11104,7 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UNOSAT"
       ],
       "evidence_sources": [
         {
@@ -11008,19 +11143,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 3169.8,
-        "central_usd_m": 5842.4,
-        "high_usd_m": 8515.9
+        "low_usd_m": 3388.5,
+        "central_usd_m": 6245.5,
+        "high_usd_m": 9103.5
       },
       "code_compliant": {
-        "low_usd_m": 3645.8,
-        "central_usd_m": 7145.1,
-        "high_usd_m": 10644.4
+        "low_usd_m": 3897.4,
+        "central_usd_m": 7638.1,
+        "high_usd_m": 11378.9
       },
       "build_back_better": {
-        "low_usd_m": 4120.7,
-        "central_usd_m": 8872.9,
-        "high_usd_m": 13625.1
+        "low_usd_m": 4405.0,
+        "central_usd_m": 9485.1,
+        "high_usd_m": 14565.2
       }
     },
     "financing_structures": {
@@ -11124,9 +11259,9 @@
       "occupied",
       "large_scale"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_LIVYI_BEREG_RESIDENTIAL_2022_03_01",
@@ -11151,8 +11286,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UNOSAT",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -11197,19 +11332,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 504.4,
-        "central_usd_m": 882.7,
-        "high_usd_m": 1261.0
+        "low_usd_m": 539.2,
+        "central_usd_m": 943.6,
+        "high_usd_m": 1348.0
       },
       "code_compliant": {
-        "low_usd_m": 579.7,
-        "central_usd_m": 1078.0,
-        "high_usd_m": 1576.3
+        "low_usd_m": 619.7,
+        "central_usd_m": 1152.4,
+        "high_usd_m": 1685.1
       },
       "build_back_better": {
-        "low_usd_m": 655.9,
-        "central_usd_m": 1322.0,
-        "high_usd_m": 1988.1,
+        "low_usd_m": 701.2,
+        "central_usd_m": 1413.2,
+        "high_usd_m": 2125.3,
         "tech_overlays": [
           "passive_house_standard",
           "district_heat_metering",
@@ -11322,9 +11457,9 @@
       "occupied",
       "large_scale"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_MATERNITY_HOSPITAL_3_2022_03_09",
@@ -11348,8 +11483,8 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
-        "BELLINGCAT"
+        "PRESS",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -11388,19 +11523,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 30.2,
-        "central_usd_m": 48.5,
-        "high_usd_m": 67.9
+        "low_usd_m": 33.9,
+        "central_usd_m": 54.4,
+        "high_usd_m": 76.2
       },
       "code_compliant": {
-        "low_usd_m": 34.5,
-        "central_usd_m": 59.3,
-        "high_usd_m": 85.2
+        "low_usd_m": 38.7,
+        "central_usd_m": 66.5,
+        "high_usd_m": 95.6
       },
       "build_back_better": {
-        "low_usd_m": 38.8,
-        "central_usd_m": 73.3,
-        "high_usd_m": 107.8
+        "low_usd_m": 43.5,
+        "central_usd_m": 82.2,
+        "high_usd_m": 121.0
       }
     },
     "financing_structures": {
@@ -11506,9 +11641,9 @@
       "occupied",
       "war_crime_documented"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_PRIMORSKY_RESIDENTIAL_2022_03_01",
@@ -11533,8 +11668,7 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UNOSAT"
       ],
       "evidence_sources": [
         {
@@ -11573,19 +11707,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 2490.5,
-        "central_usd_m": 4590.5,
-        "high_usd_m": 6690.5
+        "low_usd_m": 2662.3,
+        "central_usd_m": 4907.2,
+        "high_usd_m": 7152.1
       },
       "code_compliant": {
-        "low_usd_m": 2864.7,
-        "central_usd_m": 5613.6,
-        "high_usd_m": 8363.4
+        "low_usd_m": 3062.4,
+        "central_usd_m": 6000.9,
+        "high_usd_m": 8940.5
       },
       "build_back_better": {
-        "low_usd_m": 3238.0,
-        "central_usd_m": 6971.2,
-        "high_usd_m": 10705.4,
+        "low_usd_m": 3461.4,
+        "central_usd_m": 7452.2,
+        "high_usd_m": 11444.1,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -11689,9 +11823,9 @@
       "pipeline_only",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_ROAD_NETWORK_2022_03_01",
@@ -11756,19 +11890,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 208.6,
-        "central_usd_m": 365.9,
-        "high_usd_m": 524.3
+        "low_usd_m": 257.4,
+        "central_usd_m": 451.5,
+        "high_usd_m": 647.0
       },
       "code_compliant": {
-        "low_usd_m": 239.7,
-        "central_usd_m": 447.2,
-        "high_usd_m": 654.8
+        "low_usd_m": 295.8,
+        "central_usd_m": 551.8,
+        "high_usd_m": 808.0
       },
       "build_back_better": {
-        "low_usd_m": 270.7,
-        "central_usd_m": 548.9,
-        "high_usd_m": 827.1,
+        "low_usd_m": 334.0,
+        "central_usd_m": 677.3,
+        "high_usd_m": 1020.6,
         "tech_overlays": [
           "smart_traffic_management",
           "ev_charging_infrastructure",
@@ -11880,9 +12014,9 @@
       "severe",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_SCHOOL_89_2022_03_01",
@@ -11947,19 +12081,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 6.5,
-        "central_usd_m": 11.9,
-        "high_usd_m": 17.3
+        "low_usd_m": 7.3,
+        "central_usd_m": 13.4,
+        "high_usd_m": 19.4
       },
       "code_compliant": {
-        "low_usd_m": 7.5,
-        "central_usd_m": 14.0,
-        "high_usd_m": 21.6
+        "low_usd_m": 8.4,
+        "central_usd_m": 15.7,
+        "high_usd_m": 24.2
       },
       "build_back_better": {
-        "low_usd_m": 8.6,
-        "central_usd_m": 17.3,
-        "high_usd_m": 25.9,
+        "low_usd_m": 9.6,
+        "central_usd_m": 19.4,
+        "high_usd_m": 29.1,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -12071,9 +12205,9 @@
       "destroyed",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_SEA_PORT_2022_03_01",
@@ -12097,9 +12231,8 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
         "KSE",
-        "BELLINGCAT"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -12144,19 +12277,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 12.8,
-        "central_usd_m": 31.0,
-        "high_usd_m": 49.2
+        "low_usd_m": 15.8,
+        "central_usd_m": 38.3,
+        "high_usd_m": 60.7
       },
       "code_compliant": {
-        "low_usd_m": 15.0,
-        "central_usd_m": 38.5,
-        "high_usd_m": 62.1
+        "low_usd_m": 18.5,
+        "central_usd_m": 47.5,
+        "high_usd_m": 76.6
       },
       "build_back_better": {
-        "low_usd_m": 17.1,
-        "central_usd_m": 48.1,
-        "high_usd_m": 79.2
+        "low_usd_m": 21.1,
+        "central_usd_m": 59.4,
+        "high_usd_m": 97.7
       }
     },
     "financing_structures": {
@@ -12273,9 +12406,9 @@
       "occupied",
       "strategic"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_STATE_UNIVERSITY_2022_03_15",
@@ -12299,9 +12432,8 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
-        "BELLINGCAT",
-        "KSE"
+        "UNOSAT",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -12340,19 +12472,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 244.7,
-        "central_usd_m": 433.4,
-        "high_usd_m": 621.0
+        "low_usd_m": 274.6,
+        "central_usd_m": 486.3,
+        "high_usd_m": 696.8
       },
       "code_compliant": {
-        "low_usd_m": 281.4,
-        "central_usd_m": 529.4,
-        "high_usd_m": 776.3
+        "low_usd_m": 315.7,
+        "central_usd_m": 594.0,
+        "high_usd_m": 871.0
       },
       "build_back_better": {
-        "low_usd_m": 318.1,
-        "central_usd_m": 656.6,
-        "high_usd_m": 994.1
+        "low_usd_m": 356.9,
+        "central_usd_m": 736.7,
+        "high_usd_m": 1115.4
       }
     },
     "financing_structures": {
@@ -12457,9 +12589,9 @@
       "shelling",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_TECHNICAL_UNIVERSITY_2022_03_01",
@@ -12484,8 +12616,7 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_MoE"
+        "UNICEF"
       ],
       "evidence_sources": [
         {
@@ -12524,19 +12655,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 138.0,
-        "central_usd_m": 244.7,
-        "high_usd_m": 350.4
+        "low_usd_m": 154.8,
+        "central_usd_m": 274.6,
+        "high_usd_m": 393.1
       },
       "code_compliant": {
-        "low_usd_m": 158.5,
-        "central_usd_m": 298.7,
-        "high_usd_m": 438.8
+        "low_usd_m": 177.8,
+        "central_usd_m": 335.1,
+        "high_usd_m": 492.3
       },
       "build_back_better": {
-        "low_usd_m": 180.1,
-        "central_usd_m": 370.9,
-        "high_usd_m": 561.7,
+        "low_usd_m": 202.1,
+        "central_usd_m": 416.1,
+        "high_usd_m": 630.2,
         "tech_overlays": [
           "fibre",
           "digital_labs",
@@ -12640,9 +12771,9 @@
       "pipeline_only",
       "multiple"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_WATER_WASTEWATER_2022_03_01",
@@ -12665,11 +12796,7 @@
       "incident_type": "artillery_shelling",
       "destruction_level": "destroyed",
       "re_damage_count": 0,
-      "verified_by": [
-        "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "KSE Russia Will Pay — Mariupol infrastructure",
@@ -12701,19 +12828,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 506.7,
-        "central_usd_m": 1188.2,
-        "high_usd_m": 1870.7
+        "low_usd_m": 787.4,
+        "central_usd_m": 1846.5,
+        "high_usd_m": 2907.1
       },
       "code_compliant": {
-        "low_usd_m": 582.2,
-        "central_usd_m": 1460.9,
-        "high_usd_m": 2338.6
+        "low_usd_m": 904.7,
+        "central_usd_m": 2270.2,
+        "high_usd_m": 3634.2
       },
       "build_back_better": {
-        "low_usd_m": 658.8,
-        "central_usd_m": 1826.5,
-        "high_usd_m": 2993.1
+        "low_usd_m": 1023.8,
+        "central_usd_m": 2838.4,
+        "high_usd_m": 4651.3
       }
     },
     "financing_structures": {
@@ -12817,9 +12944,9 @@
       "artillery_strike",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_NORTH_RESIDENTIAL_2022_04_01",
@@ -12844,8 +12971,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -12885,19 +13012,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 139.3,
-        "central_usd_m": 359.0,
-        "high_usd_m": 578.6
+        "low_usd_m": 148.9,
+        "central_usd_m": 383.8,
+        "high_usd_m": 618.5
       },
       "code_compliant": {
-        "low_usd_m": 159.7,
-        "central_usd_m": 441.4,
-        "high_usd_m": 724.1
+        "low_usd_m": 170.7,
+        "central_usd_m": 471.9,
+        "high_usd_m": 774.1
       },
       "build_back_better": {
-        "low_usd_m": 181.0,
-        "central_usd_m": 553.2,
-        "high_usd_m": 926.4,
+        "low_usd_m": 193.5,
+        "central_usd_m": 591.4,
+        "high_usd_m": 990.3,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -13005,9 +13132,9 @@
       "large_scale",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_REGIONAL_HOSPITAL_2022_04_15",
@@ -13032,8 +13159,8 @@
       "re_damage_count": 1,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -13074,19 +13201,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 104.6,
-        "central_usd_m": 184.4,
-        "high_usd_m": 264.2
+        "low_usd_m": 117.4,
+        "central_usd_m": 206.9,
+        "high_usd_m": 296.4
       },
       "code_compliant": {
-        "low_usd_m": 120.8,
-        "central_usd_m": 224.3,
-        "high_usd_m": 329.9
+        "low_usd_m": 135.5,
+        "central_usd_m": 251.7,
+        "high_usd_m": 370.1
       },
       "build_back_better": {
-        "low_usd_m": 135.9,
-        "central_usd_m": 277.1,
-        "high_usd_m": 418.3,
+        "low_usd_m": 152.5,
+        "central_usd_m": 310.9,
+        "high_usd_m": 469.3,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -13179,7 +13306,7 @@
       "applies": true,
       "commissioning_year": 2028,
       "construction_period_years": 3,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.2,
       "rationale": "Regional tertiary care; availability payment from Oblast budget supports debt service",
       "supportable_debt_usd_m": 60,
@@ -13197,9 +13324,9 @@
       "missile_strike",
       "severe"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_RESIDENTIAL_2022_08_01",
@@ -13224,8 +13351,8 @@
       "re_damage_count": 6,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -13265,19 +13392,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 188.1,
-        "central_usd_m": 486.1,
-        "high_usd_m": 784.1
+        "low_usd_m": 201.1,
+        "central_usd_m": 519.6,
+        "high_usd_m": 838.2
       },
       "code_compliant": {
-        "low_usd_m": 216.6,
-        "central_usd_m": 598.0,
-        "high_usd_m": 980.3
+        "low_usd_m": 231.5,
+        "central_usd_m": 639.3,
+        "high_usd_m": 1047.9
       },
       "build_back_better": {
-        "low_usd_m": 245.1,
-        "central_usd_m": 749.5,
-        "high_usd_m": 1253.9
+        "low_usd_m": 262.0,
+        "central_usd_m": 801.2,
+        "high_usd_m": 1340.4
       }
     },
     "financing_structures": {
@@ -13379,9 +13506,9 @@
       "shelling",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_SHIPYARDS_2022_03_01",
@@ -13405,9 +13532,9 @@
       "destruction_level": "severe",
       "re_damage_count": 4,
       "verified_by": [
-        "UN_OCHA",
         "KSE",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -13447,19 +13574,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 4.3,
-        "central_usd_m": 10.7,
-        "high_usd_m": 18.2
-      },
-      "code_compliant": {
-        "low_usd_m": 4.3,
-        "central_usd_m": 13.9,
+        "low_usd_m": 5.3,
+        "central_usd_m": 13.2,
         "high_usd_m": 22.5
       },
-      "build_back_better": {
+      "code_compliant": {
         "low_usd_m": 5.3,
-        "central_usd_m": 17.1,
-        "high_usd_m": 28.9
+        "central_usd_m": 17.2,
+        "high_usd_m": 27.8
+      },
+      "build_back_better": {
+        "low_usd_m": 6.5,
+        "central_usd_m": 21.1,
+        "high_usd_m": 35.7
       }
     },
     "financing_structures": {
@@ -13564,9 +13691,9 @@
       "re_damaged",
       "industrial"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_WATER_SUPPLY_2022_03_01",
@@ -13591,7 +13718,7 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
+        "PRESS",
         "UA_GOV"
       ],
       "evidence_sources": [
@@ -13632,19 +13759,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 65.8,
-        "central_usd_m": 220.0,
-        "high_usd_m": 375.2
+        "low_usd_m": 102.3,
+        "central_usd_m": 341.9,
+        "high_usd_m": 583.1
       },
       "code_compliant": {
-        "low_usd_m": 75.5,
-        "central_usd_m": 271.7,
-        "high_usd_m": 469.0
+        "low_usd_m": 117.3,
+        "central_usd_m": 422.2,
+        "high_usd_m": 728.8
       },
       "build_back_better": {
-        "low_usd_m": 85.2,
-        "central_usd_m": 342.9,
-        "high_usd_m": 600.6,
+        "low_usd_m": 132.4,
+        "central_usd_m": 532.9,
+        "high_usd_m": 933.3,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -13757,9 +13884,89 @@
       "early_reconstruction_precedent",
       "canal"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+  },
+  {
+    "asset_id": "NAFTOGAZ_POLTAVA_GAS_2026_11_25",
+    "reporting_status": "not_yet_assessed",
+    "name": {
+      "en": "Naftogaz Gas Production Facility, Poltava Oblast — November 2026 Strike",
+      "uk": "Газовидобувний об'єкт Нафтогазу, Полтавська область — удар листопад 2026"
+    },
+    "location": {
+      "lat": 49.6,
+      "lon": 34.6,
+      "oblast": "Poltava",
+      "raion": null,
+      "settlement": "Undisclosed",
+      "address_en": "Poltava Oblast (specific site not disclosed for operational security)"
+    },
+    "asset_type": "energy.gas_production_facility",
+    "sector": "energy_and_power",
+    "damage": {
+      "incident_date": "2026-11-25",
+      "incident_type": "drone_strike",
+      "destruction_level": "moderate",
+      "re_damage_count": 2,
+      "verified_by": [
+        "NAFTOGAZ_PRESS",
+        "PRESS"
+      ],
+      "evidence_sources": [
+        {
+          "title": "US News / Reuters: Russian attack damages Ukraine's energy and gas sites (25 Nov 2026)",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-25/russian-attack-damages-ukraines-energy-and-gas-sites-cuts-power-in-five-regions",
+          "source_code": "PRESS"
+        },
+        {
+          "title": "QNCNews: Russian strikes halt generation at DTEK plant and set gas production site ablaze in Ukraine (25–26 Nov 2026)",
+          "url": "https://qncnews.com/2026/11/26/russian-strikes-halt-generation-at-dtek-plant-and-set-gas-production-site-ablaze-in-ukraine/",
+          "source_code": "PRESS"
+        }
+      ]
+    },
+    "wartime_status": {
+      "lifecycle": "documented",
+      "rebuildability": "rebuildable",
+      "de_risking": [
+        "MIGA_WAR",
+        "UA_GUARANTEE"
+      ],
+      "sovereign_risk_band": "elevated"
+    },
+    "physical_specs": {
+      "daily_production_mcm": {
+        "value": null,
+        "unit": "mcm/day",
+        "source": "pending_data",
+        "ref": "Production capacity not disclosed; facility is one of Naftogaz's Poltava Oblast gas production sites. Naftogaz has sustained 800+ attacks since Feb 2022."
+      }
+    },
+    "cost_paths": {
+      "not_yet_assessed": true,
+      "note": "Cost assessment pending. Facility set ablaze by drone strike, production halted. Specific site within Poltava Oblast not publicly identified by Naftogaz. Third strike on Naftogaz Poltava assets in November 2026 alone (previous strikes Nov 14 and Nov 18)."
+    },
+    "financing_structures": {},
+    "donor_pathway": {
+      "united24_url": null,
+      "mriya_url": null,
+      "vetted_ngos": []
+    },
+    "tags": [
+      "energy",
+      "gas",
+      "naftogaz",
+      "poltava",
+      "not_yet_assessed",
+      "november_2026",
+      "escalation_2026",
+      "drone_strike"
+    ],
+    "last_reviewed": "2026-12-03",
+    "version": "1.0.0",
+    "cost_benchmark": "Not yet assessed. Source: Naftogaz press statements and credible news reporting, 25 Nov 2026."
   },
   {
     "asset_id": "NIKOPOL_RESIDENTIAL_2022_08_01",
@@ -13784,8 +13991,8 @@
       "re_damage_count": 5,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -13825,19 +14032,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 73.2,
-        "central_usd_m": 185.1,
-        "high_usd_m": 296.9
+        "low_usd_m": 78.3,
+        "central_usd_m": 197.9,
+        "high_usd_m": 317.4
       },
       "code_compliant": {
-        "low_usd_m": 84.4,
-        "central_usd_m": 227.8,
-        "high_usd_m": 371.2
+        "low_usd_m": 90.2,
+        "central_usd_m": 243.5,
+        "high_usd_m": 396.8
       },
       "build_back_better": {
-        "low_usd_m": 95.6,
-        "central_usd_m": 285.8,
-        "high_usd_m": 475.9,
+        "low_usd_m": 102.2,
+        "central_usd_m": 305.5,
+        "high_usd_m": 508.7,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction"
@@ -13945,9 +14152,9 @@
       "nuclear_adjacent",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ODESA_FINE_ARTS_MUSEUM_2023_07_23",
@@ -13971,9 +14178,8 @@
       "destruction_level": "moderate",
       "re_damage_count": 1,
       "verified_by": [
-        "UN_OCHA",
         "UA_GOV",
-        "KSE"
+        "UNESCO"
       ],
       "evidence_sources": [
         {
@@ -14013,19 +14219,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 17.3,
-        "central_usd_m": 73.3,
-        "high_usd_m": 130.5
+        "low_usd_m": 19.4,
+        "central_usd_m": 82.2,
+        "high_usd_m": 146.4
       },
       "code_compliant": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 90.6,
-        "high_usd_m": 162.8
+        "low_usd_m": 21.8,
+        "central_usd_m": 101.7,
+        "high_usd_m": 182.7
       },
       "build_back_better": {
-        "low_usd_m": 22.6,
-        "central_usd_m": 115.4,
-        "high_usd_m": 208.1
+        "low_usd_m": 25.4,
+        "central_usd_m": 129.5,
+        "high_usd_m": 233.5
       }
     },
     "financing_structures": {
@@ -14131,9 +14337,9 @@
       "art_collection",
       "unesco_world_heritage_city"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ODESA_MYKOLAIV_GRAIN_TERMINALS_2022_04_01",
@@ -14156,10 +14362,7 @@
       "incident_type": "missile_strike",
       "destruction_level": "moderate",
       "re_damage_count": 4,
-      "verified_by": [
-        "KSE",
-        "UN_OCHA"
-      ],
+      "verified_by": [],
       "evidence_sources": [
         {
           "title": "KSE Russia Will Pay — Odesa port infrastructure",
@@ -14199,19 +14402,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 170.8,
-        "central_usd_m": 541.5,
-        "high_usd_m": 912.3
+        "low_usd_m": 169.9,
+        "central_usd_m": 538.8,
+        "high_usd_m": 907.7
       },
       "code_compliant": {
-        "low_usd_m": 196.2,
-        "central_usd_m": 668.9,
-        "high_usd_m": 1140.6
+        "low_usd_m": 195.2,
+        "central_usd_m": 665.6,
+        "high_usd_m": 1134.9
       },
       "build_back_better": {
-        "low_usd_m": 221.7,
-        "central_usd_m": 841.5,
-        "high_usd_m": 1460.4
+        "low_usd_m": 220.6,
+        "central_usd_m": 837.3,
+        "high_usd_m": 1453.1
       }
     },
     "financing_structures": {
@@ -14326,9 +14529,9 @@
       "port",
       "missile_strike"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ODESA_RESIDENTIAL_2023_07_23",
@@ -14352,9 +14555,9 @@
       "destruction_level": "moderate",
       "re_damage_count": 0,
       "verified_by": [
-        "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UNESCO",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -14394,19 +14597,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 10.2,
-        "central_usd_m": 26.4,
-        "high_usd_m": 41.7
+        "low_usd_m": 10.9,
+        "central_usd_m": 28.2,
+        "high_usd_m": 44.6
       },
       "code_compliant": {
-        "low_usd_m": 11.2,
-        "central_usd_m": 32.5,
-        "high_usd_m": 52.9
+        "low_usd_m": 12.0,
+        "central_usd_m": 34.7,
+        "high_usd_m": 56.6
       },
       "build_back_better": {
-        "low_usd_m": 13.2,
-        "central_usd_m": 40.7,
-        "high_usd_m": 67.1,
+        "low_usd_m": 14.1,
+        "central_usd_m": 43.5,
+        "high_usd_m": 71.7,
         "tech_overlays": [
           "heritage_conservation_materials",
           "energy_efficiency_envelope"
@@ -14516,9 +14719,9 @@
       "apartment_blocks",
       "unesco_adjacent"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ODESA_TRANSFIGURATION_CATHEDRAL_2023_07_23",
@@ -14542,10 +14745,9 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
-        "BELLINGCAT",
         "KSE",
-        "UA_GOV"
+        "UA_GOV",
+        "UNESCO"
       ],
       "evidence_sources": [
         {
@@ -14585,19 +14787,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 20.5,
-        "central_usd_m": 97.0,
-        "high_usd_m": 174.7
+        "low_usd_m": 23.0,
+        "central_usd_m": 108.8,
+        "high_usd_m": 196.0
       },
       "code_compliant": {
-        "low_usd_m": 22.6,
-        "central_usd_m": 120.8,
-        "high_usd_m": 217.8
+        "low_usd_m": 25.4,
+        "central_usd_m": 135.5,
+        "high_usd_m": 244.4
       },
       "build_back_better": {
-        "low_usd_m": 25.9,
-        "central_usd_m": 153.1,
-        "high_usd_m": 279.3
+        "low_usd_m": 29.1,
+        "central_usd_m": 171.8,
+        "high_usd_m": 313.4
       }
     },
     "financing_structures": {
@@ -14701,9 +14903,9 @@
       "missile_strike",
       "unesco_world_heritage_city"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "OKHMATDYT_2024_07_08",
@@ -14727,10 +14929,9 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
-        "UA_MoH",
+        "HRW",
         "KSE",
-        "HUMAN_RIGHTS_WATCH"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -14782,19 +14983,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 35.6,
-        "central_usd_m": 61.5,
-        "high_usd_m": 88.4
+        "low_usd_m": 39.9,
+        "central_usd_m": 69.0,
+        "high_usd_m": 99.2
       },
       "code_compliant": {
-        "low_usd_m": 41.0,
-        "central_usd_m": 75.5,
-        "high_usd_m": 110.0
+        "low_usd_m": 46.0,
+        "central_usd_m": 84.7,
+        "high_usd_m": 123.4
       },
       "build_back_better": {
-        "low_usd_m": 46.4,
-        "central_usd_m": 93.8,
-        "high_usd_m": 141.2,
+        "low_usd_m": 52.1,
+        "central_usd_m": 105.2,
+        "high_usd_m": 158.4,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -14910,9 +15111,9 @@
       "tertiary_hospital",
       "high_priority"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ORIKHIV_RESIDENTIAL_2022_08_01",
@@ -14937,8 +15138,8 @@
       "re_damage_count": 4,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -14978,19 +15179,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 60.0,
-        "central_usd_m": 129.2,
-        "high_usd_m": 198.3
+        "low_usd_m": 64.1,
+        "central_usd_m": 138.1,
+        "high_usd_m": 212.0
       },
       "code_compliant": {
-        "low_usd_m": 69.2,
-        "central_usd_m": 158.6,
-        "high_usd_m": 248.1
+        "low_usd_m": 74.0,
+        "central_usd_m": 169.5,
+        "high_usd_m": 265.2
       },
       "build_back_better": {
-        "low_usd_m": 78.3,
-        "central_usd_m": 197.3,
-        "high_usd_m": 317.3,
+        "low_usd_m": 83.7,
+        "central_usd_m": 210.9,
+        "high_usd_m": 339.2,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -15099,9 +15300,9 @@
       "re_damaged",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "PRYDNIPROVSKA_CHP_2024_03_22",
@@ -15126,8 +15327,8 @@
       "re_damage_count": 1,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -15168,19 +15369,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 436.5,
-        "central_usd_m": 688.4,
-        "high_usd_m": 940.2
+        "low_usd_m": 581.4,
+        "central_usd_m": 916.9,
+        "high_usd_m": 1252.3
       },
       "code_compliant": {
-        "low_usd_m": 502.3,
-        "central_usd_m": 840.9,
-        "high_usd_m": 1179.5
+        "low_usd_m": 669.1,
+        "central_usd_m": 1120.1,
+        "high_usd_m": 1571.1
       },
       "build_back_better": {
-        "low_usd_m": 568.1,
-        "central_usd_m": 1032.6,
-        "high_usd_m": 1497.1,
+        "low_usd_m": 756.7,
+        "central_usd_m": 1375.4,
+        "high_usd_m": 1994.1,
         "tech_overlays": [
           "combined_cycle_upgrade",
           "heat_pump_integration",
@@ -15297,9 +15498,9 @@
       "missile_strike",
       "district_heating"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SALTIVKA_DISTRICT_KHARKIV_2022_02_24",
@@ -15324,8 +15525,8 @@
       "re_damage_count": 8,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -15366,19 +15567,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1361.7,
-        "central_usd_m": 3503.4,
-        "high_usd_m": 5644.1
+        "low_usd_m": 1455.7,
+        "central_usd_m": 3745.1,
+        "high_usd_m": 6033.5
       },
       "code_compliant": {
-        "low_usd_m": 1566.1,
-        "central_usd_m": 4310.8,
-        "high_usd_m": 7055.6
+        "low_usd_m": 1674.2,
+        "central_usd_m": 4608.2,
+        "high_usd_m": 7542.4
       },
       "build_back_better": {
-        "low_usd_m": 1770.5,
-        "central_usd_m": 5401.0,
-        "high_usd_m": 9030.5
+        "low_usd_m": 1892.7,
+        "central_usd_m": 5773.7,
+        "high_usd_m": 9653.6
       }
     },
     "financing_structures": {
@@ -15482,9 +15683,9 @@
       "re_damaged",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SIEVIERODONETSK_RESIDENTIAL_2022_06_24",
@@ -15509,8 +15710,7 @@
       "re_damage_count": 2,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "PRESS"
       ],
       "evidence_sources": [
         {
@@ -15550,19 +15750,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1007.8,
-        "central_usd_m": 1856.9,
-        "high_usd_m": 2707.1
+        "low_usd_m": 1077.3,
+        "central_usd_m": 1985.0,
+        "high_usd_m": 2893.9
       },
       "code_compliant": {
-        "low_usd_m": 1158.3,
-        "central_usd_m": 2270.8,
-        "high_usd_m": 3383.4
+        "low_usd_m": 1238.2,
+        "central_usd_m": 2427.5,
+        "high_usd_m": 3616.9
       },
       "build_back_better": {
-        "low_usd_m": 1309.8,
-        "central_usd_m": 2820.0,
-        "high_usd_m": 4331.2,
+        "low_usd_m": 1400.2,
+        "central_usd_m": 3014.6,
+        "high_usd_m": 4630.1,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -15672,9 +15872,9 @@
       "re_damaged",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SKOVORODA_MUSEUM_2022_05_06",
@@ -15698,9 +15898,9 @@
       "destruction_level": "destroyed",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
         "KSE",
-        "UA_GOV"
+        "UA_GOV",
+        "UNESCO"
       ],
       "evidence_sources": [
         {
@@ -15745,19 +15945,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 20.5,
-        "central_usd_m": 58.2,
-        "high_usd_m": 97.0
+        "low_usd_m": 23.0,
+        "central_usd_m": 65.3,
+        "high_usd_m": 108.8
       },
       "code_compliant": {
-        "low_usd_m": 23.7,
-        "central_usd_m": 72.2,
-        "high_usd_m": 120.8
+        "low_usd_m": 26.6,
+        "central_usd_m": 81.0,
+        "high_usd_m": 135.5
       },
       "build_back_better": {
-        "low_usd_m": 27.0,
-        "central_usd_m": 90.6,
-        "high_usd_m": 155.3
+        "low_usd_m": 30.3,
+        "central_usd_m": 101.7,
+        "high_usd_m": 174.2
       }
     },
     "financing_structures": {
@@ -15863,9 +16063,9 @@
       "unique_asset",
       "philosopher"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SLOVIANSK_CHP_2022_04_14",
@@ -15930,19 +16130,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 151.1,
-        "central_usd_m": 264.4,
-        "high_usd_m": 377.8
+        "low_usd_m": 201.3,
+        "central_usd_m": 352.2,
+        "high_usd_m": 503.2
       },
       "code_compliant": {
-        "low_usd_m": 173.5,
-        "central_usd_m": 323.2,
-        "high_usd_m": 471.5
+        "low_usd_m": 231.1,
+        "central_usd_m": 430.5,
+        "high_usd_m": 628.0
       },
       "build_back_better": {
-        "low_usd_m": 195.9,
-        "central_usd_m": 397.4,
-        "high_usd_m": 598.8,
+        "low_usd_m": 260.9,
+        "central_usd_m": 529.3,
+        "high_usd_m": 797.6,
         "tech_overlays": [
           "combined_cycle_upgrade",
           "smart_grid_integration",
@@ -16041,7 +16241,7 @@
       "applies": true,
       "commissioning_year": 2030,
       "construction_period_years": 3,
-      "coupon_pct": 6,
+      "coupon_pct": 6.0,
       "dscr": 1.15,
       "rationale": "Frontline-adjacent location adds construction-risk premium; tariff revenues contingent on post-war demand recovery",
       "supportable_debt_usd_m": 62,
@@ -16060,9 +16260,9 @@
       "artillery_strike",
       "destroyed"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SLOVIANSK_SCHOOL_COMPLEX_2022_04_14",
@@ -16127,19 +16327,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 15.1,
-        "central_usd_m": 25.9,
-        "high_usd_m": 37.7
+        "low_usd_m": 16.9,
+        "central_usd_m": 29.1,
+        "high_usd_m": 42.3
       },
       "code_compliant": {
-        "low_usd_m": 17.3,
-        "central_usd_m": 31.3,
-        "high_usd_m": 46.4
+        "low_usd_m": 19.4,
+        "central_usd_m": 35.1,
+        "high_usd_m": 52.1
       },
       "build_back_better": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 38.8,
-        "high_usd_m": 58.2,
+        "low_usd_m": 21.8,
+        "central_usd_m": 43.5,
+        "high_usd_m": 65.3,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -16250,9 +16450,9 @@
       "artillery_strike",
       "severe"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SUMY_RESIDENTIAL_2022_03_01",
@@ -16277,8 +16477,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -16318,19 +16518,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 17.3,
-        "central_usd_m": 58.0,
-        "high_usd_m": 98.6
+        "low_usd_m": 18.5,
+        "central_usd_m": 62.0,
+        "high_usd_m": 105.4
       },
       "code_compliant": {
-        "low_usd_m": 20.3,
-        "central_usd_m": 71.2,
-        "high_usd_m": 123.1
+        "low_usd_m": 21.7,
+        "central_usd_m": 76.1,
+        "high_usd_m": 131.6
       },
       "build_back_better": {
-        "low_usd_m": 22.4,
-        "central_usd_m": 90.5,
-        "high_usd_m": 157.6,
+        "low_usd_m": 23.9,
+        "central_usd_m": 96.7,
+        "high_usd_m": 168.5,
         "tech_overlays": [
           "passive_house_standard",
           "energy_efficiency_envelope"
@@ -16437,9 +16637,9 @@
       "light_damage",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SVIATOHIRSK_LAVRA_2022_05_30",
@@ -16463,9 +16663,9 @@
       "destruction_level": "severe",
       "re_damage_count": 2,
       "verified_by": [
-        "UN_OCHA",
-        "BELLINGCAT",
-        "KSE"
+        "KSE",
+        "PRESS",
+        "UNESCO"
       ],
       "evidence_sources": [
         {
@@ -16509,19 +16709,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 195.2,
-        "central_usd_m": 953.1,
-        "high_usd_m": 1711.1
+        "low_usd_m": 219.0,
+        "central_usd_m": 1069.4,
+        "high_usd_m": 1919.9
       },
       "code_compliant": {
-        "low_usd_m": 224.3,
-        "central_usd_m": 1181.7,
-        "high_usd_m": 2139.1
+        "low_usd_m": 251.7,
+        "central_usd_m": 1325.9,
+        "high_usd_m": 2400.1
       },
       "build_back_better": {
-        "low_usd_m": 253.4,
-        "central_usd_m": 1496.5,
-        "high_usd_m": 2738.6
+        "low_usd_m": 284.3,
+        "central_usd_m": 1679.1,
+        "high_usd_m": 3072.7
       }
     },
     "financing_structures": {
@@ -16627,9 +16827,9 @@
       "re_damaged",
       "unesco_candidate"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "TRYPILSKA_TPP_2024_04_11",
@@ -16654,9 +16854,9 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
+        "PRESS",
         "UA_GOV",
-        "BELLINGCAT"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -16708,19 +16908,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1045.2,
-        "central_usd_m": 1860.9,
-        "high_usd_m": 2676.6
+        "low_usd_m": 1392.2,
+        "central_usd_m": 2478.7,
+        "high_usd_m": 3565.2
       },
       "code_compliant": {
-        "low_usd_m": 1201.9,
-        "central_usd_m": 2273.7,
-        "high_usd_m": 3345.4
+        "low_usd_m": 1600.9,
+        "central_usd_m": 3028.6,
+        "high_usd_m": 4456.1
       },
       "build_back_better": {
-        "low_usd_m": 1358.6,
-        "central_usd_m": 2820.7,
-        "high_usd_m": 4281.5,
+        "low_usd_m": 1809.7,
+        "central_usd_m": 3757.2,
+        "high_usd_m": 5703.0,
         "tech_overlays": [
           "combined_cycle_gas",
           "carbon_capture_ready",
@@ -16843,9 +17043,9 @@
       "large_scale",
       "grid_critical"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "UKRENERGO_PIVNICHNA_SUBSTATION_2024_03_22",
@@ -16869,9 +17069,9 @@
       "destruction_level": "severe",
       "re_damage_count": 2,
       "verified_by": [
+        "IEA",
         "KSE",
-        "UA_GOV",
-        "UN_OCHA"
+        "UA_GOV"
       ],
       "evidence_sources": [
         {
@@ -16906,19 +17106,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 54.6,
-        "central_usd_m": 135.7,
-        "high_usd_m": 215.5
+        "low_usd_m": 72.7,
+        "central_usd_m": 180.8,
+        "high_usd_m": 287.0
       },
       "code_compliant": {
-        "low_usd_m": 63.0,
-        "central_usd_m": 166.5,
-        "high_usd_m": 268.6
+        "low_usd_m": 83.9,
+        "central_usd_m": 221.8,
+        "high_usd_m": 357.8
       },
       "build_back_better": {
-        "low_usd_m": 71.4,
-        "central_usd_m": 208.5,
-        "high_usd_m": 344.2
+        "low_usd_m": 95.1,
+        "central_usd_m": 277.7,
+        "high_usd_m": 458.5
       }
     },
     "financing_structures": {
@@ -17034,9 +17234,9 @@
       "grid_critical",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VINNYTSIA_CHPP_2022_07_14",
@@ -17061,8 +17261,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -17102,19 +17302,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 53.2,
-        "central_usd_m": 86.7,
-        "high_usd_m": 120.3
+        "low_usd_m": 70.9,
+        "central_usd_m": 115.5,
+        "high_usd_m": 160.2
       },
       "code_compliant": {
-        "low_usd_m": 61.6,
-        "central_usd_m": 106.3,
-        "high_usd_m": 149.7
+        "low_usd_m": 82.1,
+        "central_usd_m": 141.6,
+        "high_usd_m": 199.4
       },
       "build_back_better": {
-        "low_usd_m": 70.0,
-        "central_usd_m": 130.1,
-        "high_usd_m": 190.3,
+        "low_usd_m": 93.2,
+        "central_usd_m": 173.3,
+        "high_usd_m": 253.5,
         "tech_overlays": [
           "combined_cycle_upgrade",
           "heat_pump_integration",
@@ -17208,7 +17408,7 @@
       "applies": true,
       "commissioning_year": 2027,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.25,
       "rationale": "District heat tariff revenue provides stable debt-service base; shorter reconstruction timeline",
       "supportable_debt_usd_m": 28,
@@ -17226,9 +17426,9 @@
       "missile_strike",
       "district_heating"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VINNYTSIA_REGIONAL_HOSPITAL_2022_07_14",
@@ -17252,9 +17452,9 @@
       "destruction_level": "severe",
       "re_damage_count": 0,
       "verified_by": [
-        "UN_OCHA",
+        "PRESS",
         "UA_GOV",
-        "KSE"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -17295,19 +17495,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 101.3,
-        "central_usd_m": 176.8,
-        "high_usd_m": 252.3
+        "low_usd_m": 113.7,
+        "central_usd_m": 198.4,
+        "high_usd_m": 283.1
       },
       "code_compliant": {
-        "low_usd_m": 117.5,
-        "central_usd_m": 216.7,
-        "high_usd_m": 315.9
+        "low_usd_m": 131.8,
+        "central_usd_m": 243.1,
+        "high_usd_m": 354.4
       },
       "build_back_better": {
-        "low_usd_m": 132.6,
-        "central_usd_m": 268.5,
-        "high_usd_m": 403.2
+        "low_usd_m": 148.8,
+        "central_usd_m": 301.3,
+        "high_usd_m": 452.4
       }
     },
     "financing_structures": {
@@ -17411,9 +17611,9 @@
       "missile_strike",
       "high_priority"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VOLNOVAKHA_RESIDENTIAL_2022_03_12",
@@ -17438,8 +17638,7 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -17479,19 +17678,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 158.6,
-        "central_usd_m": 291.9,
-        "high_usd_m": 426.1
+        "low_usd_m": 169.5,
+        "central_usd_m": 312.0,
+        "high_usd_m": 455.5
       },
       "code_compliant": {
-        "low_usd_m": 182.0,
-        "central_usd_m": 356.9,
-        "high_usd_m": 531.9
+        "low_usd_m": 194.6,
+        "central_usd_m": 381.5,
+        "high_usd_m": 568.6
       },
       "build_back_better": {
-        "low_usd_m": 206.4,
-        "central_usd_m": 443.4,
-        "high_usd_m": 681.4,
+        "low_usd_m": 220.6,
+        "central_usd_m": 474.0,
+        "high_usd_m": 728.4,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -17600,9 +17799,9 @@
       "large_scale",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VUHLEDAR_RESIDENTIAL_2023_02_01",
@@ -17627,8 +17826,8 @@
       "re_damage_count": 5,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "BELLINGCAT"
+        "PRESS",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -17673,19 +17872,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 108.8,
-        "central_usd_m": 213.6,
-        "high_usd_m": 318.3
+        "low_usd_m": 116.3,
+        "central_usd_m": 228.3,
+        "high_usd_m": 340.3
       },
       "code_compliant": {
-        "low_usd_m": 125.1,
-        "central_usd_m": 261.4,
-        "high_usd_m": 397.6
+        "low_usd_m": 133.7,
+        "central_usd_m": 279.4,
+        "high_usd_m": 425.0
       },
       "build_back_better": {
-        "low_usd_m": 141.4,
-        "central_usd_m": 320.3,
-        "high_usd_m": 499.3,
+        "low_usd_m": 151.2,
+        "central_usd_m": 342.4,
+        "high_usd_m": 533.8,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -17797,9 +17996,9 @@
       "destroyed",
       "occupied"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_ANTONIVKA_BRIDGE_2022_10_20",
@@ -17865,19 +18064,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 37.4,
-        "central_usd_m": 62.1,
-        "high_usd_m": 86.7
+        "low_usd_m": 46.2,
+        "central_usd_m": 76.6,
+        "high_usd_m": 107.0
       },
       "code_compliant": {
-        "low_usd_m": 42.8,
-        "central_usd_m": 76.0,
-        "high_usd_m": 108.1
+        "low_usd_m": 52.8,
+        "central_usd_m": 93.8,
+        "high_usd_m": 133.4
       },
       "build_back_better": {
-        "low_usd_m": 49.2,
-        "central_usd_m": 93.1,
-        "high_usd_m": 137.0,
+        "low_usd_m": 60.7,
+        "central_usd_m": 114.9,
+        "high_usd_m": 169.1,
         "tech_overlays": [
           "seismic_resilience",
           "smart_monitoring",
@@ -17970,7 +18169,7 @@
       "applies": true,
       "commissioning_year": 2027,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.2,
       "rationale": "Strategic road bridge; no toll revenues but public economic value supports availability payment",
       "supportable_debt_usd_m": 25,
@@ -17988,9 +18187,9 @@
       "missile_strike",
       "moderate"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_POBYEDA_RESIDENTIAL_2022_03_01",
@@ -18015,8 +18214,8 @@
       "re_damage_count": 0,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -18056,19 +18255,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 300.0,
-        "central_usd_m": 791.2,
-        "high_usd_m": 1283.4
+        "low_usd_m": 320.7,
+        "central_usd_m": 845.8,
+        "high_usd_m": 1372.0
       },
       "code_compliant": {
-        "low_usd_m": 344.7,
-        "central_usd_m": 974.2,
-        "high_usd_m": 1603.7
+        "low_usd_m": 368.5,
+        "central_usd_m": 1041.4,
+        "high_usd_m": 1714.4
       },
       "build_back_better": {
-        "low_usd_m": 389.5,
-        "central_usd_m": 1221.4,
-        "high_usd_m": 2053.2,
+        "low_usd_m": 416.4,
+        "central_usd_m": 1305.7,
+        "high_usd_m": 2194.9,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -18176,9 +18375,9 @@
       "large_scale",
       "apartment_blocks"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_POLYTECHNIC_2022_10_09",
@@ -18203,8 +18402,8 @@
       "re_damage_count": 1,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -18244,19 +18443,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 30.2,
-        "central_usd_m": 51.8,
-        "high_usd_m": 74.4
+        "low_usd_m": 33.9,
+        "central_usd_m": 58.1,
+        "high_usd_m": 83.5
       },
       "code_compliant": {
-        "low_usd_m": 34.5,
-        "central_usd_m": 63.6,
-        "high_usd_m": 92.7
+        "low_usd_m": 38.7,
+        "central_usd_m": 71.4,
+        "high_usd_m": 104.0
       },
       "build_back_better": {
-        "low_usd_m": 38.8,
-        "central_usd_m": 78.7,
-        "high_usd_m": 118.6,
+        "low_usd_m": 43.5,
+        "central_usd_m": 88.3,
+        "high_usd_m": 133.1,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -18365,9 +18564,9 @@
       "missile_strike",
       "moderate"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_REGIONAL_HOSPITAL_2022_10_09",
@@ -18391,9 +18590,8 @@
       "destruction_level": "moderate",
       "re_damage_count": 2,
       "verified_by": [
-        "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -18429,19 +18627,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 62.5,
-        "central_usd_m": 108.9,
-        "high_usd_m": 155.3
+        "low_usd_m": 70.1,
+        "central_usd_m": 122.2,
+        "high_usd_m": 174.2
       },
       "code_compliant": {
-        "low_usd_m": 72.2,
-        "central_usd_m": 132.6,
-        "high_usd_m": 194.1
+        "low_usd_m": 81.0,
+        "central_usd_m": 148.8,
+        "high_usd_m": 217.8
       },
       "build_back_better": {
-        "low_usd_m": 81.9,
-        "central_usd_m": 163.9,
-        "high_usd_m": 245.8,
+        "low_usd_m": 91.9,
+        "central_usd_m": 183.9,
+        "high_usd_m": 275.8,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -18533,7 +18731,7 @@
       "applies": true,
       "commissioning_year": 2028,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.2,
       "rationale": "Regional tertiary care; availability payment from Oblast budget supports debt service",
       "supportable_debt_usd_m": 42,
@@ -18551,9 +18749,9 @@
       "missile_strike",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_WATER_SUPPLY_2022_10_01",
@@ -18578,8 +18776,8 @@
       "re_damage_count": 3,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -18626,19 +18824,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 62.5,
-        "central_usd_m": 103.5,
-        "high_usd_m": 144.5
+        "low_usd_m": 97.1,
+        "central_usd_m": 160.8,
+        "high_usd_m": 224.6
       },
       "code_compliant": {
-        "low_usd_m": 72.2,
-        "central_usd_m": 126.1,
-        "high_usd_m": 180.1
+        "low_usd_m": 112.2,
+        "central_usd_m": 196.0,
+        "high_usd_m": 279.9
       },
       "build_back_better": {
-        "low_usd_m": 81.9,
-        "central_usd_m": 155.3,
-        "high_usd_m": 228.6,
+        "low_usd_m": 127.3,
+        "central_usd_m": 241.3,
+        "high_usd_m": 355.2,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -18731,7 +18929,7 @@
       "applies": true,
       "commissioning_year": 2027,
       "construction_period_years": 2,
-      "coupon_pct": 5,
+      "coupon_pct": 5.0,
       "dscr": 1.2,
       "rationale": "Municipal water utility; tariff revenue supports partial debt service; EBRD municipal lending precedent well established in Ukraine",
       "supportable_debt_usd_m": 38,
@@ -18750,9 +18948,9 @@
       "moderate",
       "re_damaged"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZMIIVSKA_TPP_2024_03_22",
@@ -18777,8 +18975,9 @@
       "re_damage_count": 2,
       "verified_by": [
         "KSE",
-        "UN_OCHA",
-        "UA_GOV"
+        "PRESS",
+        "UA_GOV",
+        "UN_OCHA"
       ],
       "evidence_sources": [
         {
@@ -18818,19 +19017,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1687.4,
-        "central_usd_m": 3053.0,
-        "high_usd_m": 4417.2
+        "low_usd_m": 2247.6,
+        "central_usd_m": 4066.6,
+        "high_usd_m": 5883.7
       },
       "code_compliant": {
-        "low_usd_m": 1940.7,
-        "central_usd_m": 3731.6,
-        "high_usd_m": 5522.6
+        "low_usd_m": 2585.0,
+        "central_usd_m": 4970.5,
+        "high_usd_m": 7356.1
       },
       "build_back_better": {
-        "low_usd_m": 2193.9,
-        "central_usd_m": 4631.3,
-        "high_usd_m": 7068.6
+        "low_usd_m": 2922.3,
+        "central_usd_m": 6168.9,
+        "high_usd_m": 9415.4
       }
     },
     "financing_structures": {
@@ -18947,8 +19146,8 @@
       "re_damaged",
       "grid_critical"
     ],
-    "last_reviewed": "2026-10-22",
+    "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   }
 ]

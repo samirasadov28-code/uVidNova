@@ -1,0 +1,85 @@
+{
+  "asset_id": "HV_SUBSTATIONS_6REGIONS_2026_11_30",
+  "reporting_status": "not_yet_assessed",
+  "name": {
+    "en": "High-Voltage Substations — Six Regions, 30 November 2026 Strike",
+    "uk": "Високовольтні підстанції — шість областей, удар 30 листопада 2026"
+  },
+  "location": {
+    "lat": 49.0,
+    "lon": 32.0,
+    "oblast": "Multiple",
+    "raion": null,
+    "settlement": "Multiple (Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne, Sumy oblasts)",
+    "address_en": "Six substations across Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy oblasts (specific locations not disclosed)"
+  },
+  "asset_type": "energy.transmission_substation",
+  "sector": "energy_and_power",
+  "damage": {
+    "incident_date": "2026-11-30",
+    "incident_type": "missile_strike",
+    "destruction_level": "moderate",
+    "re_damage_count": 0,
+    "verified_by": [
+      "UA_GOV",
+      "PRESS"
+    ],
+    "evidence_sources": [
+      {
+        "title": "LB.ua: Russia strikes energy infrastructure in multiple regions (30 Nov 2026)",
+        "url": "https://en.lb.ua/news/2026/11/30/52146_russia_strikes_energy.html",
+        "source_code": "PRESS"
+      },
+      {
+        "title": "Yahoo News / Reuters: Russia hits energy sites in six regions (30 Nov 2026)",
+        "url": "https://www.yahoo.com/news/world/articles/russia-hits-energy-sites-six-131957733.html",
+        "source_code": "PRESS"
+      }
+    ]
+  },
+  "wartime_status": {
+    "lifecycle": "documented",
+    "rebuildability": "rebuildable",
+    "de_risking": [
+      "MIGA_WAR",
+      "EU_FACILITY_FIRST_LOSS"
+    ],
+    "sovereign_risk_band": "elevated"
+  },
+  "physical_specs": {
+    "substation_count": {
+      "value": 6,
+      "unit": "units",
+      "source": "extracted_from_source",
+      "ref": "PM Koretskyi Telegram, 30 Nov 2026: six major high-voltage substations targeted; outages confirmed in up to nine regions"
+    }
+  },
+  "cost_paths": {
+    "not_yet_assessed": true,
+    "note": "Cost assessment pending. Six separate high-voltage substations in six different oblasts. Individual substation identities not publicly disclosed. External power to Zaporizhzhia NPP cut (17th time in 2026). PM Koretskyi confirmed damage in 12 regions total."
+  },
+  "financing_structures": {},
+  "donor_pathway": {
+    "united24_url": null,
+    "mriya_url": null,
+    "vetted_ngos": []
+  },
+  "tags": [
+    "energy",
+    "substation",
+    "transmission",
+    "dnipropetrovsk",
+    "zhytomyr",
+    "kirovohrad",
+    "mykolaiv",
+    "rivne",
+    "sumy",
+    "not_yet_assessed",
+    "november_2026",
+    "escalation_2026",
+    "zaporizhzhia_npp"
+  ],
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "Not yet assessed. Source: PM Koretskyi Telegram and credible news reporting, 30 Nov 2026."
+}

@@ -21,23 +21,24 @@
     "re_damage_count": 2,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "UA_GOV"
+      "PRESS",
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "Centrenergo: Zmiivska TPP destroyed by Russian strikes",
-        "url": "https://centrenergo.com/en/news/zmiivska-tpp",
+        "title": "Reuters: Centrenergo power firm hit by Russian attacks, repairs could take 18 months (March 2024)",
+        "url": "https://www.reuters.com/world/europe/ukraine-power-firm-hit-by-russian-attacks-warns-repairs-could-take-18-months-2024-03-30/",
         "source_code": "eRECOVERY"
       },
       {
-        "title": "KSE Institute: DTEK and Centrenergo Infrastructure Damage 2024",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-energy-2024",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "UN OCHA Ukraine Situation Report — Energy Attacks March 2024",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-situation-report-march-2024",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
@@ -62,19 +63,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 1206,
-      "central_usd_m": 2182,
-      "high_usd_m": 3157
+      "low_usd_m": 2247.6,
+      "central_usd_m": 4066.6,
+      "high_usd_m": 5883.7
     },
     "code_compliant": {
-      "low_usd_m": 1387,
-      "central_usd_m": 2667,
-      "high_usd_m": 3947
+      "low_usd_m": 2585.0,
+      "central_usd_m": 4970.5,
+      "high_usd_m": 7356.1
     },
     "build_back_better": {
-      "low_usd_m": 1568,
-      "central_usd_m": 3310,
-      "high_usd_m": 5052
+      "low_usd_m": 2922.3,
+      "central_usd_m": 6168.9,
+      "high_usd_m": 9415.4
     }
   },
   "financing_structures": {
@@ -191,6 +192,7 @@
     "re_damaged",
     "grid_critical"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

@@ -20,19 +20,19 @@
     "destruction_level": "severe",
     "re_damage_count": 4,
     "verified_by": [
-      "UN_OCHA",
       "KSE",
-      "UA_GOV"
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "KSE Institute: Mykolaiv Industrial and Transport Infrastructure Damage",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-mykolaiv-industrial",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "UN OCHA Ukraine: Mykolaiv Situation Report",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-mykolaiv-situation-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
@@ -62,19 +62,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 4,
-      "central_usd_m": 10,
-      "high_usd_m": 17
+      "low_usd_m": 5.3,
+      "central_usd_m": 13.2,
+      "high_usd_m": 22.5
     },
     "code_compliant": {
-      "low_usd_m": 4,
-      "central_usd_m": 13,
-      "high_usd_m": 21
+      "low_usd_m": 5.3,
+      "central_usd_m": 17.2,
+      "high_usd_m": 27.8
     },
     "build_back_better": {
-      "low_usd_m": 5,
-      "central_usd_m": 16,
-      "high_usd_m": 27
+      "low_usd_m": 6.5,
+      "central_usd_m": 21.1,
+      "high_usd_m": 35.7
     }
   },
   "financing_structures": {
@@ -159,7 +159,7 @@
     "applies": true,
     "commissioning_year": 2029,
     "construction_period_years": 3,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.2,
     "rationale": "Transport infrastructure; concessional revenue model; Trust secures construction-phase debt service",
     "supportable_debt_usd_m": 2.9,
@@ -179,6 +179,7 @@
     "re_damaged",
     "industrial"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

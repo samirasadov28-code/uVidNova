@@ -21,18 +21,18 @@
     "re_damage_count": 0,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "UA_GOV"
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "KSE Institute: Irpin Residential Damage Assessment",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-irpin",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "UN OCHA Ukraine: Irpin Post-Liberation Situation Report",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-irpin-assessment-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
@@ -62,19 +62,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 138,
-      "central_usd_m": 284,
-      "high_usd_m": 431
+      "low_usd_m": 150.0,
+      "central_usd_m": 308.7,
+      "high_usd_m": 468.5
     },
     "code_compliant": {
-      "low_usd_m": 158,
-      "central_usd_m": 349,
-      "high_usd_m": 539
+      "low_usd_m": 171.8,
+      "central_usd_m": 379.4,
+      "high_usd_m": 585.9
     },
     "build_back_better": {
-      "low_usd_m": 179,
-      "central_usd_m": 434,
-      "high_usd_m": 690
+      "low_usd_m": 194.6,
+      "central_usd_m": 471.9,
+      "high_usd_m": 750.1
     }
   },
   "financing_structures": {
@@ -176,6 +176,7 @@
     "ground_combat",
     "liberated"
   ],
-  "last_reviewed": "2026-05-17",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

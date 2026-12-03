@@ -21,24 +21,24 @@
     "re_damage_count": 0,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "UA_GOV"
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "KSE Institute: Russia Will Pay — Kharkiv residential damage tracker 2024",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "UN OCHA Ukraine Situation Report — Kharkiv Oblast residential",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-kharkiv-sitrep-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
   },
   "wartime_status": {
-    "lifecycle": "assessed",
+    "lifecycle": "funded",
     "rebuildability": "rebuildable",
     "de_risking": [
       "MIGA_WAR",
@@ -63,20 +63,24 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 217,
-      "central_usd_m": 559,
-      "high_usd_m": 900
+      "low_usd_m": 235.9,
+      "central_usd_m": 607.7,
+      "high_usd_m": 978.5
     },
     "code_compliant": {
-      "low_usd_m": 250,
-      "central_usd_m": 688,
-      "high_usd_m": 1125
+      "low_usd_m": 271.7,
+      "central_usd_m": 748.0,
+      "high_usd_m": 1223.0
     },
     "build_back_better": {
-      "low_usd_m": 282,
-      "central_usd_m": 862,
-      "high_usd_m": 1441,
-      "tech_overlays": ["passive_house_standard", "modular_construction", "district_heating_upgrade"]
+      "low_usd_m": 306.6,
+      "central_usd_m": 936.0,
+      "high_usd_m": 1566.5,
+      "tech_overlays": [
+        "passive_house_standard",
+        "modular_construction",
+        "district_heating_upgrade"
+      ]
     }
   },
   "financing_structures": {
@@ -96,9 +100,13 @@
       "private_equity_pct": 5,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "code_compliant": {
@@ -117,9 +125,13 @@
       "private_equity_pct": 5,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "build_back_better": {
@@ -138,18 +150,24 @@
       "private_equity_pct": 3,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "rationale": "Extends SALTIVKA_DISTRICT_KHARKIV reconstruction programme; complements existing Saltivka anchor asset; EBRD Green Cities Kharkiv programme applicable; passive-house standard",
-      "comparable_projects": ["SALTIVKA_DISTRICT_KHARKIV_2022_02_24"]
+      "comparable_projects": [
+        "SALTIVKA_DISTRICT_KHARKIV_2022_02_24"
+      ]
     }
   },
   "reparations_layer": {
     "applies": true,
     "commissioning_year": 2029,
     "construction_period_years": 3,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.25,
     "rationale": "District-scale housing; rental revenue insufficient at wartime income levels; Trust bridges debt-service gap",
     "supportable_debt_usd_m": 167.9,
@@ -168,6 +186,7 @@
     "apartment_blocks",
     "saltivka_adjacent"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

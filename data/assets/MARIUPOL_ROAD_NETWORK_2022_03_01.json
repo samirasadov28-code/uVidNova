@@ -25,13 +25,13 @@
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine Flash Update — Mariupol Siege Infrastructure Damage",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-flash-update-mariupol-infrastructure-march-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Mariupol Transport Infrastructure Damage Assessment 2022",
-        "url": "https://kse.ua/wp-content/uploads/2022/07/KSE_Mariupol_Transport_Damage.pdf",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -61,19 +61,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 195,
-      "central_usd_m": 342,
-      "high_usd_m": 490
+      "low_usd_m": 257.4,
+      "central_usd_m": 451.5,
+      "high_usd_m": 647.0
     },
     "code_compliant": {
-      "low_usd_m": 224,
-      "central_usd_m": 418,
-      "high_usd_m": 612
+      "low_usd_m": 295.8,
+      "central_usd_m": 551.8,
+      "high_usd_m": 808.0
     },
     "build_back_better": {
-      "low_usd_m": 253,
-      "central_usd_m": 513,
-      "high_usd_m": 773,
+      "low_usd_m": 334.0,
+      "central_usd_m": 677.3,
+      "high_usd_m": 1020.6,
       "tech_overlays": [
         "smart_traffic_management",
         "ev_charging_infrastructure",
@@ -185,6 +185,7 @@
     "severe",
     "occupied"
   ],
-  "last_reviewed": "2026-05-19",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

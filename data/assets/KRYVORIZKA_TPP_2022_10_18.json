@@ -21,23 +21,24 @@
     "re_damage_count": 3,
     "verified_by": [
       "KSE",
+      "PRESS",
       "UA_GOV",
       "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "DTEK Energy: October 2022 infrastructure attack damage report",
-        "url": "https://dtek.com/en/media/news/october-2022-attack/",
+        "title": "Reuters: Ukrainian energy ministry halts energy exports due to Russian missile strikes (10 Oct 2022)",
+        "url": "https://www.reuters.com/business/energy/ukrainian-energy-ministry-halts-energy-exports-due-russian-missile-strikes-2022-10-10/",
         "source_code": "eRECOVERY"
       },
       {
-        "title": "KSE Institute: Ukraine Energy Infrastructure Damage Tracker",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "UN OCHA Ukraine Flash Update — October 2022 Energy Attacks",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-flash-update-october-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
@@ -62,19 +63,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 778,
-      "central_usd_m": 1602,
-      "high_usd_m": 2426
+      "low_usd_m": 1450.0,
+      "central_usd_m": 2985.7,
+      "high_usd_m": 4521.3
     },
     "code_compliant": {
-      "low_usd_m": 895,
-      "central_usd_m": 1964,
-      "high_usd_m": 3032
+      "low_usd_m": 1668.1,
+      "central_usd_m": 3660.3,
+      "high_usd_m": 5650.7
     },
     "build_back_better": {
-      "low_usd_m": 1012,
-      "central_usd_m": 2447,
-      "high_usd_m": 3881
+      "low_usd_m": 1886.1,
+      "central_usd_m": 4560.5,
+      "high_usd_m": 7233.0
     }
   },
   "financing_structures": {
@@ -190,6 +191,7 @@
     "large_scale",
     "re_damaged"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

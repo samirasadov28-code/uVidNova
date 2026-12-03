@@ -6,7 +6,7 @@
   },
   "location": {
     "lat": 47.1005,
-    "lon": 37.5620,
+    "lon": 37.562,
     "oblast": "Donetsk",
     "raion": null,
     "settlement": "Mariupol",
@@ -21,24 +21,18 @@
     "re_damage_count": 0,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "BELLINGCAT"
+      "UNOSAT"
     ],
     "evidence_sources": [
       {
-        "title": "KSE Institute: Russia Will Pay — Mariupol residential sector damage estimate",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "Mariupol City Council damage estimate 2022 (pre-occupation data)",
-        "url": "https://www.mariupol-city.gov.ua/news/damage-2022",
+        "title": "UNOSAT Damage Assessment Overview Map - Mariupolska Hromada, Donetsk Oblast",
+        "url": "https://reliefweb.int/map/ukraine/unosat-damage-assessment-overview-map-ukraine-mariupolska-hromada-donetsk-oblast-0",
         "source_code": "eRECOVERY"
-      },
-      {
-        "title": "Bellingcat: Mariupol residential destruction satellite analysis",
-        "url": "https://www.bellingcat.com/news/2022/04/mariupol-residential",
-        "source_code": "BELLINGCAT"
       }
     ]
   },
@@ -66,20 +60,24 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 2449,
-      "central_usd_m": 4514,
-      "high_usd_m": 6579
+      "low_usd_m": 2662.3,
+      "central_usd_m": 4907.2,
+      "high_usd_m": 7152.1
     },
     "code_compliant": {
-      "low_usd_m": 2817,
-      "central_usd_m": 5521,
-      "high_usd_m": 8224
+      "low_usd_m": 3062.4,
+      "central_usd_m": 6000.9,
+      "high_usd_m": 8940.5
     },
     "build_back_better": {
-      "low_usd_m": 3184,
-      "central_usd_m": 6856,
-      "high_usd_m": 10527,
-      "tech_overlays": ["passive_house_standard", "modular_construction", "district_heating_upgrade"]
+      "low_usd_m": 3461.4,
+      "central_usd_m": 7452.2,
+      "high_usd_m": 11444.1,
+      "tech_overlays": [
+        "passive_house_standard",
+        "modular_construction",
+        "district_heating_upgrade"
+      ]
     }
   },
   "financing_structures": {
@@ -101,7 +99,9 @@
         "applicable": false,
         "providers": []
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "code_compliant": {
@@ -122,7 +122,9 @@
         "applicable": false,
         "providers": []
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "build_back_better": {
@@ -143,7 +145,9 @@
         "applicable": false,
         "providers": []
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "rationale": "Pipeline-only asset while occupied; financing structures documented for post-liberation planning; IFI participation contingent on territorial control and de-occupation verification",
       "comparable_projects": []
     }
@@ -152,7 +156,7 @@
     "applies": true,
     "commissioning_year": 2035,
     "construction_period_years": 5,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.25,
     "rationale": "Largest-scale occupied residential asset; pipeline-only; Trust availability-payment contingent on liberation and de-occupation verification",
     "supportable_debt_usd_m": 1354.5,
@@ -172,6 +176,7 @@
     "pipeline_only",
     "apartment_blocks"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

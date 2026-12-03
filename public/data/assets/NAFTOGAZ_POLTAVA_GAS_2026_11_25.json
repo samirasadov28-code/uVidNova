@@ -1,0 +1,80 @@
+{
+  "asset_id": "NAFTOGAZ_POLTAVA_GAS_2026_11_25",
+  "reporting_status": "not_yet_assessed",
+  "name": {
+    "en": "Naftogaz Gas Production Facility, Poltava Oblast — November 2026 Strike",
+    "uk": "Газовидобувний об'єкт Нафтогазу, Полтавська область — удар листопад 2026"
+  },
+  "location": {
+    "lat": 49.6,
+    "lon": 34.6,
+    "oblast": "Poltava",
+    "raion": null,
+    "settlement": "Undisclosed",
+    "address_en": "Poltava Oblast (specific site not disclosed for operational security)"
+  },
+  "asset_type": "energy.gas_production_facility",
+  "sector": "energy_and_power",
+  "damage": {
+    "incident_date": "2026-11-25",
+    "incident_type": "drone_strike",
+    "destruction_level": "moderate",
+    "re_damage_count": 2,
+    "verified_by": [
+      "NAFTOGAZ_PRESS",
+      "PRESS"
+    ],
+    "evidence_sources": [
+      {
+        "title": "US News / Reuters: Russian attack damages Ukraine's energy and gas sites (25 Nov 2026)",
+        "url": "https://www.usnews.com/news/world/articles/2026-11-25/russian-attack-damages-ukraines-energy-and-gas-sites-cuts-power-in-five-regions",
+        "source_code": "PRESS"
+      },
+      {
+        "title": "QNCNews: Russian strikes halt generation at DTEK plant and set gas production site ablaze in Ukraine (25–26 Nov 2026)",
+        "url": "https://qncnews.com/2026/11/26/russian-strikes-halt-generation-at-dtek-plant-and-set-gas-production-site-ablaze-in-ukraine/",
+        "source_code": "PRESS"
+      }
+    ]
+  },
+  "wartime_status": {
+    "lifecycle": "documented",
+    "rebuildability": "rebuildable",
+    "de_risking": [
+      "MIGA_WAR",
+      "UA_GUARANTEE"
+    ],
+    "sovereign_risk_band": "elevated"
+  },
+  "physical_specs": {
+    "daily_production_mcm": {
+      "value": null,
+      "unit": "mcm/day",
+      "source": "pending_data",
+      "ref": "Production capacity not disclosed; facility is one of Naftogaz's Poltava Oblast gas production sites. Naftogaz has sustained 800+ attacks since Feb 2022."
+    }
+  },
+  "cost_paths": {
+    "not_yet_assessed": true,
+    "note": "Cost assessment pending. Facility set ablaze by drone strike, production halted. Specific site within Poltava Oblast not publicly identified by Naftogaz. Third strike on Naftogaz Poltava assets in November 2026 alone (previous strikes Nov 14 and Nov 18)."
+  },
+  "financing_structures": {},
+  "donor_pathway": {
+    "united24_url": null,
+    "mriya_url": null,
+    "vetted_ngos": []
+  },
+  "tags": [
+    "energy",
+    "gas",
+    "naftogaz",
+    "poltava",
+    "not_yet_assessed",
+    "november_2026",
+    "escalation_2026",
+    "drone_strike"
+  ],
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "Not yet assessed. Source: Naftogaz press statements and credible news reporting, 25 Nov 2026."
+}

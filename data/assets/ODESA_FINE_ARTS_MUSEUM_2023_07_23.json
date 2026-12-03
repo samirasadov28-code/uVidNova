@@ -20,14 +20,13 @@
     "destruction_level": "moderate",
     "re_damage_count": 1,
     "verified_by": [
-      "UN_OCHA",
       "UA_GOV",
-      "KSE"
+      "UNESCO"
     ],
     "evidence_sources": [
       {
-        "title": "UNESCO: Odesa Cultural Heritage Damage July 2023",
-        "url": "https://www.unesco.org/en/articles/odesa-cultural-damage-july-2023",
+        "title": "UNESCO: UNESCO strongly condemns repeated attacks against cultural heritage in Odesa, including World Heritage (July 2023)",
+        "url": "https://www.unesco.org/en/articles/odesa-unesco-strongly-condemns-repeated-attacks-against-cultural-heritage-including-world-heritage",
         "source_code": "OCHA"
       },
       {
@@ -62,19 +61,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 16,
-      "central_usd_m": 68,
-      "high_usd_m": 121
+      "low_usd_m": 19.4,
+      "central_usd_m": 82.2,
+      "high_usd_m": 146.4
     },
     "code_compliant": {
-      "low_usd_m": 18,
-      "central_usd_m": 84,
-      "high_usd_m": 151
+      "low_usd_m": 21.8,
+      "central_usd_m": 101.7,
+      "high_usd_m": 182.7
     },
     "build_back_better": {
-      "low_usd_m": 21,
-      "central_usd_m": 107,
-      "high_usd_m": 193
+      "low_usd_m": 25.4,
+      "central_usd_m": 129.5,
+      "high_usd_m": 233.5
     }
   },
   "financing_structures": {
@@ -160,7 +159,7 @@
     "applies": true,
     "commissioning_year": 2030,
     "construction_period_years": 4,
-    "coupon_pct": 4.0,
+    "coupon_pct": 4,
     "dscr": 1.3,
     "rationale": "Cultural heritage; zero commercial cashflow; extended 30-year tenor reflects conservation-grade asset life",
     "supportable_debt_usd_m": 21.4,
@@ -180,6 +179,7 @@
     "art_collection",
     "unesco_world_heritage_city"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }
