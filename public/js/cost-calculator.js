@@ -200,7 +200,7 @@ export async function renderCostWorking(asset, container) {
         </tbody>
       </table>
       <p class="calc-disclaimer">
-        Figures are estimates derived from RDNA3 unit-cost benchmarks and named multiplier tables.
+        Figures are estimates derived from RDNA5 unit-cost benchmarks and named multiplier tables.
         They are not procurement quotes. Central value = arithmetic mean of low and high.
       </p>
     </div>`;

@@ -105,17 +105,20 @@ const DE_RISKING_LABELS = {
 
 function renderIdentity(a) {
   const reCount = a.damage?.re_damage_count ?? 0;
+  const isNotYetAssessed = a.reporting_status === 'not_yet_assessed';
   const name = a.name?.en ?? a.asset_id;
   const nameUk = a.name?.uk ?? '';
+  const lifecycleLabel = isNotYetAssessed ? 'Reported, not yet assessed' : (LIFECYCLE_LABELS[a.wartime_status?.lifecycle] ?? a.wartime_status?.lifecycle);
   return `
     <section class="asset-section" id="identity">
       <h1 class="asset-name">${esc(name)}</h1>
       ${nameUk ? `<p class="asset-name-uk">${esc(nameUk)}</p>` : ''}
-      ${reCount >= 2 ? `<div class="redamage-alert">⚠ Re-damaged ${reCount} time(s) — material investor-information field</div>` : ''}
+      ${isNotYetAssessed ? `<div class="not-yet-assessed-alert">📋 Reported, not yet assessed — cost figures pending. Excluded from the documented pipeline total.</div>` : ''}
+      ${!isNotYetAssessed && reCount >= 2 ? `<div class="redamage-alert">⚠ Re-damaged ${reCount} time(s) — material investor-information field</div>` : ''}
       <div class="asset-badges">
         <span class="badge badge-sector">${esc(SECTOR_LABELS[a.sector] ?? a.sector)}</span>
         <span class="badge badge-type">${esc(a.asset_type)}</span>
-        <span class="badge badge-lifecycle">${esc(LIFECYCLE_LABELS[a.wartime_status?.lifecycle] ?? a.wartime_status?.lifecycle)}</span>
+        <span class="badge badge-lifecycle${isNotYetAssessed ? ' badge-not-assessed' : ''}">${esc(lifecycleLabel)}</span>
         <span class="badge badge-rebuild">${esc(REBUILDABILITY_LABELS[a.wartime_status?.rebuildability] ?? a.wartime_status?.rebuildability)}</span>
       </div>
     </section>`;
@@ -167,11 +170,14 @@ function renderDamage(a) {
 function renderWartimeStatus(a) {
   const w = a.wartime_status;
   const deRisking = (w.de_risking ?? []).map(k => DE_RISKING_LABELS[k] ?? k);
+  const lifecycleLabel = a.reporting_status === 'not_yet_assessed'
+    ? 'Reported, not yet assessed'
+    : (LIFECYCLE_LABELS[w.lifecycle] ?? w.lifecycle);
   return `
     <section class="asset-section" id="wartime-status">
       <h2>Wartime Status</h2>
       <table class="field-table">
-        <tr><th scope="row">Lifecycle stage</th><td>${esc(LIFECYCLE_LABELS[w.lifecycle] ?? w.lifecycle)}</td></tr>
+        <tr><th scope="row">Lifecycle stage</th><td>${esc(lifecycleLabel)}</td></tr>
         <tr><th scope="row">Rebuildability</th><td>${esc(REBUILDABILITY_LABELS[w.rebuildability] ?? w.rebuildability)}</td></tr>
         <tr><th scope="row">Sovereign risk band</th><td>${esc(w.sovereign_risk_band)}</td></tr>
         ${deRisking.length > 0 ? `<tr><th scope="row">De-risking instruments</th><td>${esc(deRisking.join('; '))}</td></tr>` : ''}

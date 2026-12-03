@@ -602,7 +602,30 @@ body.asset-page .asset-main {
 .badge-sector    { background: var(--colour-navy); color: #fff; }
 .badge-type      { background: var(--colour-bg); border: 1px solid var(--colour-border); color: var(--colour-text-muted); font-family: var(--font-mono); }
 .badge-lifecycle { background: #e8f4fd; color: #1a6aa1; }
+.badge-lifecycle.badge-not-assessed { background: #fff3cd; color: #856404; }
 .badge-rebuild   { background: #eafaf1; color: #196f3d; }
+.not-yet-assessed-alert {
+  background: #fff3cd;
+  border: 1.5px solid #ffc107;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: #664d03;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+.asset-list-separator {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--colour-text-muted);
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--colour-border);
+  border-bottom: 1px solid var(--colour-border);
+  background: var(--colour-bg);
+  margin: 0.25rem 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
 
 /* ── Field table ─────────────────────────────────────────────────────────────── */
 .field-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }

@@ -13909,7 +13909,7 @@
       "incident_date": "2026-11-25",
       "incident_type": "drone_strike",
       "destruction_level": "moderate",
-      "re_damage_count": 2,
+      "re_damage_count": 0,
       "verified_by": [
         "NAFTOGAZ_PRESS",
         "PRESS"

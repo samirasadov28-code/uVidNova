@@ -97,20 +97,23 @@ function field(label, value, note) {
 
 function renderIdentity(a) {
   const reCount = a.damage?.re_damage_count ?? 0;
+  const isNotYetAssessed = a.reporting_status === 'not_yet_assessed';
   const isUk = getLang() === 'uk' && a.name?.uk;
   const h1Name  = isUk ? a.name.uk : (a.name?.en ?? a.asset_id);
   const subName = isUk
     ? (a.name?.en ? `<p class="asset-name-sub">${escHtml(a.name.en)}</p>` : '')
     : (a.name?.uk ? `<p class="asset-name-uk">${escHtml(a.name.uk)}</p>` : '');
+  const lifecycleLabel = isNotYetAssessed ? 'Reported, not yet assessed' : (LIFECYCLE_LABELS[a.wartime_status?.lifecycle] ?? a.wartime_status?.lifecycle);
   return `
     <section class="asset-section" id="identity">
       <h1 class="asset-name">${escHtml(h1Name)}</h1>
       ${subName}
-      ${reCount >= 2 ? `<div class="redamage-alert">⚠ Re-damaged ${reCount} time(s) — material investor-information field</div>` : ''}
+      ${isNotYetAssessed ? `<div class="not-yet-assessed-alert">📋 Reported, not yet assessed — cost figures pending. Excluded from the documented pipeline total.</div>` : ''}
+      ${!isNotYetAssessed && reCount >= 2 ? `<div class="redamage-alert">⚠ Re-damaged ${reCount} time(s) — material investor-information field</div>` : ''}
       <div class="asset-badges">
         <span class="badge badge-sector">${escHtml(SECTOR_LABELS[a.sector] ?? a.sector)}</span>
         <span class="badge badge-type">${escHtml(a.asset_type)}</span>
-        <span class="badge badge-lifecycle">${escHtml(LIFECYCLE_LABELS[a.wartime_status?.lifecycle] ?? a.wartime_status?.lifecycle)}</span>
+        <span class="badge badge-lifecycle${isNotYetAssessed ? ' badge-not-assessed' : ''}">${escHtml(lifecycleLabel)}</span>
         <span class="badge badge-rebuild">${escHtml(REBUILDABILITY_LABELS[a.wartime_status?.rebuildability] ?? a.wartime_status?.rebuildability)}</span>
       </div>
     </section>`;
@@ -162,11 +165,14 @@ function renderDamage(a) {
 function renderWartimeStatus(a) {
   const w = a.wartime_status;
   const deRisking = (w.de_risking ?? []).map(k => DE_RISKING_LABELS[k] ?? k);
+  const lifecycleLabel = a.reporting_status === 'not_yet_assessed'
+    ? 'Reported, not yet assessed'
+    : (LIFECYCLE_LABELS[w.lifecycle] ?? w.lifecycle);
   return `
     <section class="asset-section" id="wartime-status">
       <h2>Wartime Status</h2>
       <table class="field-table">
-        ${field('Lifecycle stage', LIFECYCLE_LABELS[w.lifecycle] ?? w.lifecycle)}
+        ${field('Lifecycle stage', lifecycleLabel)}
         ${field('Rebuildability', REBUILDABILITY_LABELS[w.rebuildability] ?? w.rebuildability)}
         ${field('Sovereign risk band', w.sovereign_risk_band)}
         ${deRisking.length > 0 ? field('De-risking instruments', deRisking.join('; ')) : ''}
@@ -215,7 +221,7 @@ function renderCostPaths(a) {
       <h2>Reconstruction Cost Estimates</h2>
       ${pending ? `<p class="pending-note">⏳ Cost methodology pending. Figures are illustrative placeholders; unit-cost table (Weekend 2) not yet populated.</p>` : ''}
       <div class="disclaimer-inline" id="costDisclaimer">
-        Cost figures are estimates derived from published unit-cost benchmarks (RDNA3, KSE Institute) and named comparable Ukrainian precedents.
+        Cost figures are estimates derived from published unit-cost benchmarks (RDNA5, KSE Institute) and named comparable Ukrainian precedents.
         They are not guarantees, not procurement quotes, and not a substitute for transaction-level due diligence.
         All amounts in USD millions.
         <button class="disclaimer-inline-dismiss" onclick="this.closest('#costDisclaimer').remove()" aria-label="Dismiss">Understood</button>
@@ -370,7 +376,7 @@ function renderFinancing(a) {
   return `
     <section class="asset-section" id="financing">
       <h2>Financing Structures</h2>
-      <p class="section-note">Ten-tranche capital stack derived from sector × path templates (RDNA3, EU Facility, EBRD). All tranches sum to 100%.</p>
+      <p class="section-note">Ten-tranche capital stack derived from sector × path templates (RDNA5, EU Facility, EBRD). All tranches sum to 100%.</p>
       <div class="financing-grid">
         ${paths.map(path => {
           const s = fs?.[path];
