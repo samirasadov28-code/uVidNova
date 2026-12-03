@@ -21,18 +21,18 @@
     "re_damage_count": 0,
     "verified_by": [
       "KSE",
-      "UA_GOV",
-      "BELLINGCAT"
+      "PRESS",
+      "UA_GOV"
     ],
     "evidence_sources": [
       {
-        "title": "DTEK Energy: Ladyzhynska TPP destroyed by missile strikes April 2024",
-        "url": "https://dtek.com/en/media/news/ladyzhynska-tpp-destroyed/",
+        "title": "NV: Russian missile attack severely damaged all power units of Burshtyn and Ladyzhyn TPPs (April 2024)",
+        "url": "https://english.nv.ua/nation/russian-missile-attack-severely-damaged-all-power-units-of-burshtyn-and-ladyzhyn-tpps-50405199.html",
         "source_code": "eRECOVERY"
       },
       {
-        "title": "KSE Institute: DTEK Energy Infrastructure Damage — April 2024",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-energy-2024",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -57,19 +57,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 747,
-      "central_usd_m": 1330,
-      "high_usd_m": 1913
+      "low_usd_m": 1392.2,
+      "central_usd_m": 2478.7,
+      "high_usd_m": 3565.2
     },
     "code_compliant": {
-      "low_usd_m": 859,
-      "central_usd_m": 1625,
-      "high_usd_m": 2391
+      "low_usd_m": 1600.9,
+      "central_usd_m": 3028.6,
+      "high_usd_m": 4456.1
     },
     "build_back_better": {
-      "low_usd_m": 971,
-      "central_usd_m": 2016,
-      "high_usd_m": 3060
+      "low_usd_m": 1809.7,
+      "central_usd_m": 3757.2,
+      "high_usd_m": 5703.0
     }
   },
   "financing_structures": {
@@ -185,6 +185,7 @@
     "large_scale",
     "grid_critical"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

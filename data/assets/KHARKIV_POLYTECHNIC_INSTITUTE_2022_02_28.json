@@ -20,19 +20,19 @@
     "destruction_level": "moderate",
     "re_damage_count": 6,
     "verified_by": [
-      "UN_OCHA",
       "KSE",
+      "PRESS",
       "UA_GOV"
     ],
     "evidence_sources": [
       {
-        "title": "NTU KhPI: Damage Assessment Reports 2022–2024",
-        "url": "https://www.kpi.kharkov.ua/en/news/damage-assessment",
+        "title": "Censor.NET: Missile strike damaged 12 buildings of Kharkiv Polytechnic Institute (Jan 2023)",
+        "url": "https://censor.net/en/photonews/3467157/as_result_of_missile_strike_on_january_10_12_buildings_of_kharkiv_polytechnic_institute_were_damaged",
         "source_code": "eRECOVERY"
       },
       {
-        "title": "KSE Institute: Kharkiv Education Infrastructure",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-kharkiv-education",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -56,19 +56,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 143,
-      "central_usd_m": 351,
-      "high_usd_m": 559
+      "low_usd_m": 173.0,
+      "central_usd_m": 424.6,
+      "high_usd_m": 676.2
     },
     "code_compliant": {
-      "low_usd_m": 164,
-      "central_usd_m": 432,
-      "high_usd_m": 699
+      "low_usd_m": 198.4,
+      "central_usd_m": 522.6,
+      "high_usd_m": 845.7
     },
     "build_back_better": {
-      "low_usd_m": 186,
-      "central_usd_m": 540,
-      "high_usd_m": 895
+      "low_usd_m": 225.0,
+      "central_usd_m": 653.2,
+      "high_usd_m": 1082.7
     }
   },
   "financing_structures": {
@@ -157,7 +157,7 @@
     "coupon_pct": 4.5,
     "dscr": 1.2,
     "rationale": "Higher/secondary education; no monetisable revenue base; Trust payment underwrites EU concessional tranche",
-    "supportable_debt_usd_m": 108.0,
+    "supportable_debt_usd_m": 108,
     "tenor_years": 20
   },
   "donor_pathway": {
@@ -173,6 +173,7 @@
     "re_damaged",
     "technical"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

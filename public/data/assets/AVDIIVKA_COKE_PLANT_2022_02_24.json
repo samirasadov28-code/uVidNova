@@ -51,19 +51,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 886.6,
-      "central_usd_m": 1952.0,
-      "high_usd_m": 3017.4
+      "low_usd_m": 882.2,
+      "central_usd_m": 1942.2,
+      "high_usd_m": 3002.3
     },
     "code_compliant": {
-      "low_usd_m": 1020.2,
-      "central_usd_m": 2396.2,
-      "high_usd_m": 3772.2
+      "low_usd_m": 1015.1,
+      "central_usd_m": 2384.2,
+      "high_usd_m": 3753.3
     },
     "build_back_better": {
-      "low_usd_m": 1152.9,
-      "central_usd_m": 2990.1,
-      "high_usd_m": 4828.2
+      "low_usd_m": 1147.1,
+      "central_usd_m": 2975.1,
+      "high_usd_m": 4804.1
     }
   },
   "financing_structures": {
@@ -178,7 +178,7 @@
     "avdiivka",
     "occupied"
   ],
-  "last_reviewed": "2026-10-22",
+  "last_reviewed": "2026-12-03",
   "version": "1.0.0",
-  "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

@@ -20,25 +20,25 @@
     "destruction_level": "severe",
     "re_damage_count": 0,
     "verified_by": [
-      "KSE",
-      "UN_OCHA",
-      "UA_GOV"
+      "PRESS",
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "UA Ministry of Communities and Territories damage report — Dnipro January 2023",
-        "url": "https://www.minregion.gov.ua/napryamki-diyalnosti/dnipro-damage-jan-2023",
+        "title": "Associated Press: Dnipro apartment building strike death toll (Jan 2023)",
+        "url": "https://apnews.com/article/russia-ukraine-war-apartment-strike-death-toll-1b518f84fc4e70708d56e1a1ea708929",
         "source_code": "eRECOVERY"
       },
       {
-        "title": "UN OCHA Ukraine Flash Update — Dnipro residential strike January 2023",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-flash-update-jan-2023",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
   },
   "wartime_status": {
-    "lifecycle": "assessed",
+    "lifecycle": "under_reconstruction",
     "rebuildability": "rebuildable",
     "de_risking": [
       "MIGA_WAR",
@@ -62,20 +62,23 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 22,
-      "central_usd_m": 45,
-      "high_usd_m": 68
+      "low_usd_m": 25.0,
+      "central_usd_m": 54.3,
+      "high_usd_m": 83.7
     },
     "code_compliant": {
-      "low_usd_m": 25,
-      "central_usd_m": 55,
-      "high_usd_m": 85
+      "low_usd_m": 29.4,
+      "central_usd_m": 66.3,
+      "high_usd_m": 104.3
     },
     "build_back_better": {
-      "low_usd_m": 28,
-      "central_usd_m": 68,
-      "high_usd_m": 108,
-      "tech_overlays": ["passive_house_standard", "energy_efficiency_envelope"]
+      "low_usd_m": 32.6,
+      "central_usd_m": 82.6,
+      "high_usd_m": 133.7,
+      "tech_overlays": [
+        "passive_house_standard",
+        "energy_efficiency_envelope"
+      ]
     }
   },
   "financing_structures": {
@@ -95,9 +98,13 @@
       "private_equity_pct": 5,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "code_compliant": {
@@ -116,9 +123,13 @@
       "private_equity_pct": 5,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "build_back_better": {
@@ -137,9 +148,13 @@
       "private_equity_pct": 3,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "rationale": "Single high-rise building; eRecovery grant programme applicable for individual building; EU standard energy-efficiency upgrade qualifies for BBB track",
       "comparable_projects": []
     }
@@ -148,7 +163,7 @@
     "applies": true,
     "commissioning_year": 2027,
     "construction_period_years": 2,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.25,
     "rationale": "Single residential building; Trust bridges residual financing gap; relatively quick reconstruction programme",
     "supportable_debt_usd_m": 13.6,
@@ -166,6 +181,7 @@
     "apartment_blocks",
     "single_building"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

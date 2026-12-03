@@ -20,25 +20,19 @@
     "destruction_level": "severe",
     "re_damage_count": 0,
     "verified_by": [
-      "UN_OCHA",
-      "BELLINGCAT",
       "KSE",
-      "UA_GOV"
+      "UA_GOV",
+      "UNESCO"
     ],
     "evidence_sources": [
       {
-        "title": "UNESCO: Statement on Attack on Odesa UNESCO World Heritage Site",
-        "url": "https://www.unesco.org/en/articles/odesa-world-heritage-attack-july-2023",
+        "title": "UNESCO: UNESCO strongly condemns repeated attacks against cultural heritage in Odesa, including World Heritage (July 2023)",
+        "url": "https://www.unesco.org/en/articles/odesa-unesco-strongly-condemns-repeated-attacks-against-cultural-heritage-including-world-heritage",
         "source_code": "OCHA"
       },
       {
-        "title": "Bellingcat: Odesa UNESCO World Heritage Attack Analysis",
-        "url": "https://www.bellingcat.com/news/2023/07/23/odesa-cathedral-attack",
-        "source_code": "BELLINGCAT"
-      },
-      {
-        "title": "KSE Institute: Heritage Damage — Odesa Oblast",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-heritage-odesa",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -68,19 +62,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 19,
-      "central_usd_m": 90,
-      "high_usd_m": 162
+      "low_usd_m": 23.0,
+      "central_usd_m": 108.8,
+      "high_usd_m": 196.0
     },
     "code_compliant": {
-      "low_usd_m": 21,
-      "central_usd_m": 112,
-      "high_usd_m": 202
+      "low_usd_m": 25.4,
+      "central_usd_m": 135.5,
+      "high_usd_m": 244.4
     },
     "build_back_better": {
-      "low_usd_m": 24,
-      "central_usd_m": 142,
-      "high_usd_m": 259
+      "low_usd_m": 29.1,
+      "central_usd_m": 171.8,
+      "high_usd_m": 313.4
     }
   },
   "financing_structures": {
@@ -166,7 +160,7 @@
     "applies": true,
     "commissioning_year": 2030,
     "construction_period_years": 4,
-    "coupon_pct": 4.0,
+    "coupon_pct": 4,
     "dscr": 1.3,
     "rationale": "Cultural heritage; zero commercial cashflow; extended 30-year tenor reflects conservation-grade asset life",
     "supportable_debt_usd_m": 28.4,
@@ -184,6 +178,7 @@
     "missile_strike",
     "unesco_world_heritage_city"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

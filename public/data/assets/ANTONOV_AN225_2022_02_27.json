@@ -79,19 +79,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 311.4,
-      "central_usd_m": 652.7,
-      "high_usd_m": 995.1
+      "low_usd_m": 384.3,
+      "central_usd_m": 805.4,
+      "high_usd_m": 1228.0
     },
     "code_compliant": {
-      "low_usd_m": 357.4,
-      "central_usd_m": 800.3,
-      "high_usd_m": 1243.3
+      "low_usd_m": 441.0,
+      "central_usd_m": 987.6,
+      "high_usd_m": 1534.2
     },
     "build_back_better": {
-      "low_usd_m": 404.4,
-      "central_usd_m": 998.3,
-      "high_usd_m": 1592.1,
+      "low_usd_m": 499.0,
+      "central_usd_m": 1231.9,
+      "high_usd_m": 1964.7,
       "tech_overlays": [
         "hydrogen_propulsion_readiness",
         "advanced_avionics",
@@ -202,7 +202,7 @@
     "industrial_heritage",
     "unique_asset"
   ],
-  "last_reviewed": "2026-10-22",
+  "last_reviewed": "2026-12-03",
   "version": "1.0.0",
-  "cost_benchmark": "RDNA4 (World Bank/Government of Ukraine/EC/UN, Feb 2025); sector needs ratios applied over RDNA3-based estimates"
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

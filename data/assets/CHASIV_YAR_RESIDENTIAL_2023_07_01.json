@@ -25,13 +25,13 @@
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine Flash Update — Bakhmut-Chasiv Yar July 2023",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-flash-update-chasiv-yar-2023",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Donetsk Oblast Residential Damage — Chasiv Yar 2023",
-        "url": "https://kse.ua/wp-content/uploads/2023/09/KSE_ChasivYar_Residential.pdf",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -61,19 +61,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 168,
-      "central_usd_m": 330,
-      "high_usd_m": 492
+      "low_usd_m": 182.6,
+      "central_usd_m": 358.8,
+      "high_usd_m": 534.8
     },
     "code_compliant": {
-      "low_usd_m": 193,
-      "central_usd_m": 403,
-      "high_usd_m": 615
+      "low_usd_m": 209.8,
+      "central_usd_m": 438.1,
+      "high_usd_m": 668.6
     },
     "build_back_better": {
-      "low_usd_m": 218,
-      "central_usd_m": 495,
-      "high_usd_m": 772,
+      "low_usd_m": 237.0,
+      "central_usd_m": 538.1,
+      "high_usd_m": 839.3,
       "tech_overlays": [
         "passive_house_standard",
         "microgrid",
@@ -184,6 +184,7 @@
     "destroyed",
     "frontline_adjacent"
   ],
-  "last_reviewed": "2026-05-19",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

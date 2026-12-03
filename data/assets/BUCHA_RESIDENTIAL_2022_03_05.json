@@ -20,15 +20,15 @@
     "destruction_level": "severe",
     "re_damage_count": 0,
     "verified_by": [
+      "HRW",
       "KSE",
-      "UN_OCHA",
       "UA_GOV",
-      "BELLINGCAT"
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "KSE Institute: Bucha Residential and Infrastructure Damage Assessment",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-bucha",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
@@ -37,8 +37,8 @@
         "source_code": "OCHA"
       },
       {
-        "title": "UN OCHA Ukraine: Bucha Post-Liberation Assessment",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-bucha-assessment-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
@@ -68,19 +68,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 172,
-      "central_usd_m": 355,
-      "high_usd_m": 539
+      "low_usd_m": 187.0,
+      "central_usd_m": 385.9,
+      "high_usd_m": 585.9
     },
     "code_compliant": {
-      "low_usd_m": 198,
-      "central_usd_m": 436,
-      "high_usd_m": 674
+      "low_usd_m": 215.3,
+      "central_usd_m": 474.0,
+      "high_usd_m": 732.7
     },
     "build_back_better": {
-      "low_usd_m": 224,
-      "central_usd_m": 543,
-      "high_usd_m": 862
+      "low_usd_m": 243.5,
+      "central_usd_m": 590.3,
+      "high_usd_m": 937.1
     }
   },
   "financing_structures": {
@@ -183,6 +183,7 @@
     "liberated",
     "war_crime_documented"
   ],
-  "last_reviewed": "2026-05-17",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

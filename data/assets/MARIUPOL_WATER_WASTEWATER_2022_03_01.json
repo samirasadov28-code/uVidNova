@@ -19,19 +19,11 @@
     "incident_type": "artillery_shelling",
     "destruction_level": "destroyed",
     "re_damage_count": 0,
-    "verified_by": [
-      "KSE",
-      "UN_OCHA",
-      "BELLINGCAT"
-    ],
+    "verified_by": [],
     "evidence_sources": [
       {
         "title": "KSE Russia Will Pay — Mariupol infrastructure",
         "source_code": "KSE"
-      },
-      {
-        "title": "UN OCHA Ukraine Situation Reports — Mariupol siege",
-        "source_code": "OCHA"
       }
     ]
   },
@@ -59,19 +51,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 470,
-      "central_usd_m": 1102,
-      "high_usd_m": 1735
+      "low_usd_m": 787.4,
+      "central_usd_m": 1846.5,
+      "high_usd_m": 2907.1
     },
     "code_compliant": {
-      "low_usd_m": 540,
-      "central_usd_m": 1355,
-      "high_usd_m": 2169
+      "low_usd_m": 904.7,
+      "central_usd_m": 2270.2,
+      "high_usd_m": 3634.2
     },
     "build_back_better": {
-      "low_usd_m": 611,
-      "central_usd_m": 1694,
-      "high_usd_m": 2776
+      "low_usd_m": 1023.8,
+      "central_usd_m": 2838.4,
+      "high_usd_m": 4651.3
     }
   },
   "financing_structures": {
@@ -175,6 +167,7 @@
     "artillery_strike",
     "occupied"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

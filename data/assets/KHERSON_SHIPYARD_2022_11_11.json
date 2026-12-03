@@ -21,23 +21,23 @@
     "re_damage_count": 3,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "BELLINGCAT"
+      "UNOSAT",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine Situation Report — Kherson Liberation and Industrial Damage November 2022",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-situation-report-kherson-november-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Kherson Oblast Industrial Damage Assessment — November 2022",
-        "url": "https://kse.ua/wp-content/uploads/2023/01/KSE_Kherson_Industrial_Damage.pdf",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "Bellingcat: Kherson Industrial Zone — Satellite Damage Assessment",
-        "url": "https://www.bellingcat.com/news/2022/11/kherson-industrial-damage",
+        "title": "UNOSAT Damage Assessment - Kherson City (imagery analysis, published June 2023)",
+        "url": "https://reliefweb.int/map/ukraine/damage-assessment-over-kherson-city-khersonskyi-region-khersonska-oblast-ukraine-17-june-2023-imagery-analysis-17062023-published-26062023-v1",
         "source_code": "BELLINGCAT"
       }
     ]
@@ -68,19 +68,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 98,
-      "central_usd_m": 185,
-      "high_usd_m": 272
+      "low_usd_m": 91.7,
+      "central_usd_m": 173.2,
+      "high_usd_m": 254.7
     },
     "code_compliant": {
-      "low_usd_m": 113,
-      "central_usd_m": 226,
-      "high_usd_m": 340
+      "low_usd_m": 105.9,
+      "central_usd_m": 211.6,
+      "high_usd_m": 318.4
     },
     "build_back_better": {
-      "low_usd_m": 127,
-      "central_usd_m": 278,
-      "high_usd_m": 428,
+      "low_usd_m": 118.9,
+      "central_usd_m": 260.3,
+      "high_usd_m": 400.8,
       "tech_overlays": [
         "process_electrification",
         "modular_prefabrication",
@@ -199,6 +199,7 @@
     "severe",
     "re_damaged"
   ],
-  "last_reviewed": "2026-05-19",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

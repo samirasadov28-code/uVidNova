@@ -20,19 +20,19 @@
     "destruction_level": "severe",
     "re_damage_count": 2,
     "verified_by": [
-      "UN_OCHA",
       "KSE",
-      "UA_GOV"
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine: Kupyansk Post-Liberation Assessment",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-kupyansk-assessment",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Kharkiv Oblast Residential Damage",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-kharkiv",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -61,19 +61,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 107,
-      "central_usd_m": 225,
-      "high_usd_m": 343
+      "low_usd_m": 116.3,
+      "central_usd_m": 244.6,
+      "high_usd_m": 372.9
     },
     "code_compliant": {
-      "low_usd_m": 123,
-      "central_usd_m": 276,
-      "high_usd_m": 429
+      "low_usd_m": 133.7,
+      "central_usd_m": 300.1,
+      "high_usd_m": 466.4
     },
     "build_back_better": {
-      "low_usd_m": 139,
-      "central_usd_m": 344,
-      "high_usd_m": 549
+      "low_usd_m": 151.2,
+      "central_usd_m": 373.9,
+      "high_usd_m": 596.8
     }
   },
   "financing_structures": {
@@ -158,7 +158,7 @@
     "applies": true,
     "commissioning_year": 2028,
     "construction_period_years": 2,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.25,
     "rationale": "District-scale housing; rental revenue insufficient at wartime income levels; Trust bridges debt-service gap",
     "supportable_debt_usd_m": 68.8,
@@ -177,6 +177,7 @@
     "frontline",
     "re_damaged"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

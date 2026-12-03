@@ -20,19 +20,19 @@
     "destruction_level": "destroyed",
     "re_damage_count": 3,
     "verified_by": [
-      "UA_GOV",
-      "BELLINGCAT",
-      "KSE"
+      "KSE",
+      "PRESS",
+      "UA_GOV"
     ],
     "evidence_sources": [
       {
-        "title": "Bellingcat: Antonivka Bridge HIMARS Strike Analysis",
-        "url": "https://www.bellingcat.com/news/2022/07/27/antonivka-bridge-himars-strikes",
+        "title": "Associated Press: Antonivskyi bridge in Kherson region struck and damaged (July 2022)",
+        "url": "https://apnews.com/article/russia-ukraine-moscow-6a927f75ac4fdb854999d65139b9bd80",
         "source_code": "BELLINGCAT"
       },
       {
-        "title": "KSE Institute: Kherson Oblast Transport Infrastructure",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-transport-kherson",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -62,19 +62,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 470,
-      "central_usd_m": 1188,
-      "high_usd_m": 1906
+      "low_usd_m": 620.6,
+      "central_usd_m": 1568.5,
+      "high_usd_m": 2516.5
     },
     "code_compliant": {
-      "low_usd_m": 541,
-      "central_usd_m": 1461,
-      "high_usd_m": 2382
+      "low_usd_m": 714.2,
+      "central_usd_m": 1929.0,
+      "high_usd_m": 3145.0
     },
     "build_back_better": {
-      "low_usd_m": 611,
-      "central_usd_m": 1830,
-      "high_usd_m": 3049
+      "low_usd_m": 806.7,
+      "central_usd_m": 2416.2,
+      "high_usd_m": 4025.7
     }
   },
   "financing_structures": {
@@ -159,7 +159,7 @@
     "applies": true,
     "commissioning_year": 2029,
     "construction_period_years": 3,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.2,
     "rationale": "Transport infrastructure; concessional revenue model; Trust secures construction-phase debt service",
     "supportable_debt_usd_m": 329.4,
@@ -179,6 +179,7 @@
     "strategic",
     "re_damaged"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

@@ -19,18 +19,11 @@
     "incident_type": "artillery_shelling",
     "destruction_level": "destroyed",
     "re_damage_count": 0,
-    "verified_by": [
-      "KSE",
-      "BELLINGCAT"
-    ],
+    "verified_by": [],
     "evidence_sources": [
       {
         "title": "KSE Russia Will Pay — Bakhmut damage assessment",
         "source_code": "KSE"
-      },
-      {
-        "title": "Bellingcat Bakhmut city destruction documentation",
-        "source_code": "BELLINGCAT"
       }
     ]
   },
@@ -58,19 +51,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 80,
-      "central_usd_m": 187,
-      "high_usd_m": 295
+      "low_usd_m": 134.1,
+      "central_usd_m": 313.3,
+      "high_usd_m": 494.3
     },
     "code_compliant": {
-      "low_usd_m": 92,
-      "central_usd_m": 230,
-      "high_usd_m": 368
+      "low_usd_m": 154.2,
+      "central_usd_m": 385.4,
+      "high_usd_m": 616.6
     },
     "build_back_better": {
-      "low_usd_m": 104,
-      "central_usd_m": 288,
-      "high_usd_m": 471
+      "low_usd_m": 174.2,
+      "central_usd_m": 482.5,
+      "high_usd_m": 789.1
     }
   },
   "financing_structures": {
@@ -174,6 +167,7 @@
     "artillery_strike",
     "occupied"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

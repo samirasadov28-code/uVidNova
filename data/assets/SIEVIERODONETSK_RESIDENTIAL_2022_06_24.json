@@ -21,18 +21,17 @@
     "re_damage_count": 2,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "BELLINGCAT"
+      "PRESS"
     ],
     "evidence_sources": [
       {
-        "title": "KSE Institute: Russia Will Pay — Luhansk residential sector damage",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "Bellingcat: Sievierodonetsk destruction analysis 2022",
-        "url": "https://www.bellingcat.com/news/2022/07/sievierodonetsk-damage",
+        "title": "Reuters: All critical infrastructure in Sievierodonetsk destroyed (May 2022)",
+        "url": "https://www.reuters.com/world/europe/all-critical-infrastructure-ukraines-sievierodonetsk-destroyed-president-2022-05-29/",
         "source_code": "BELLINGCAT"
       }
     ]
@@ -62,20 +61,24 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 991,
-      "central_usd_m": 1827,
-      "high_usd_m": 2662
+      "low_usd_m": 1077.3,
+      "central_usd_m": 1985.0,
+      "high_usd_m": 2893.9
     },
     "code_compliant": {
-      "low_usd_m": 1139,
-      "central_usd_m": 2233,
-      "high_usd_m": 3327
+      "low_usd_m": 1238.2,
+      "central_usd_m": 2427.5,
+      "high_usd_m": 3616.9
     },
     "build_back_better": {
-      "low_usd_m": 1288,
-      "central_usd_m": 2774,
-      "high_usd_m": 4259,
-      "tech_overlays": ["passive_house_standard", "modular_construction", "district_heating_upgrade"]
+      "low_usd_m": 1400.2,
+      "central_usd_m": 3014.6,
+      "high_usd_m": 4630.1,
+      "tech_overlays": [
+        "passive_house_standard",
+        "modular_construction",
+        "district_heating_upgrade"
+      ]
     }
   },
   "financing_structures": {
@@ -95,9 +98,13 @@
       "private_equity_pct": 5,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "code_compliant": {
@@ -116,9 +123,13 @@
       "private_equity_pct": 5,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "build_back_better": {
@@ -137,9 +148,13 @@
       "private_equity_pct": 3,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "rationale": "Recently-liberated Luhansk territory; severe risk premium; EU Housing Pillar pipeline asset; financing contingent on stable territorial control",
       "comparable_projects": []
     }
@@ -148,7 +163,7 @@
     "applies": true,
     "commissioning_year": 2032,
     "construction_period_years": 4,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.25,
     "rationale": "Large-scale destroyed housing; rental revenue insufficient; Trust bridges debt-service gap; long construction programme assumed",
     "supportable_debt_usd_m": 548.4,
@@ -168,6 +183,7 @@
     "re_damaged",
     "apartment_blocks"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

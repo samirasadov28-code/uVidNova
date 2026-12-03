@@ -20,24 +20,24 @@
     "destruction_level": "destroyed",
     "re_damage_count": 0,
     "verified_by": [
-      "UN_OCHA",
       "KSE",
-      "BELLINGCAT"
+      "PRESS",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine Flash Update #50 — Kakhovka Dam Breach",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-flash-update-50-kakhovka-dam-breach-7-june-2023",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Damage Assessment — Kakhovka HPP",
-        "url": "https://kse.ua/about-the-school/news/kse-institute-damage-assessment",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "Bellingcat: Kakhovka Dam Destruction Investigation",
-        "url": "https://www.bellingcat.com/news/2023/06/06/kakhovka-dam-destroyed",
+        "title": "Reuters: Evidence suggests Russia blew Kakhovka dam (June 2023)",
+        "url": "https://www.reuters.com/world/europe/evidence-suggests-russia-blew-kakhovka-dam-ukraine-new-york-times-2023-06-18/",
         "source_code": "BELLINGCAT"
       }
     ]
@@ -79,19 +79,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 525,
-      "central_usd_m": 1032,
-      "high_usd_m": 1538
+      "low_usd_m": 978.5,
+      "central_usd_m": 1923.4,
+      "high_usd_m": 2866.3
     },
     "code_compliant": {
-      "low_usd_m": 604,
-      "central_usd_m": 1263,
-      "high_usd_m": 1922
+      "low_usd_m": 1125.7,
+      "central_usd_m": 2353.9,
+      "high_usd_m": 3582.0
     },
     "build_back_better": {
-      "low_usd_m": 683,
-      "central_usd_m": 1572,
-      "high_usd_m": 2461,
+      "low_usd_m": 1272.9,
+      "central_usd_m": 2929.7,
+      "high_usd_m": 4586.6,
       "tech_overlays": [
         "run_of_river_redesign",
         "fish_passage",
@@ -213,6 +213,7 @@
     "occupied",
     "catastrophic"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

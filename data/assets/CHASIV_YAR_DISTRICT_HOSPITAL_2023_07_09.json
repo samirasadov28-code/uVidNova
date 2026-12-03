@@ -25,13 +25,13 @@
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine Flash Update — Bakhmut-Chasiv Yar Humanitarian Situation July 2023",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-flash-update-chasiv-yar-july-2023",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Donetsk Oblast Healthcare Damage Tracker — 2023",
-        "url": "https://kse.ua/wp-content/uploads/2023/08/KSE_Donetsk_Healthcare_2023.pdf",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       }
     ]
@@ -61,19 +61,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 14,
-      "central_usd_m": 25,
-      "high_usd_m": 36
+      "low_usd_m": 16.9,
+      "central_usd_m": 30.3,
+      "high_usd_m": 43.5
     },
     "code_compliant": {
-      "low_usd_m": 16,
-      "central_usd_m": 31,
-      "high_usd_m": 45
+      "low_usd_m": 19.4,
+      "central_usd_m": 37.5,
+      "high_usd_m": 54.4
     },
     "build_back_better": {
-      "low_usd_m": 18,
-      "central_usd_m": 38,
-      "high_usd_m": 58,
+      "low_usd_m": 21.8,
+      "central_usd_m": 46.0,
+      "high_usd_m": 70.1,
       "tech_overlays": [
         "microgrid",
         "modular_clinical_units",
@@ -184,6 +184,7 @@
     "destroyed",
     "frontline_adjacent"
   ],
-  "last_reviewed": "2026-05-19",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

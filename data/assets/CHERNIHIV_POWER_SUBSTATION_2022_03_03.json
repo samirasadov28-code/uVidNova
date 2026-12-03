@@ -20,8 +20,7 @@
     "destruction_level": "moderate",
     "re_damage_count": 0,
     "verified_by": [
-      "KSE",
-      "UN_OCHA",
+      "IEA",
       "UA_GOV"
     ],
     "evidence_sources": [
@@ -31,8 +30,8 @@
         "source_code": "RDNA3"
       },
       {
-        "title": "Ukrenergo damage report — Chernihiv grid infrastructure 2022",
-        "url": "https://ukrenergo.energy.gov.ua/en/news/chernihiv-damage-2022",
+        "title": "IEA: Ukraine energy system under attack - Energy Security assessment",
+        "url": "https://www.iea.org/reports/ukraines-energy-security-and-the-coming-winter/ukraines-energy-system-under-attack",
         "source_code": "eRECOVERY"
       }
     ]
@@ -57,20 +56,23 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 6,
-      "central_usd_m": 18,
-      "high_usd_m": 30
+      "low_usd_m": 11.2,
+      "central_usd_m": 33.6,
+      "high_usd_m": 55.9
     },
     "code_compliant": {
-      "low_usd_m": 7,
-      "central_usd_m": 23,
-      "high_usd_m": 38
+      "low_usd_m": 13.1,
+      "central_usd_m": 41.0,
+      "high_usd_m": 70.9
     },
     "build_back_better": {
-      "low_usd_m": 8,
-      "central_usd_m": 29,
-      "high_usd_m": 49,
-      "tech_overlays": ["smart_grid_automation", "digital_relay_protection"]
+      "low_usd_m": 14.9,
+      "central_usd_m": 52.2,
+      "high_usd_m": 91.4,
+      "tech_overlays": [
+        "smart_grid_automation",
+        "digital_relay_protection"
+      ]
     }
   },
   "financing_structures": {
@@ -91,9 +93,13 @@
       "pri_wrap": {
         "applicable": true,
         "required": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["a_b_loan"],
+      "structure_patterns": [
+        "a_b_loan"
+      ],
       "comparable_projects": []
     },
     "code_compliant": {
@@ -113,9 +119,14 @@
       "pri_wrap": {
         "applicable": true,
         "required": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["a_b_loan", "blending_facility"],
+      "structure_patterns": [
+        "a_b_loan",
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "build_back_better": {
@@ -135,11 +146,19 @@
       "pri_wrap": {
         "applicable": true,
         "required": true,
-        "providers": ["MIGA_WAR", "EU_FACILITY_FIRST_LOSS"]
+        "providers": [
+          "MIGA_WAR",
+          "EU_FACILITY_FIRST_LOSS"
+        ]
       },
-      "structure_patterns": ["a_b_loan", "blending_facility"],
+      "structure_patterns": [
+        "a_b_loan",
+        "blending_facility"
+      ],
       "rationale": "EU Facility energy-security grant; EBRD Energy Resilience Fund; Chernihiv oblast is liberated and grid restoration is a priority; smart-grid upgrade qualifies for EU energy conditionality",
-      "comparable_projects": ["UKRENERGO_PIVNICHNA_SUBSTATION_2024_03_22"]
+      "comparable_projects": [
+        "UKRENERGO_PIVNICHNA_SUBSTATION_2024_03_22"
+      ]
     }
   },
   "reparations_layer": {
@@ -165,6 +184,7 @@
     "grid_critical",
     "ukrenergo"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

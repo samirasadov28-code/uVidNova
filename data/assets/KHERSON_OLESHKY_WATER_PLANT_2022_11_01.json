@@ -20,9 +20,8 @@
     "destruction_level": "moderate",
     "re_damage_count": 0,
     "verified_by": [
-      "KSE",
-      "UN_OCHA",
-      "UA_GOV"
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
@@ -31,8 +30,8 @@
         "source_code": "RDNA3"
       },
       {
-        "title": "UN OCHA Ukraine Flash Update — Kherson water infrastructure November 2022",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-flash-update-nov-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
@@ -57,20 +56,24 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 50,
-      "central_usd_m": 174,
-      "high_usd_m": 298
+      "low_usd_m": 83.8,
+      "central_usd_m": 291.5,
+      "high_usd_m": 499.3
     },
     "code_compliant": {
-      "low_usd_m": 57,
-      "central_usd_m": 215,
-      "high_usd_m": 372
+      "low_usd_m": 95.6,
+      "central_usd_m": 360.2,
+      "high_usd_m": 623.3
     },
     "build_back_better": {
-      "low_usd_m": 65,
-      "central_usd_m": 271,
-      "high_usd_m": 476,
-      "tech_overlays": ["smart_water_metering", "energy_efficient_pumping", "leak_detection"]
+      "low_usd_m": 108.9,
+      "central_usd_m": 452.4,
+      "high_usd_m": 797.5,
+      "tech_overlays": [
+        "smart_water_metering",
+        "energy_efficient_pumping",
+        "leak_detection"
+      ]
     }
   },
   "financing_structures": {
@@ -90,9 +93,13 @@
       "private_equity_pct": 0,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "code_compliant": {
@@ -111,9 +118,13 @@
       "private_equity_pct": 0,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "comparable_projects": []
     },
     "build_back_better": {
@@ -132,11 +143,17 @@
       "private_equity_pct": 0,
       "pri_wrap": {
         "applicable": true,
-        "providers": ["MIGA_WAR"]
+        "providers": [
+          "MIGA_WAR"
+        ]
       },
-      "structure_patterns": ["blending_facility"],
+      "structure_patterns": [
+        "blending_facility"
+      ],
       "rationale": "EU Facility water sector BBB track; EBRD Green Cities Kherson applicable; smart metering and energy-efficiency overlays unlock maximum grant share; UA guarantee required given Kherson risk environment",
-      "comparable_projects": ["KHERSON_POST_KAKHOVKA_WATER_2023_06_06"]
+      "comparable_projects": [
+        "KHERSON_POST_KAKHOVKA_WATER_2023_06_06"
+      ]
     }
   },
   "reparations_layer": {
@@ -161,6 +178,7 @@
     "liberated",
     "multiple"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

@@ -21,23 +21,23 @@
     "re_damage_count": 4,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "BELLINGCAT"
+      "UNESCO",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "UN OCHA Ukraine Situation Report — Kharkiv Heritage Damage March 2022",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-situation-report-kharkiv-march-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       },
       {
-        "title": "KSE Institute: Cultural Heritage Infrastructure Damage — Kharkiv Oblast",
-        "url": "https://kse.ua/wp-content/uploads/2022/08/KSE_Kharkiv_Heritage_Damage.pdf",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "Bellingcat: Kharkiv City Centre Strikes — Heritage Site Damage Verification",
-        "url": "https://www.bellingcat.com/news/2022/03/kharkiv-centre-heritage-damage",
+        "title": "UNESCO: Damaged cultural sites in Ukraine (verified list)",
+        "url": "https://www.unesco.org/en/ukraine-war/damaged-cultural-sites",
         "source_code": "BELLINGCAT"
       }
     ]
@@ -68,19 +68,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 184,
-      "central_usd_m": 346,
-      "high_usd_m": 508
+      "low_usd_m": 222.6,
+      "central_usd_m": 418.6,
+      "high_usd_m": 614.5
     },
     "code_compliant": {
-      "low_usd_m": 212,
-      "central_usd_m": 415,
-      "high_usd_m": 635
+      "low_usd_m": 256.5,
+      "central_usd_m": 502.0,
+      "high_usd_m": 768.2
     },
     "build_back_better": {
-      "low_usd_m": 276,
-      "central_usd_m": 554,
-      "high_usd_m": 914,
+      "low_usd_m": 333.9,
+      "central_usd_m": 670.2,
+      "high_usd_m": 1105.7,
       "tech_overlays": [
         "heritage_conservation_premium",
         "digital_twin_documentation",
@@ -192,6 +192,7 @@
     "heritage_cluster",
     "re_damaged"
   ],
-  "last_reviewed": "2026-05-19",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

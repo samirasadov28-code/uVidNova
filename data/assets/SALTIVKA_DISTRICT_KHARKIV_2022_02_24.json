@@ -21,24 +21,24 @@
     "re_damage_count": 8,
     "verified_by": [
       "KSE",
-      "UN_OCHA",
-      "UA_GOV"
+      "UA_GOV",
+      "UN_OCHA"
     ],
     "evidence_sources": [
       {
-        "title": "KSE Institute: Kharkiv Residential Damage Assessment — Saltivka District",
-        "url": "https://kse.ua/about-the-school/news/russia-will-pay-saltivka",
+        "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
+        "url": "https://kse.ua/russia-will-pay/",
         "source_code": "KSE"
       },
       {
-        "title": "UN OCHA Ukraine: Kharkiv Residential Damage Situation Report",
-        "url": "https://www.unocha.org/publications/report/ukraine/ukraine-kharkiv-residential-2022",
+        "title": "UN OCHA - Ukraine",
+        "url": "https://www.unocha.org/ukraine",
         "source_code": "OCHA"
       }
     ]
   },
   "wartime_status": {
-    "lifecycle": "assessed",
+    "lifecycle": "under_reconstruction",
     "rebuildability": "rebuildable",
     "de_risking": [
       "MIGA_WAR",
@@ -63,19 +63,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 1339,
-      "central_usd_m": 3445,
-      "high_usd_m": 5550
+      "low_usd_m": 1455.7,
+      "central_usd_m": 3745.1,
+      "high_usd_m": 6033.5
     },
     "code_compliant": {
-      "low_usd_m": 1540,
-      "central_usd_m": 4239,
-      "high_usd_m": 6938
+      "low_usd_m": 1674.2,
+      "central_usd_m": 4608.2,
+      "high_usd_m": 7542.4
     },
     "build_back_better": {
-      "low_usd_m": 1741,
-      "central_usd_m": 5311,
-      "high_usd_m": 8880
+      "low_usd_m": 1892.7,
+      "central_usd_m": 5773.7,
+      "high_usd_m": 9653.6
     }
   },
   "financing_structures": {
@@ -160,7 +160,7 @@
     "applies": true,
     "commissioning_year": 2028,
     "construction_period_years": 2,
-    "coupon_pct": 5.0,
+    "coupon_pct": 5,
     "dscr": 1.25,
     "rationale": "District-scale housing; rental revenue insufficient at wartime income levels; Trust bridges debt-service gap",
     "supportable_debt_usd_m": 1062.2,
@@ -179,6 +179,7 @@
     "re_damaged",
     "apartment_blocks"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

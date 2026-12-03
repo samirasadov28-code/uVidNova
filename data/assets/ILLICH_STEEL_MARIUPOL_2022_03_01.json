@@ -19,18 +19,11 @@
     "incident_type": "artillery_shelling",
     "destruction_level": "destroyed",
     "re_damage_count": 0,
-    "verified_by": [
-      "KSE",
-      "BELLINGCAT"
-    ],
+    "verified_by": [],
     "evidence_sources": [
       {
         "title": "KSE Russia Will Pay — Illich industrial damage",
         "source_code": "KSE"
-      },
-      {
-        "title": "Bellingcat Mariupol siege documentation",
-        "source_code": "BELLINGCAT"
       }
     ]
   },
@@ -58,19 +51,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 2294,
-      "central_usd_m": 4806,
-      "high_usd_m": 7319
+      "low_usd_m": 2148.3,
+      "central_usd_m": 4500.7,
+      "high_usd_m": 6854.1
     },
     "code_compliant": {
-      "low_usd_m": 2638,
-      "central_usd_m": 5893,
-      "high_usd_m": 9148
+      "low_usd_m": 2470.4,
+      "central_usd_m": 5518.7,
+      "high_usd_m": 8566.9
     },
     "build_back_better": {
-      "low_usd_m": 2983,
-      "central_usd_m": 7346,
-      "high_usd_m": 11710
+      "low_usd_m": 2793.5,
+      "central_usd_m": 6879.3,
+      "high_usd_m": 10966.1
     }
   },
   "financing_structures": {
@@ -167,7 +160,7 @@
     "applies": true,
     "commissioning_year": 2029,
     "construction_period_years": 3,
-    "coupon_pct": 6.0,
+    "coupon_pct": 6,
     "dscr": 1.1,
     "rationale": "Industrial asset; partial privatisation revenue anticipated; Trust supports transition-period financing",
     "supportable_debt_usd_m": 1101.9,
@@ -185,6 +178,7 @@
     "mariupol",
     "occupied"
   ],
-  "last_reviewed": "2026-05-14",
-  "version": "1.0.0"
+  "last_reviewed": "2026-12-03",
+  "version": "1.0.0",
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }
