@@ -63,19 +63,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 620.6,
-        "central_usd_m": 1568.5,
-        "high_usd_m": 2516.5
+        "low_usd_m": 625,
+        "central_usd_m": 1579,
+        "high_usd_m": 2534
       },
       "code_compliant": {
-        "low_usd_m": 714.2,
-        "central_usd_m": 1929.0,
-        "high_usd_m": 3145.0
+        "low_usd_m": 719,
+        "central_usd_m": 1942,
+        "high_usd_m": 3167
       },
       "build_back_better": {
-        "low_usd_m": 806.7,
-        "central_usd_m": 2416.2,
-        "high_usd_m": 4025.7
+        "low_usd_m": 812,
+        "central_usd_m": 2433,
+        "high_usd_m": 4054
       }
     },
     "financing_structures": {
@@ -182,7 +182,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ANTONOV_AN225_2022_02_27",
@@ -265,19 +265,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 384.3,
-        "central_usd_m": 805.4,
-        "high_usd_m": 1228.0
+        "low_usd_m": 387,
+        "central_usd_m": 811,
+        "high_usd_m": 1237
       },
       "code_compliant": {
-        "low_usd_m": 441.0,
-        "central_usd_m": 987.6,
-        "high_usd_m": 1534.2
+        "low_usd_m": 444,
+        "central_usd_m": 994,
+        "high_usd_m": 1545
       },
       "build_back_better": {
-        "low_usd_m": 499.0,
-        "central_usd_m": 1231.9,
-        "high_usd_m": 1964.7,
+        "low_usd_m": 502,
+        "central_usd_m": 1240,
+        "high_usd_m": 1978,
         "tech_overlays": [
           "hydrogen_propulsion_readiness",
           "advanced_avionics",
@@ -390,7 +390,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "AVDIIVKA_COKE_PLANT_2022_02_24",
@@ -445,19 +445,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 882.2,
-        "central_usd_m": 1942.2,
-        "high_usd_m": 3002.3
+        "low_usd_m": 871,
+        "central_usd_m": 1919,
+        "high_usd_m": 2966
       },
       "code_compliant": {
-        "low_usd_m": 1015.1,
-        "central_usd_m": 2384.2,
-        "high_usd_m": 3753.3
+        "low_usd_m": 1003,
+        "central_usd_m": 2355,
+        "high_usd_m": 3708
       },
       "build_back_better": {
-        "low_usd_m": 1147.1,
-        "central_usd_m": 2975.1,
-        "high_usd_m": 4804.1
+        "low_usd_m": 1133,
+        "central_usd_m": 2939,
+        "high_usd_m": 4746
       }
     },
     "financing_structures": {
@@ -574,7 +574,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: commerce & industry ×0.9829 (Table 1 recovery & reconstruction needs: RDNA4 $64.4B → RDNA5 $63.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "AVDIIVKA_RESIDENTIAL_2023_10_01",
@@ -639,19 +639,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 200.0,
-        "central_usd_m": 368.5,
-        "high_usd_m": 536.0
+        "low_usd_m": 201,
+        "central_usd_m": 370,
+        "high_usd_m": 538
       },
       "code_compliant": {
-        "low_usd_m": 229.4,
-        "central_usd_m": 450.0,
-        "high_usd_m": 670.8
+        "low_usd_m": 230,
+        "central_usd_m": 452,
+        "high_usd_m": 673
       },
       "build_back_better": {
-        "low_usd_m": 259.9,
-        "central_usd_m": 558.8,
-        "high_usd_m": 858.8,
+        "low_usd_m": 261,
+        "central_usd_m": 561,
+        "high_usd_m": 862,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -762,7 +762,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "AZOVSTAL_STEEL_2022_03_01",
@@ -823,19 +823,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 3325.4,
-        "central_usd_m": 6966.4,
-        "high_usd_m": 10606.5
+        "low_usd_m": 3285,
+        "central_usd_m": 6882,
+        "high_usd_m": 10478
       },
       "code_compliant": {
-        "low_usd_m": 3823.6,
-        "central_usd_m": 8541.6,
-        "high_usd_m": 13258.6
+        "low_usd_m": 3777,
+        "central_usd_m": 8438,
+        "high_usd_m": 13097
       },
       "build_back_better": {
-        "low_usd_m": 4322.8,
-        "central_usd_m": 10646.7,
-        "high_usd_m": 16970.7
+        "low_usd_m": 4270,
+        "central_usd_m": 10517,
+        "high_usd_m": 16764
       }
     },
     "financing_structures": {
@@ -952,7 +952,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: commerce & industry ×0.9829 (Table 1 recovery & reconstruction needs: RDNA4 $64.4B → RDNA5 $63.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "BAKHMUT_WATER_SANITATION_2022_08_01",
@@ -1007,19 +1007,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 134.1,
-        "central_usd_m": 313.3,
-        "high_usd_m": 494.3
+        "low_usd_m": 134,
+        "central_usd_m": 312,
+        "high_usd_m": 493
       },
       "code_compliant": {
-        "low_usd_m": 154.2,
-        "central_usd_m": 385.4,
-        "high_usd_m": 616.6
+        "low_usd_m": 154,
+        "central_usd_m": 384,
+        "high_usd_m": 614
       },
       "build_back_better": {
-        "low_usd_m": 174.2,
-        "central_usd_m": 482.5,
-        "high_usd_m": 789.1
+        "low_usd_m": 174,
+        "central_usd_m": 481,
+        "high_usd_m": 786
       }
     },
     "financing_structures": {
@@ -1125,7 +1125,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "BORODYANKA_RESIDENTIAL_2022_03_27",
@@ -1197,19 +1197,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 101.1,
-        "central_usd_m": 180.4,
-        "high_usd_m": 259.9
+        "low_usd_m": 101,
+        "central_usd_m": 181,
+        "high_usd_m": 261
       },
       "code_compliant": {
-        "low_usd_m": 116.3,
-        "central_usd_m": 220.6,
-        "high_usd_m": 325.1
+        "low_usd_m": 117,
+        "central_usd_m": 221,
+        "high_usd_m": 326
       },
       "build_back_better": {
-        "low_usd_m": 131.6,
-        "central_usd_m": 274.0,
-        "high_usd_m": 416.4
+        "low_usd_m": 132,
+        "central_usd_m": 275,
+        "high_usd_m": 418
       }
     },
     "financing_structures": {
@@ -1314,7 +1314,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "BUCHA_RESIDENTIAL_2022_03_05",
@@ -1386,19 +1386,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 187.0,
-        "central_usd_m": 385.9,
-        "high_usd_m": 585.9
+        "low_usd_m": 188,
+        "central_usd_m": 387,
+        "high_usd_m": 588
       },
       "code_compliant": {
-        "low_usd_m": 215.3,
-        "central_usd_m": 474.0,
-        "high_usd_m": 732.7
+        "low_usd_m": 216,
+        "central_usd_m": 476,
+        "high_usd_m": 735
       },
       "build_back_better": {
-        "low_usd_m": 243.5,
-        "central_usd_m": 590.3,
-        "high_usd_m": 937.1
+        "low_usd_m": 244,
+        "central_usd_m": 592,
+        "high_usd_m": 941
       }
     },
     "financing_structures": {
@@ -1503,7 +1503,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHASIV_YAR_DISTRICT_HOSPITAL_2023_07_09",
@@ -1568,19 +1568,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 16.9,
-        "central_usd_m": 30.3,
-        "high_usd_m": 43.5
+        "low_usd_m": 18,
+        "central_usd_m": 33,
+        "high_usd_m": 47
       },
       "code_compliant": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 37.5,
-        "high_usd_m": 54.4
+        "low_usd_m": 21,
+        "central_usd_m": 41,
+        "high_usd_m": 59
       },
       "build_back_better": {
-        "low_usd_m": 21.8,
-        "central_usd_m": 46.0,
-        "high_usd_m": 70.1,
+        "low_usd_m": 24,
+        "central_usd_m": 50,
+        "high_usd_m": 76,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -1693,7 +1693,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHASIV_YAR_RESIDENTIAL_2023_07_01",
@@ -1758,19 +1758,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 182.6,
-        "central_usd_m": 358.8,
-        "high_usd_m": 534.8
+        "low_usd_m": 183,
+        "central_usd_m": 360,
+        "high_usd_m": 537
       },
       "code_compliant": {
-        "low_usd_m": 209.8,
-        "central_usd_m": 438.1,
-        "high_usd_m": 668.6
+        "low_usd_m": 211,
+        "central_usd_m": 440,
+        "high_usd_m": 671
       },
       "build_back_better": {
-        "low_usd_m": 237.0,
-        "central_usd_m": 538.1,
-        "high_usd_m": 839.3,
+        "low_usd_m": 238,
+        "central_usd_m": 540,
+        "high_usd_m": 842,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -1883,7 +1883,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_NORTH_RESIDENTIAL_2022_03_09",
@@ -1949,19 +1949,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 247.9,
-        "central_usd_m": 526.2,
-        "high_usd_m": 803.4
+        "low_usd_m": 249,
+        "central_usd_m": 528,
+        "high_usd_m": 806
       },
       "code_compliant": {
-        "low_usd_m": 284.8,
-        "central_usd_m": 644.7,
-        "high_usd_m": 1004.5
+        "low_usd_m": 286,
+        "central_usd_m": 647,
+        "high_usd_m": 1008
       },
       "build_back_better": {
-        "low_usd_m": 322.8,
-        "central_usd_m": 804.4,
-        "high_usd_m": 1284.9
+        "low_usd_m": 324,
+        "central_usd_m": 807,
+        "high_usd_m": 1290
       }
     },
     "financing_structures": {
@@ -2065,7 +2065,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_POWER_SUBSTATION_2022_03_03",
@@ -2125,19 +2125,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 11.2,
-        "central_usd_m": 33.6,
-        "high_usd_m": 55.9
+        "low_usd_m": 11,
+        "central_usd_m": 34,
+        "high_usd_m": 56
       },
       "code_compliant": {
-        "low_usd_m": 13.1,
-        "central_usd_m": 41.0,
-        "high_usd_m": 70.9
+        "low_usd_m": 13,
+        "central_usd_m": 41,
+        "high_usd_m": 71
       },
       "build_back_better": {
-        "low_usd_m": 14.9,
-        "central_usd_m": 52.2,
-        "high_usd_m": 91.4,
+        "low_usd_m": 15,
+        "central_usd_m": 52,
+        "high_usd_m": 92,
         "tech_overlays": [
           "smart_grid_automation",
           "digital_relay_protection"
@@ -2255,7 +2255,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_REGIONAL_LIBRARY_2022_03_03",
@@ -2313,19 +2313,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 8.4,
-        "central_usd_m": 19.4,
-        "high_usd_m": 29.1
+        "low_usd_m": 8,
+        "central_usd_m": 19,
+        "high_usd_m": 29
       },
       "code_compliant": {
-        "low_usd_m": 9.6,
-        "central_usd_m": 23.0,
-        "high_usd_m": 36.2
+        "low_usd_m": 10,
+        "central_usd_m": 23,
+        "high_usd_m": 36
       },
       "build_back_better": {
-        "low_usd_m": 10.9,
-        "central_usd_m": 29.1,
-        "high_usd_m": 47.1
+        "low_usd_m": 11,
+        "central_usd_m": 29,
+        "high_usd_m": 47
       }
     },
     "financing_structures": {
@@ -2420,7 +2420,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: justice & public administration ×1.1111 (Table 1 recovery & reconstruction needs: RDNA4 $0.9B → RDNA5 $1.0B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_RESIDENTIAL_2022_03_10",
@@ -2486,19 +2486,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 120.7,
-        "central_usd_m": 314.2,
-        "high_usd_m": 507.7
+        "low_usd_m": 121,
+        "central_usd_m": 315,
+        "high_usd_m": 510
       },
       "code_compliant": {
-        "low_usd_m": 139.2,
-        "central_usd_m": 387.0,
-        "high_usd_m": 633.8
+        "low_usd_m": 140,
+        "central_usd_m": 388,
+        "high_usd_m": 636
       },
       "build_back_better": {
-        "low_usd_m": 157.7,
-        "central_usd_m": 484.9,
-        "high_usd_m": 812.1,
+        "low_usd_m": 158,
+        "central_usd_m": 487,
+        "high_usd_m": 815,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -2609,7 +2609,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "CHERNIHIV_SCHOOL_18_2022_03_03",
@@ -2675,19 +2675,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 4.8,
-        "central_usd_m": 10.9,
-        "high_usd_m": 16.9
+        "low_usd_m": 4,
+        "central_usd_m": 10,
+        "high_usd_m": 15
       },
       "code_compliant": {
-        "low_usd_m": 6.1,
-        "central_usd_m": 13.4,
-        "high_usd_m": 20.5
+        "low_usd_m": 6,
+        "central_usd_m": 12,
+        "high_usd_m": 19
       },
       "build_back_better": {
-        "low_usd_m": 6.1,
-        "central_usd_m": 16.9,
-        "high_usd_m": 26.6
+        "low_usd_m": 6,
+        "central_usd_m": 15,
+        "high_usd_m": 24
       }
     },
     "financing_structures": {
@@ -2792,7 +2792,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "DNIPRO_AMUR_NIZHNODNIPROVSKYI_BRIDGE_2024_07_08",
@@ -2859,19 +2859,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 55.4,
-        "central_usd_m": 95.0,
-        "high_usd_m": 134.6
+        "low_usd_m": 56,
+        "central_usd_m": 96,
+        "high_usd_m": 136
       },
       "code_compliant": {
-        "low_usd_m": 63.4,
-        "central_usd_m": 116.2,
-        "high_usd_m": 169.1
+        "low_usd_m": 64,
+        "central_usd_m": 117,
+        "high_usd_m": 170
       },
       "build_back_better": {
-        "low_usd_m": 71.3,
-        "central_usd_m": 142.7,
-        "high_usd_m": 213.9,
+        "low_usd_m": 72,
+        "central_usd_m": 144,
+        "high_usd_m": 215,
         "tech_overlays": [
           "seismic_resilience",
           "smart_monitoring",
@@ -2985,7 +2985,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "DNIPRO_OKHMATDYT_CHILDREN_2024_04_08",
@@ -3052,19 +3052,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 30.3,
-        "central_usd_m": 62.9,
-        "high_usd_m": 95.6
+        "low_usd_m": 33,
+        "central_usd_m": 68,
+        "high_usd_m": 104
       },
       "code_compliant": {
-        "low_usd_m": 35.1,
-        "central_usd_m": 77.4,
-        "high_usd_m": 119.7
+        "low_usd_m": 38,
+        "central_usd_m": 84,
+        "high_usd_m": 130
       },
       "build_back_better": {
-        "low_usd_m": 38.7,
-        "central_usd_m": 96.8,
-        "high_usd_m": 153.6
+        "low_usd_m": 42,
+        "central_usd_m": 105,
+        "high_usd_m": 167
       }
     },
     "financing_structures": {
@@ -3170,7 +3170,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "DNIPRO_RESIDENTIAL_2023_01_14",
@@ -3236,19 +3236,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 25.0,
-        "central_usd_m": 54.3,
-        "high_usd_m": 83.7
+        "low_usd_m": 25,
+        "central_usd_m": 54,
+        "high_usd_m": 84
       },
       "code_compliant": {
-        "low_usd_m": 29.4,
-        "central_usd_m": 66.3,
-        "high_usd_m": 104.3
+        "low_usd_m": 30,
+        "central_usd_m": 67,
+        "high_usd_m": 105
       },
       "build_back_better": {
-        "low_usd_m": 32.6,
-        "central_usd_m": 82.6,
-        "high_usd_m": 133.7,
+        "low_usd_m": 33,
+        "central_usd_m": 83,
+        "high_usd_m": 134,
         "tech_overlays": [
           "passive_house_standard",
           "energy_efficiency_envelope"
@@ -3357,7 +3357,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "DTEK_TPP_UNDISCLOSED_2026_11_25",
@@ -3508,19 +3508,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 22.5,
-        "central_usd_m": 46.2,
-        "high_usd_m": 70.0
+        "low_usd_m": 23,
+        "central_usd_m": 47,
+        "high_usd_m": 70
       },
       "code_compliant": {
-        "low_usd_m": 25.1,
-        "central_usd_m": 56.8,
-        "high_usd_m": 87.1
+        "low_usd_m": 25,
+        "central_usd_m": 57,
+        "high_usd_m": 88
       },
       "build_back_better": {
-        "low_usd_m": 29.0,
-        "central_usd_m": 70.0,
-        "high_usd_m": 112.2
+        "low_usd_m": 29,
+        "central_usd_m": 70,
+        "high_usd_m": 113
       }
     },
     "financing_structures": {
@@ -3638,7 +3638,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "HV_SUBSTATIONS_6REGIONS_2026_11_30",
@@ -3778,19 +3778,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 2148.3,
-        "central_usd_m": 4500.7,
-        "high_usd_m": 6854.1
+        "low_usd_m": 2122,
+        "central_usd_m": 4446,
+        "high_usd_m": 6771
       },
       "code_compliant": {
-        "low_usd_m": 2470.4,
-        "central_usd_m": 5518.7,
-        "high_usd_m": 8566.9
+        "low_usd_m": 2440,
+        "central_usd_m": 5452,
+        "high_usd_m": 8463
       },
       "build_back_better": {
-        "low_usd_m": 2793.5,
-        "central_usd_m": 6879.3,
-        "high_usd_m": 10966.1
+        "low_usd_m": 2760,
+        "central_usd_m": 6796,
+        "high_usd_m": 10833
       }
     },
     "financing_structures": {
@@ -3907,7 +3907,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: commerce & industry ×0.9829 (Table 1 recovery & reconstruction needs: RDNA4 $64.4B → RDNA5 $63.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "INHULETS_MYKOLAIV_WATER_2022_03_01",
@@ -3964,19 +3964,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 325.1,
-        "central_usd_m": 883.0,
-        "high_usd_m": 1440.9
+        "low_usd_m": 324,
+        "central_usd_m": 880,
+        "high_usd_m": 1436
       },
       "code_compliant": {
-        "low_usd_m": 373.6,
-        "central_usd_m": 1087.3,
-        "high_usd_m": 1801.2
+        "low_usd_m": 372,
+        "central_usd_m": 1084,
+        "high_usd_m": 1795
       },
       "build_back_better": {
-        "low_usd_m": 423.9,
-        "central_usd_m": 1363.8,
-        "high_usd_m": 2305.5
+        "low_usd_m": 422,
+        "central_usd_m": 1359,
+        "high_usd_m": 2298
       }
     },
     "financing_structures": {
@@ -4081,7 +4081,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "IRPIN_RESIDENTIAL_2022_02_27",
@@ -4147,19 +4147,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 150.0,
-        "central_usd_m": 308.7,
-        "high_usd_m": 468.5
+        "low_usd_m": 151,
+        "central_usd_m": 310,
+        "high_usd_m": 470
       },
       "code_compliant": {
-        "low_usd_m": 171.8,
-        "central_usd_m": 379.4,
-        "high_usd_m": 585.9
+        "low_usd_m": 172,
+        "central_usd_m": 381,
+        "high_usd_m": 588
       },
       "build_back_better": {
-        "low_usd_m": 194.6,
-        "central_usd_m": 471.9,
-        "high_usd_m": 750.1
+        "low_usd_m": 195,
+        "central_usd_m": 474,
+        "high_usd_m": 753
       }
     },
     "financing_structures": {
@@ -4263,7 +4263,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "IZMAIL_GRAIN_TERMINAL_2023_07_26",
@@ -4514,19 +4514,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 6.1,
-        "central_usd_m": 10.9,
-        "high_usd_m": 15.7
+        "low_usd_m": 6,
+        "central_usd_m": 11,
+        "high_usd_m": 15
       },
       "code_compliant": {
-        "low_usd_m": 7.3,
-        "central_usd_m": 13.4,
-        "high_usd_m": 19.4
+        "low_usd_m": 7,
+        "central_usd_m": 13,
+        "high_usd_m": 19
       },
       "build_back_better": {
-        "low_usd_m": 9.6,
-        "central_usd_m": 18.2,
-        "high_usd_m": 26.6,
+        "low_usd_m": 9,
+        "central_usd_m": 18,
+        "high_usd_m": 26,
         "tech_overlays": [
           "heritage_conservation_premium",
           "digital_twin_documentation",
@@ -4637,7 +4637,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "IZYUM_DISTRICT_HOSPITAL_2022_04_01",
@@ -4703,19 +4703,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 20.5,
-        "central_usd_m": 44.8,
-        "high_usd_m": 67.8
+        "low_usd_m": 22,
+        "central_usd_m": 49,
+        "high_usd_m": 74
       },
       "code_compliant": {
-        "low_usd_m": 23.0,
-        "central_usd_m": 54.4,
-        "high_usd_m": 84.7
+        "low_usd_m": 25,
+        "central_usd_m": 59,
+        "high_usd_m": 92
       },
       "build_back_better": {
-        "low_usd_m": 26.6,
-        "central_usd_m": 67.8,
-        "high_usd_m": 108.8
+        "low_usd_m": 29,
+        "central_usd_m": 74,
+        "high_usd_m": 118
       }
     },
     "financing_structures": {
@@ -4822,7 +4822,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KAKHOVKA_HPP_2023_06_06",
@@ -4905,19 +4905,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 978.5,
-        "central_usd_m": 1923.4,
-        "high_usd_m": 2866.3
+        "low_usd_m": 982,
+        "central_usd_m": 1930,
+        "high_usd_m": 2876
       },
       "code_compliant": {
-        "low_usd_m": 1125.7,
-        "central_usd_m": 2353.9,
-        "high_usd_m": 3582.0
+        "low_usd_m": 1129,
+        "central_usd_m": 2361,
+        "high_usd_m": 3594
       },
       "build_back_better": {
-        "low_usd_m": 1272.9,
-        "central_usd_m": 2929.7,
-        "high_usd_m": 4586.6,
+        "low_usd_m": 1277,
+        "central_usd_m": 2939,
+        "high_usd_m": 4601,
         "tech_overlays": [
           "run_of_river_redesign",
           "fish_passage",
@@ -5041,7 +5041,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KARAZIN_KHARKIV_UNIVERSITY_2022_03_01",
@@ -5107,19 +5107,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 104.0,
-        "central_usd_m": 255.3,
-        "high_usd_m": 405.3
+        "low_usd_m": 94,
+        "central_usd_m": 232,
+        "high_usd_m": 368
       },
       "code_compliant": {
-        "low_usd_m": 119.7,
-        "central_usd_m": 313.4,
-        "high_usd_m": 506.9
+        "low_usd_m": 109,
+        "central_usd_m": 284,
+        "high_usd_m": 460
       },
       "build_back_better": {
-        "low_usd_m": 134.3,
-        "central_usd_m": 391.9,
-        "high_usd_m": 649.6
+        "low_usd_m": 122,
+        "central_usd_m": 356,
+        "high_usd_m": 590
       }
     },
     "financing_structures": {
@@ -5226,7 +5226,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_CHP_2022_03_24",
@@ -5286,19 +5286,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 318.7,
-        "central_usd_m": 670.9,
-        "high_usd_m": 1023.1
+        "low_usd_m": 320,
+        "central_usd_m": 673,
+        "high_usd_m": 1026
       },
       "code_compliant": {
-        "low_usd_m": 367.1,
-        "central_usd_m": 823.7,
-        "high_usd_m": 1278.5
+        "low_usd_m": 368,
+        "central_usd_m": 826,
+        "high_usd_m": 1283
       },
       "build_back_better": {
-        "low_usd_m": 415.6,
-        "central_usd_m": 1026.8,
-        "high_usd_m": 1636.4
+        "low_usd_m": 417,
+        "central_usd_m": 1030,
+        "high_usd_m": 1642
       }
     },
     "financing_structures": {
@@ -5417,7 +5417,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_HISTORICAL_CENTRE_2022_03_01",
@@ -5489,19 +5489,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 222.6,
-        "central_usd_m": 418.6,
-        "high_usd_m": 614.5
+        "low_usd_m": 217,
+        "central_usd_m": 409,
+        "high_usd_m": 600
       },
       "code_compliant": {
-        "low_usd_m": 256.5,
-        "central_usd_m": 502.0,
-        "high_usd_m": 768.2
+        "low_usd_m": 250,
+        "central_usd_m": 490,
+        "high_usd_m": 750
       },
       "build_back_better": {
-        "low_usd_m": 333.9,
-        "central_usd_m": 670.2,
-        "high_usd_m": 1105.7,
+        "low_usd_m": 326,
+        "central_usd_m": 654,
+        "high_usd_m": 1079,
         "tech_overlays": [
           "heritage_conservation_premium",
           "digital_twin_documentation",
@@ -5615,7 +5615,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_INDUSTRIAL_DISTRICT_RESIDENTIAL_2022_04_01",
@@ -5681,19 +5681,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 212.0,
-        "central_usd_m": 371.8,
-        "high_usd_m": 532.7
+        "low_usd_m": 213,
+        "central_usd_m": 373,
+        "high_usd_m": 535
       },
       "code_compliant": {
-        "low_usd_m": 243.5,
-        "central_usd_m": 454.4,
-        "high_usd_m": 665.3
+        "low_usd_m": 244,
+        "central_usd_m": 456,
+        "high_usd_m": 668
       },
       "build_back_better": {
-        "low_usd_m": 275.1,
-        "central_usd_m": 557.7,
-        "high_usd_m": 840.3,
+        "low_usd_m": 276,
+        "central_usd_m": 560,
+        "high_usd_m": 843,
         "tech_overlays": [
           "passive_house_standard",
           "district_heat_metering",
@@ -5806,7 +5806,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_METRO_2022_03_01",
@@ -5873,19 +5873,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 30.4,
-        "central_usd_m": 139.9,
-        "high_usd_m": 248.3
+        "low_usd_m": 31,
+        "central_usd_m": 141,
+        "high_usd_m": 250
       },
       "code_compliant": {
-        "low_usd_m": 34.3,
-        "central_usd_m": 173.0,
-        "high_usd_m": 311.6
+        "low_usd_m": 35,
+        "central_usd_m": 174,
+        "high_usd_m": 314
       },
       "build_back_better": {
-        "low_usd_m": 39.6,
-        "central_usd_m": 219.2,
-        "high_usd_m": 398.7
+        "low_usd_m": 40,
+        "central_usd_m": 221,
+        "high_usd_m": 401
       }
     },
     "financing_structures": {
@@ -5992,7 +5992,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_METRO_LINE1_2022_04_01",
@@ -6059,19 +6059,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 13.2,
-        "central_usd_m": 63.4,
-        "high_usd_m": 112.2
+        "low_usd_m": 13,
+        "central_usd_m": 64,
+        "high_usd_m": 113
       },
       "code_compliant": {
-        "low_usd_m": 15.8,
-        "central_usd_m": 77.9,
-        "high_usd_m": 141.3
+        "low_usd_m": 16,
+        "central_usd_m": 78,
+        "high_usd_m": 142
       },
       "build_back_better": {
-        "low_usd_m": 17.2,
-        "central_usd_m": 99.0,
-        "high_usd_m": 180.9,
+        "low_usd_m": 17,
+        "central_usd_m": 100,
+        "high_usd_m": 182,
         "tech_overlays": [
           "etcs_signalling",
           "smart_station_systems",
@@ -6185,7 +6185,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_NATIONAL_AEROSPACE_UNIVERSITY_2022_03_01",
@@ -6252,19 +6252,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 82.2,
-        "central_usd_m": 145.2,
-        "high_usd_m": 209.3
+        "low_usd_m": 75,
+        "central_usd_m": 132,
+        "high_usd_m": 190
       },
       "code_compliant": {
-        "low_usd_m": 94.4,
-        "central_usd_m": 176.6,
-        "high_usd_m": 261.3
+        "low_usd_m": 86,
+        "central_usd_m": 160,
+        "high_usd_m": 237
       },
       "build_back_better": {
-        "low_usd_m": 106.5,
-        "central_usd_m": 219.0,
-        "high_usd_m": 331.4,
+        "low_usd_m": 97,
+        "central_usd_m": 199,
+        "high_usd_m": 301,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -6377,7 +6377,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_OBLAST_ADMIN_2022_03_01",
@@ -6435,19 +6435,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 48.4,
-        "central_usd_m": 101.7,
-        "high_usd_m": 154.8
+        "low_usd_m": 48,
+        "central_usd_m": 101,
+        "high_usd_m": 153
       },
       "code_compliant": {
-        "low_usd_m": 55.7,
-        "central_usd_m": 124.7,
-        "high_usd_m": 193.5
+        "low_usd_m": 55,
+        "central_usd_m": 123,
+        "high_usd_m": 192
       },
       "build_back_better": {
-        "low_usd_m": 62.9,
-        "central_usd_m": 154.8,
-        "high_usd_m": 248.0
+        "low_usd_m": 62,
+        "central_usd_m": 153,
+        "high_usd_m": 246
       }
     },
     "financing_structures": {
@@ -6542,7 +6542,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: justice & public administration ×1.1111 (Table 1 recovery & reconstruction needs: RDNA4 $0.9B → RDNA5 $1.0B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_POLYTECHNIC_INSTITUTE_2022_02_28",
@@ -6602,19 +6602,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 173.0,
-        "central_usd_m": 424.6,
-        "high_usd_m": 676.2
+        "low_usd_m": 157,
+        "central_usd_m": 385,
+        "high_usd_m": 614
       },
       "code_compliant": {
-        "low_usd_m": 198.4,
-        "central_usd_m": 522.6,
-        "high_usd_m": 845.7
+        "low_usd_m": 180,
+        "central_usd_m": 474,
+        "high_usd_m": 767
       },
       "build_back_better": {
-        "low_usd_m": 225.0,
-        "central_usd_m": 653.2,
-        "high_usd_m": 1082.7
+        "low_usd_m": 204,
+        "central_usd_m": 593,
+        "high_usd_m": 983
       }
     },
     "financing_structures": {
@@ -6721,7 +6721,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_REGIONAL_CHILDRENS_HOSPITAL_2022_03_06",
@@ -6788,19 +6788,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 39.9,
-        "central_usd_m": 85.9,
-        "high_usd_m": 131.8
+        "low_usd_m": 43,
+        "central_usd_m": 93,
+        "high_usd_m": 143
       },
       "code_compliant": {
-        "low_usd_m": 46.0,
-        "central_usd_m": 106.5,
-        "high_usd_m": 165.7
+        "low_usd_m": 50,
+        "central_usd_m": 115,
+        "high_usd_m": 180
       },
       "build_back_better": {
-        "low_usd_m": 52.1,
-        "central_usd_m": 131.8,
-        "high_usd_m": 211.7
+        "low_usd_m": 56,
+        "central_usd_m": 143,
+        "high_usd_m": 230
       }
     },
     "financing_structures": {
@@ -6906,7 +6906,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_REGIONAL_HOSPITAL_2022_03_01",
@@ -6971,19 +6971,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 81.0,
-        "central_usd_m": 186.3,
-        "high_usd_m": 292.7
+        "low_usd_m": 88,
+        "central_usd_m": 202,
+        "high_usd_m": 317
       },
       "code_compliant": {
-        "low_usd_m": 93.1,
-        "central_usd_m": 228.7,
-        "high_usd_m": 365.3
+        "low_usd_m": 101,
+        "central_usd_m": 248,
+        "high_usd_m": 396
       },
       "build_back_better": {
-        "low_usd_m": 105.2,
-        "central_usd_m": 286.7,
-        "high_usd_m": 468.2,
+        "low_usd_m": 114,
+        "central_usd_m": 311,
+        "high_usd_m": 508,
         "tech_overlays": [
           "microgrid",
           "telemedicine",
@@ -7093,7 +7093,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHARKIV_SALTIVKA_PHASE2_2022_09_01",
@@ -7160,19 +7160,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 235.9,
-        "central_usd_m": 607.7,
-        "high_usd_m": 978.5
+        "low_usd_m": 237,
+        "central_usd_m": 610,
+        "high_usd_m": 982
       },
       "code_compliant": {
-        "low_usd_m": 271.7,
-        "central_usd_m": 748.0,
-        "high_usd_m": 1223.0
+        "low_usd_m": 273,
+        "central_usd_m": 751,
+        "high_usd_m": 1227
       },
       "build_back_better": {
-        "low_usd_m": 306.6,
-        "central_usd_m": 936.0,
-        "high_usd_m": 1566.5,
+        "low_usd_m": 308,
+        "central_usd_m": 939,
+        "high_usd_m": 1572,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -7285,7 +7285,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_ANTONIVSKYI_RAILWAY_BRIDGE_2022_08_27",
@@ -7357,19 +7357,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 89.8,
-        "central_usd_m": 159.8,
-        "high_usd_m": 229.8
+        "low_usd_m": 90,
+        "central_usd_m": 161,
+        "high_usd_m": 231
       },
       "code_compliant": {
-        "low_usd_m": 103.0,
-        "central_usd_m": 195.5,
-        "high_usd_m": 286.5
+        "low_usd_m": 104,
+        "central_usd_m": 197,
+        "high_usd_m": 288
       },
       "build_back_better": {
-        "low_usd_m": 116.2,
-        "central_usd_m": 239.0,
-        "high_usd_m": 361.8,
+        "low_usd_m": 117,
+        "central_usd_m": 241,
+        "high_usd_m": 364,
         "tech_overlays": [
           "seismic_resilience",
           "smart_monitoring",
@@ -7482,7 +7482,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_CENTRAL_RESIDENTIAL_2022_11_11",
@@ -7549,19 +7549,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 418.5,
-        "central_usd_m": 901.3,
-        "high_usd_m": 1383.9
+        "low_usd_m": 420,
+        "central_usd_m": 905,
+        "high_usd_m": 1389
       },
       "code_compliant": {
-        "low_usd_m": 481.6,
-        "central_usd_m": 1105.6,
-        "high_usd_m": 1729.6
+        "low_usd_m": 483,
+        "central_usd_m": 1110,
+        "high_usd_m": 1736
       },
       "build_back_better": {
-        "low_usd_m": 544.7,
-        "central_usd_m": 1378.5,
-        "high_usd_m": 2213.4,
+        "low_usd_m": 547,
+        "central_usd_m": 1384,
+        "high_usd_m": 2221,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -7673,7 +7673,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_OLESHKY_WATER_PLANT_2022_11_01",
@@ -7733,19 +7733,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 83.8,
-        "central_usd_m": 291.5,
-        "high_usd_m": 499.3
+        "low_usd_m": 84,
+        "central_usd_m": 291,
+        "high_usd_m": 498
       },
       "code_compliant": {
-        "low_usd_m": 95.6,
-        "central_usd_m": 360.2,
-        "high_usd_m": 623.3
+        "low_usd_m": 95,
+        "central_usd_m": 359,
+        "high_usd_m": 621
       },
       "build_back_better": {
-        "low_usd_m": 108.9,
-        "central_usd_m": 452.4,
-        "high_usd_m": 797.5,
+        "low_usd_m": 109,
+        "central_usd_m": 451,
+        "high_usd_m": 795,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -7857,7 +7857,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_POST_KAKHOVKA_WATER_2023_06_06",
@@ -7913,19 +7913,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 321.7,
-        "central_usd_m": 893.1,
-        "high_usd_m": 1462.8
+        "low_usd_m": 321,
+        "central_usd_m": 890,
+        "high_usd_m": 1458
       },
       "code_compliant": {
-        "low_usd_m": 370.3,
-        "central_usd_m": 1099.1,
-        "high_usd_m": 1828.0
+        "low_usd_m": 369,
+        "central_usd_m": 1095,
+        "high_usd_m": 1822
       },
       "build_back_better": {
-        "low_usd_m": 418.8,
-        "central_usd_m": 1378.9,
-        "high_usd_m": 2340.6
+        "low_usd_m": 417,
+        "central_usd_m": 1374,
+        "high_usd_m": 2333
       }
     },
     "financing_structures": {
@@ -8030,7 +8030,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_REGIONAL_HOSPITAL_2022_11_11",
@@ -8102,19 +8102,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 107.7,
-        "central_usd_m": 196.0,
-        "high_usd_m": 283.1
+        "low_usd_m": 117,
+        "central_usd_m": 213,
+        "high_usd_m": 307
       },
       "code_compliant": {
-        "low_usd_m": 124.7,
-        "central_usd_m": 239.5,
-        "high_usd_m": 354.4
+        "low_usd_m": 135,
+        "central_usd_m": 260,
+        "high_usd_m": 384
       },
       "build_back_better": {
-        "low_usd_m": 140.4,
-        "central_usd_m": 296.4,
-        "high_usd_m": 452.4
+        "low_usd_m": 152,
+        "central_usd_m": 321,
+        "high_usd_m": 491
       }
     },
     "financing_structures": {
@@ -8222,7 +8222,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_SHIPYARD_2022_11_11",
@@ -8294,19 +8294,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 91.7,
-        "central_usd_m": 173.2,
-        "high_usd_m": 254.7
+        "low_usd_m": 91,
+        "central_usd_m": 171,
+        "high_usd_m": 252
       },
       "code_compliant": {
-        "low_usd_m": 105.9,
-        "central_usd_m": 211.6,
-        "high_usd_m": 318.4
+        "low_usd_m": 105,
+        "central_usd_m": 209,
+        "high_usd_m": 315
       },
       "build_back_better": {
-        "low_usd_m": 118.9,
-        "central_usd_m": 260.3,
-        "high_usd_m": 400.8,
+        "low_usd_m": 117,
+        "central_usd_m": 257,
+        "high_usd_m": 396,
         "tech_overlays": [
           "process_electrification",
           "modular_prefabrication",
@@ -8427,7 +8427,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: commerce & industry ×0.9829 (Table 1 recovery & reconstruction needs: RDNA4 $64.4B → RDNA5 $63.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KHERSON_STATE_UNIVERSITY_2022_03_02",
@@ -8487,19 +8487,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 31.4,
-        "central_usd_m": 79.9,
-        "high_usd_m": 127.0
+        "low_usd_m": 28,
+        "central_usd_m": 73,
+        "high_usd_m": 115
       },
       "code_compliant": {
-        "low_usd_m": 36.2,
-        "central_usd_m": 98.0,
-        "high_usd_m": 159.7
+        "low_usd_m": 33,
+        "central_usd_m": 89,
+        "high_usd_m": 145
       },
       "build_back_better": {
-        "low_usd_m": 41.2,
-        "central_usd_m": 122.2,
-        "high_usd_m": 204.4
+        "low_usd_m": 37,
+        "central_usd_m": 111,
+        "high_usd_m": 185
       }
     },
     "financing_structures": {
@@ -8606,7 +8606,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KRAMATORSK_RESIDENTIAL_2022_04_08",
@@ -8672,19 +8672,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 111.9,
-        "central_usd_m": 295.7,
-        "high_usd_m": 478.4
+        "low_usd_m": 112,
+        "central_usd_m": 297,
+        "high_usd_m": 480
       },
       "code_compliant": {
-        "low_usd_m": 129.3,
-        "central_usd_m": 364.2,
-        "high_usd_m": 597.9
+        "low_usd_m": 130,
+        "central_usd_m": 366,
+        "high_usd_m": 600
       },
       "build_back_better": {
-        "low_usd_m": 146.8,
-        "central_usd_m": 455.5,
-        "high_usd_m": 765.3,
+        "low_usd_m": 147,
+        "central_usd_m": 457,
+        "high_usd_m": 768,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -8793,7 +8793,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KREMENCHUK_KREMEN_OIL_REFINERY_2022_06_27",
@@ -8865,19 +8865,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1453.7,
-        "central_usd_m": 2311.0,
-        "high_usd_m": 3168.3
+        "low_usd_m": 1458,
+        "central_usd_m": 2318,
+        "high_usd_m": 3179
       },
       "code_compliant": {
-        "low_usd_m": 1671.8,
-        "central_usd_m": 2773.2,
-        "high_usd_m": 3960.4
+        "low_usd_m": 1677,
+        "central_usd_m": 2782,
+        "high_usd_m": 3973
       },
       "build_back_better": {
-        "low_usd_m": 1889.8,
-        "central_usd_m": 3336.0,
-        "high_usd_m": 4752.4,
+        "low_usd_m": 1896,
+        "central_usd_m": 3347,
+        "high_usd_m": 4768,
         "tech_overlays": [
           "low_sulphur_compliance",
           "waste_heat_recovery",
@@ -8998,7 +8998,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KREMENCHUK_STROYMASH_PLANT_2022_06_27",
@@ -9070,19 +9070,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 48.7,
-        "central_usd_m": 98.3,
-        "high_usd_m": 148.0
+        "low_usd_m": 48,
+        "central_usd_m": 97,
+        "high_usd_m": 146
       },
       "code_compliant": {
-        "low_usd_m": 56.2,
-        "central_usd_m": 119.9,
-        "high_usd_m": 184.5
+        "low_usd_m": 56,
+        "central_usd_m": 118,
+        "high_usd_m": 182
       },
       "build_back_better": {
-        "low_usd_m": 63.7,
-        "central_usd_m": 147.1,
-        "high_usd_m": 230.3,
+        "low_usd_m": 63,
+        "central_usd_m": 145,
+        "high_usd_m": 227,
         "tech_overlays": [
           "process_electrification",
           "smart_manufacturing",
@@ -9200,7 +9200,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: commerce & industry ×0.9829 (Table 1 recovery & reconstruction needs: RDNA4 $64.4B → RDNA5 $63.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KRYVORIZKA_TPP_2022_10_18",
@@ -9267,19 +9267,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1450.0,
-        "central_usd_m": 2985.7,
-        "high_usd_m": 4521.3
+        "low_usd_m": 1455,
+        "central_usd_m": 2995,
+        "high_usd_m": 4536
       },
       "code_compliant": {
-        "low_usd_m": 1668.1,
-        "central_usd_m": 3660.3,
-        "high_usd_m": 5650.7
+        "low_usd_m": 1673,
+        "central_usd_m": 3672,
+        "high_usd_m": 5669
       },
       "build_back_better": {
-        "low_usd_m": 1886.1,
-        "central_usd_m": 4560.5,
-        "high_usd_m": 7233.0
+        "low_usd_m": 1892,
+        "central_usd_m": 4575,
+        "high_usd_m": 7256
       }
     },
     "financing_structures": {
@@ -9397,7 +9397,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KUINDZHI_MUSEUM_MARIUPOL_2022_03_25",
@@ -9455,19 +9455,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 31.4,
-        "central_usd_m": 90.8,
-        "high_usd_m": 150.0
+        "low_usd_m": 31,
+        "central_usd_m": 89,
+        "high_usd_m": 146
       },
       "code_compliant": {
-        "low_usd_m": 35.1,
-        "central_usd_m": 112.5,
-        "high_usd_m": 188.7
+        "low_usd_m": 34,
+        "central_usd_m": 110,
+        "high_usd_m": 184
       },
       "build_back_better": {
-        "low_usd_m": 39.9,
-        "central_usd_m": 140.4,
-        "high_usd_m": 240.8
+        "low_usd_m": 39,
+        "central_usd_m": 137,
+        "high_usd_m": 235
       }
     },
     "financing_structures": {
@@ -9575,7 +9575,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KUPYANSK_RESIDENTIAL_2022_02_28",
@@ -9640,19 +9640,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 116.3,
-        "central_usd_m": 244.6,
-        "high_usd_m": 372.9
+        "low_usd_m": 117,
+        "central_usd_m": 245,
+        "high_usd_m": 374
       },
       "code_compliant": {
-        "low_usd_m": 133.7,
-        "central_usd_m": 300.1,
-        "high_usd_m": 466.4
+        "low_usd_m": 134,
+        "central_usd_m": 301,
+        "high_usd_m": 468
       },
       "build_back_better": {
-        "low_usd_m": 151.2,
-        "central_usd_m": 373.9,
-        "high_usd_m": 596.8
+        "low_usd_m": 152,
+        "central_usd_m": 375,
+        "high_usd_m": 599
       }
     },
     "financing_structures": {
@@ -9758,7 +9758,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "KUPYANSK_SCHOOL_COMPLEX_2022_09_10",
@@ -9818,19 +9818,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 13.4,
-        "central_usd_m": 29.1,
-        "high_usd_m": 44.8
+        "low_usd_m": 12,
+        "central_usd_m": 26,
+        "high_usd_m": 41
       },
       "code_compliant": {
-        "low_usd_m": 15.7,
-        "central_usd_m": 35.1,
-        "high_usd_m": 55.7
+        "low_usd_m": 14,
+        "central_usd_m": 32,
+        "high_usd_m": 51
       },
       "build_back_better": {
-        "low_usd_m": 18.2,
-        "central_usd_m": 44.8,
-        "high_usd_m": 71.4
+        "low_usd_m": 17,
+        "central_usd_m": 41,
+        "high_usd_m": 65
       }
     },
     "financing_structures": {
@@ -9937,7 +9937,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LADYZHYNSKA_TPP_2024_04_11",
@@ -9998,19 +9998,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1392.2,
-        "central_usd_m": 2478.7,
-        "high_usd_m": 3565.2
+        "low_usd_m": 1397,
+        "central_usd_m": 2487,
+        "high_usd_m": 3577
       },
       "code_compliant": {
-        "low_usd_m": 1600.9,
-        "central_usd_m": 3028.6,
-        "high_usd_m": 4456.1
+        "low_usd_m": 1606,
+        "central_usd_m": 3038,
+        "high_usd_m": 4470
       },
       "build_back_better": {
-        "low_usd_m": 1809.7,
-        "central_usd_m": 3757.2,
-        "high_usd_m": 5703.0
+        "low_usd_m": 1816,
+        "central_usd_m": 3769,
+        "high_usd_m": 5721
       }
     },
     "financing_structures": {
@@ -10128,7 +10128,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_DISTRICT_HOSPITAL_2022_05_20",
@@ -10193,19 +10193,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 21.8,
-        "central_usd_m": 41.2,
-        "high_usd_m": 60.5
+        "low_usd_m": 24,
+        "central_usd_m": 45,
+        "high_usd_m": 66
       },
       "code_compliant": {
-        "low_usd_m": 25.4,
-        "central_usd_m": 49.6,
-        "high_usd_m": 76.2
+        "low_usd_m": 28,
+        "central_usd_m": 54,
+        "high_usd_m": 83
       },
       "build_back_better": {
-        "low_usd_m": 29.1,
-        "central_usd_m": 61.7,
-        "high_usd_m": 94.4,
+        "low_usd_m": 32,
+        "central_usd_m": 67,
+        "high_usd_m": 102,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -10319,7 +10319,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_RESIDENTIAL_2022_05_20",
@@ -10384,19 +10384,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 147.8,
-        "central_usd_m": 316.3,
-        "high_usd_m": 484.9
+        "low_usd_m": 148,
+        "central_usd_m": 317,
+        "high_usd_m": 487
       },
       "code_compliant": {
-        "low_usd_m": 169.5,
-        "central_usd_m": 388.2,
-        "high_usd_m": 606.7
+        "low_usd_m": 170,
+        "central_usd_m": 390,
+        "high_usd_m": 609
       },
       "build_back_better": {
-        "low_usd_m": 192.4,
-        "central_usd_m": 483.7,
-        "high_usd_m": 776.2,
+        "low_usd_m": 193,
+        "central_usd_m": 485,
+        "high_usd_m": 779,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -10507,7 +10507,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_RESIDENTIAL_DISTRICT_2022_05_20",
@@ -10572,19 +10572,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 78.3,
-        "central_usd_m": 136.9,
-        "high_usd_m": 195.7
+        "low_usd_m": 79,
+        "central_usd_m": 137,
+        "high_usd_m": 196
       },
       "code_compliant": {
-        "low_usd_m": 90.2,
-        "central_usd_m": 167.4,
-        "high_usd_m": 244.6
+        "low_usd_m": 91,
+        "central_usd_m": 168,
+        "high_usd_m": 245
       },
       "build_back_better": {
-        "low_usd_m": 102.2,
-        "central_usd_m": 205.5,
-        "high_usd_m": 308.7,
+        "low_usd_m": 103,
+        "central_usd_m": 206,
+        "high_usd_m": 310,
         "tech_overlays": [
           "passive_house_standard",
           "district_heat_metering",
@@ -10698,7 +10698,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "LYMAN_WATER_TREATMENT_2022_05_01",
@@ -10763,19 +10763,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 23.5,
-        "central_usd_m": 42.0,
-        "high_usd_m": 60.3
+        "low_usd_m": 23,
+        "central_usd_m": 42,
+        "high_usd_m": 60
       },
       "code_compliant": {
-        "low_usd_m": 26.9,
-        "central_usd_m": 51.9,
-        "high_usd_m": 75.4
+        "low_usd_m": 27,
+        "central_usd_m": 52,
+        "high_usd_m": 75
       },
       "build_back_better": {
-        "low_usd_m": 30.1,
-        "central_usd_m": 63.7,
-        "high_usd_m": 97.1,
+        "low_usd_m": 30,
+        "central_usd_m": 63,
+        "high_usd_m": 97,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -10889,7 +10889,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_DRAMA_THEATRE_2022_03_16",
@@ -10953,19 +10953,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 66.5,
-        "central_usd_m": 182.7,
-        "high_usd_m": 300.0
+        "low_usd_m": 65,
+        "central_usd_m": 178,
+        "high_usd_m": 293
       },
       "code_compliant": {
-        "low_usd_m": 77.4,
-        "central_usd_m": 226.2,
-        "high_usd_m": 375.0
+        "low_usd_m": 76,
+        "central_usd_m": 221,
+        "high_usd_m": 366
       },
       "build_back_better": {
-        "low_usd_m": 87.1,
-        "central_usd_m": 283.1,
-        "high_usd_m": 479.1,
+        "low_usd_m": 85,
+        "central_usd_m": 276,
+        "high_usd_m": 468,
         "tech_overlays": [
           "passive_building_standard",
           "cultural_heritage_bim",
@@ -11079,7 +11079,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_LIVOBEREZHNYI_RESIDENTIAL_2022_03_01",
@@ -11143,19 +11143,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 3388.5,
-        "central_usd_m": 6245.5,
-        "high_usd_m": 9103.5
+        "low_usd_m": 3401,
+        "central_usd_m": 6268,
+        "high_usd_m": 9137
       },
       "code_compliant": {
-        "low_usd_m": 3897.4,
-        "central_usd_m": 7638.1,
-        "high_usd_m": 11378.9
+        "low_usd_m": 3912,
+        "central_usd_m": 7666,
+        "high_usd_m": 11420
       },
       "build_back_better": {
-        "low_usd_m": 4405.0,
-        "central_usd_m": 9485.1,
-        "high_usd_m": 14565.2
+        "low_usd_m": 4421,
+        "central_usd_m": 9520,
+        "high_usd_m": 14618
       }
     },
     "financing_structures": {
@@ -11261,7 +11261,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_LIVYI_BEREG_RESIDENTIAL_2022_03_01",
@@ -11332,19 +11332,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 539.2,
-        "central_usd_m": 943.6,
-        "high_usd_m": 1348.0
+        "low_usd_m": 541,
+        "central_usd_m": 947,
+        "high_usd_m": 1353
       },
       "code_compliant": {
-        "low_usd_m": 619.7,
-        "central_usd_m": 1152.4,
-        "high_usd_m": 1685.1
+        "low_usd_m": 622,
+        "central_usd_m": 1157,
+        "high_usd_m": 1691
       },
       "build_back_better": {
-        "low_usd_m": 701.2,
-        "central_usd_m": 1413.2,
-        "high_usd_m": 2125.3,
+        "low_usd_m": 704,
+        "central_usd_m": 1418,
+        "high_usd_m": 2133,
         "tech_overlays": [
           "passive_house_standard",
           "district_heat_metering",
@@ -11459,7 +11459,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_MATERNITY_HOSPITAL_3_2022_03_09",
@@ -11523,19 +11523,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 33.9,
-        "central_usd_m": 54.4,
-        "high_usd_m": 76.2
+        "low_usd_m": 37,
+        "central_usd_m": 59,
+        "high_usd_m": 83
       },
       "code_compliant": {
-        "low_usd_m": 38.7,
-        "central_usd_m": 66.5,
-        "high_usd_m": 95.6
+        "low_usd_m": 42,
+        "central_usd_m": 72,
+        "high_usd_m": 104
       },
       "build_back_better": {
-        "low_usd_m": 43.5,
-        "central_usd_m": 82.2,
-        "high_usd_m": 121.0
+        "low_usd_m": 47,
+        "central_usd_m": 89,
+        "high_usd_m": 131
       }
     },
     "financing_structures": {
@@ -11643,7 +11643,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_PRIMORSKY_RESIDENTIAL_2022_03_01",
@@ -11707,19 +11707,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 2662.3,
-        "central_usd_m": 4907.2,
-        "high_usd_m": 7152.1
+        "low_usd_m": 2672,
+        "central_usd_m": 4925,
+        "high_usd_m": 7178
       },
       "code_compliant": {
-        "low_usd_m": 3062.4,
-        "central_usd_m": 6000.9,
-        "high_usd_m": 8940.5
+        "low_usd_m": 3074,
+        "central_usd_m": 6023,
+        "high_usd_m": 8973
       },
       "build_back_better": {
-        "low_usd_m": 3461.4,
-        "central_usd_m": 7452.2,
-        "high_usd_m": 11444.1,
+        "low_usd_m": 3474,
+        "central_usd_m": 7479,
+        "high_usd_m": 11486,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -11825,7 +11825,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_ROAD_NETWORK_2022_03_01",
@@ -11890,19 +11890,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 257.4,
-        "central_usd_m": 451.5,
-        "high_usd_m": 647.0
+        "low_usd_m": 259,
+        "central_usd_m": 455,
+        "high_usd_m": 652
       },
       "code_compliant": {
-        "low_usd_m": 295.8,
-        "central_usd_m": 551.8,
-        "high_usd_m": 808.0
+        "low_usd_m": 298,
+        "central_usd_m": 556,
+        "high_usd_m": 814
       },
       "build_back_better": {
-        "low_usd_m": 334.0,
-        "central_usd_m": 677.3,
-        "high_usd_m": 1020.6,
+        "low_usd_m": 336,
+        "central_usd_m": 682,
+        "high_usd_m": 1028,
         "tech_overlays": [
           "smart_traffic_management",
           "ev_charging_infrastructure",
@@ -12016,7 +12016,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_SCHOOL_89_2022_03_01",
@@ -12081,19 +12081,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 7.3,
-        "central_usd_m": 13.4,
-        "high_usd_m": 19.4
+        "low_usd_m": 7,
+        "central_usd_m": 12,
+        "high_usd_m": 18
       },
       "code_compliant": {
-        "low_usd_m": 8.4,
-        "central_usd_m": 15.7,
-        "high_usd_m": 24.2
+        "low_usd_m": 8,
+        "central_usd_m": 14,
+        "high_usd_m": 22
       },
       "build_back_better": {
-        "low_usd_m": 9.6,
-        "central_usd_m": 19.4,
-        "high_usd_m": 29.1,
+        "low_usd_m": 9,
+        "central_usd_m": 18,
+        "high_usd_m": 26,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -12207,7 +12207,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_SEA_PORT_2022_03_01",
@@ -12277,19 +12277,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 15.8,
-        "central_usd_m": 38.3,
-        "high_usd_m": 60.7
+        "low_usd_m": 16,
+        "central_usd_m": 39,
+        "high_usd_m": 61
       },
       "code_compliant": {
-        "low_usd_m": 18.5,
-        "central_usd_m": 47.5,
-        "high_usd_m": 76.6
+        "low_usd_m": 19,
+        "central_usd_m": 48,
+        "high_usd_m": 77
       },
       "build_back_better": {
-        "low_usd_m": 21.1,
-        "central_usd_m": 59.4,
-        "high_usd_m": 97.7
+        "low_usd_m": 21,
+        "central_usd_m": 60,
+        "high_usd_m": 98
       }
     },
     "financing_structures": {
@@ -12408,7 +12408,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_STATE_UNIVERSITY_2022_03_15",
@@ -12472,19 +12472,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 274.6,
-        "central_usd_m": 486.3,
-        "high_usd_m": 696.8
+        "low_usd_m": 249,
+        "central_usd_m": 441,
+        "high_usd_m": 632
       },
       "code_compliant": {
-        "low_usd_m": 315.7,
-        "central_usd_m": 594.0,
-        "high_usd_m": 871.0
+        "low_usd_m": 286,
+        "central_usd_m": 539,
+        "high_usd_m": 790
       },
       "build_back_better": {
-        "low_usd_m": 356.9,
-        "central_usd_m": 736.7,
-        "high_usd_m": 1115.4
+        "low_usd_m": 324,
+        "central_usd_m": 669,
+        "high_usd_m": 1012
       }
     },
     "financing_structures": {
@@ -12591,7 +12591,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_TECHNICAL_UNIVERSITY_2022_03_01",
@@ -12655,19 +12655,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 154.8,
-        "central_usd_m": 274.6,
-        "high_usd_m": 393.1
+        "low_usd_m": 140,
+        "central_usd_m": 249,
+        "high_usd_m": 357
       },
       "code_compliant": {
-        "low_usd_m": 177.8,
-        "central_usd_m": 335.1,
-        "high_usd_m": 492.3
+        "low_usd_m": 161,
+        "central_usd_m": 304,
+        "high_usd_m": 447
       },
       "build_back_better": {
-        "low_usd_m": 202.1,
-        "central_usd_m": 416.1,
-        "high_usd_m": 630.2,
+        "low_usd_m": 183,
+        "central_usd_m": 378,
+        "high_usd_m": 572,
         "tech_overlays": [
           "fibre",
           "digital_labs",
@@ -12773,7 +12773,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MARIUPOL_WATER_WASTEWATER_2022_03_01",
@@ -12828,19 +12828,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 787.4,
-        "central_usd_m": 1846.5,
-        "high_usd_m": 2907.1
+        "low_usd_m": 785,
+        "central_usd_m": 1840,
+        "high_usd_m": 2897
       },
       "code_compliant": {
-        "low_usd_m": 904.7,
-        "central_usd_m": 2270.2,
-        "high_usd_m": 3634.2
+        "low_usd_m": 902,
+        "central_usd_m": 2262,
+        "high_usd_m": 3622
       },
       "build_back_better": {
-        "low_usd_m": 1023.8,
-        "central_usd_m": 2838.4,
-        "high_usd_m": 4651.3
+        "low_usd_m": 1020,
+        "central_usd_m": 2829,
+        "high_usd_m": 4635
       }
     },
     "financing_structures": {
@@ -12946,7 +12946,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_NORTH_RESIDENTIAL_2022_04_01",
@@ -13012,19 +13012,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 148.9,
-        "central_usd_m": 383.8,
-        "high_usd_m": 618.5
+        "low_usd_m": 149,
+        "central_usd_m": 385,
+        "high_usd_m": 621
       },
       "code_compliant": {
-        "low_usd_m": 170.7,
-        "central_usd_m": 471.9,
-        "high_usd_m": 774.1
+        "low_usd_m": 171,
+        "central_usd_m": 474,
+        "high_usd_m": 777
       },
       "build_back_better": {
-        "low_usd_m": 193.5,
-        "central_usd_m": 591.4,
-        "high_usd_m": 990.3,
+        "low_usd_m": 194,
+        "central_usd_m": 594,
+        "high_usd_m": 994,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -13134,7 +13134,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_REGIONAL_HOSPITAL_2022_04_15",
@@ -13201,19 +13201,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 117.4,
-        "central_usd_m": 206.9,
-        "high_usd_m": 296.4
+        "low_usd_m": 127,
+        "central_usd_m": 224,
+        "high_usd_m": 321
       },
       "code_compliant": {
-        "low_usd_m": 135.5,
-        "central_usd_m": 251.7,
-        "high_usd_m": 370.1
+        "low_usd_m": 147,
+        "central_usd_m": 273,
+        "high_usd_m": 401
       },
       "build_back_better": {
-        "low_usd_m": 152.5,
-        "central_usd_m": 310.9,
-        "high_usd_m": 469.3,
+        "low_usd_m": 165,
+        "central_usd_m": 337,
+        "high_usd_m": 509,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -13326,7 +13326,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_RESIDENTIAL_2022_08_01",
@@ -13392,19 +13392,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 201.1,
-        "central_usd_m": 519.6,
-        "high_usd_m": 838.2
+        "low_usd_m": 202,
+        "central_usd_m": 521,
+        "high_usd_m": 841
       },
       "code_compliant": {
-        "low_usd_m": 231.5,
-        "central_usd_m": 639.3,
-        "high_usd_m": 1047.9
+        "low_usd_m": 232,
+        "central_usd_m": 642,
+        "high_usd_m": 1052
       },
       "build_back_better": {
-        "low_usd_m": 262.0,
-        "central_usd_m": 801.2,
-        "high_usd_m": 1340.4
+        "low_usd_m": 263,
+        "central_usd_m": 804,
+        "high_usd_m": 1345
       }
     },
     "financing_structures": {
@@ -13508,7 +13508,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_SHIPYARDS_2022_03_01",
@@ -13574,19 +13574,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 5.3,
-        "central_usd_m": 13.2,
-        "high_usd_m": 22.5
+        "low_usd_m": 5,
+        "central_usd_m": 13,
+        "high_usd_m": 23
       },
       "code_compliant": {
-        "low_usd_m": 5.3,
-        "central_usd_m": 17.2,
-        "high_usd_m": 27.8
+        "low_usd_m": 5,
+        "central_usd_m": 17,
+        "high_usd_m": 28
       },
       "build_back_better": {
-        "low_usd_m": 6.5,
-        "central_usd_m": 21.1,
-        "high_usd_m": 35.7
+        "low_usd_m": 7,
+        "central_usd_m": 21,
+        "high_usd_m": 36
       }
     },
     "financing_structures": {
@@ -13693,7 +13693,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "MYKOLAIV_WATER_SUPPLY_2022_03_01",
@@ -13759,19 +13759,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 102.3,
-        "central_usd_m": 341.9,
-        "high_usd_m": 583.1
+        "low_usd_m": 102,
+        "central_usd_m": 341,
+        "high_usd_m": 581
       },
       "code_compliant": {
-        "low_usd_m": 117.3,
-        "central_usd_m": 422.2,
-        "high_usd_m": 728.8
+        "low_usd_m": 117,
+        "central_usd_m": 421,
+        "high_usd_m": 726
       },
       "build_back_better": {
-        "low_usd_m": 132.4,
-        "central_usd_m": 532.9,
-        "high_usd_m": 933.3,
+        "low_usd_m": 132,
+        "central_usd_m": 531,
+        "high_usd_m": 930,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -13886,7 +13886,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "NAFTOGAZ_POLTAVA_GAS_2026_11_25",
@@ -14032,19 +14032,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 78.3,
-        "central_usd_m": 197.9,
-        "high_usd_m": 317.4
+        "low_usd_m": 79,
+        "central_usd_m": 199,
+        "high_usd_m": 319
       },
       "code_compliant": {
-        "low_usd_m": 90.2,
-        "central_usd_m": 243.5,
-        "high_usd_m": 396.8
+        "low_usd_m": 91,
+        "central_usd_m": 244,
+        "high_usd_m": 398
       },
       "build_back_better": {
-        "low_usd_m": 102.2,
-        "central_usd_m": 305.5,
-        "high_usd_m": 508.7,
+        "low_usd_m": 103,
+        "central_usd_m": 307,
+        "high_usd_m": 511,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction"
@@ -14154,7 +14154,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ODESA_FINE_ARTS_MUSEUM_2023_07_23",
@@ -14219,19 +14219,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 82.2,
-        "high_usd_m": 146.4
+        "low_usd_m": 19,
+        "central_usd_m": 80,
+        "high_usd_m": 143
       },
       "code_compliant": {
-        "low_usd_m": 21.8,
-        "central_usd_m": 101.7,
-        "high_usd_m": 182.7
+        "low_usd_m": 21,
+        "central_usd_m": 99,
+        "high_usd_m": 178
       },
       "build_back_better": {
-        "low_usd_m": 25.4,
-        "central_usd_m": 129.5,
-        "high_usd_m": 233.5
+        "low_usd_m": 25,
+        "central_usd_m": 126,
+        "high_usd_m": 228
       }
     },
     "financing_structures": {
@@ -14339,7 +14339,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ODESA_MYKOLAIV_GRAIN_TERMINALS_2022_04_01",
@@ -14597,19 +14597,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 10.9,
-        "central_usd_m": 28.2,
-        "high_usd_m": 44.6
+        "low_usd_m": 11,
+        "central_usd_m": 28,
+        "high_usd_m": 45
       },
       "code_compliant": {
-        "low_usd_m": 12.0,
-        "central_usd_m": 34.7,
-        "high_usd_m": 56.6
+        "low_usd_m": 12,
+        "central_usd_m": 35,
+        "high_usd_m": 57
       },
       "build_back_better": {
-        "low_usd_m": 14.1,
-        "central_usd_m": 43.5,
-        "high_usd_m": 71.7,
+        "low_usd_m": 14,
+        "central_usd_m": 44,
+        "high_usd_m": 72,
         "tech_overlays": [
           "heritage_conservation_materials",
           "energy_efficiency_envelope"
@@ -14721,7 +14721,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ODESA_TRANSFIGURATION_CATHEDRAL_2023_07_23",
@@ -14787,19 +14787,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 23.0,
-        "central_usd_m": 108.8,
-        "high_usd_m": 196.0
+        "low_usd_m": 22,
+        "central_usd_m": 106,
+        "high_usd_m": 191
       },
       "code_compliant": {
-        "low_usd_m": 25.4,
-        "central_usd_m": 135.5,
-        "high_usd_m": 244.4
+        "low_usd_m": 25,
+        "central_usd_m": 132,
+        "high_usd_m": 239
       },
       "build_back_better": {
-        "low_usd_m": 29.1,
-        "central_usd_m": 171.8,
-        "high_usd_m": 313.4
+        "low_usd_m": 28,
+        "central_usd_m": 168,
+        "high_usd_m": 306
       }
     },
     "financing_structures": {
@@ -14905,7 +14905,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "OKHMATDYT_2024_07_08",
@@ -14983,19 +14983,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 39.9,
-        "central_usd_m": 69.0,
-        "high_usd_m": 99.2
+        "low_usd_m": 43,
+        "central_usd_m": 75,
+        "high_usd_m": 108
       },
       "code_compliant": {
-        "low_usd_m": 46.0,
-        "central_usd_m": 84.7,
-        "high_usd_m": 123.4
+        "low_usd_m": 50,
+        "central_usd_m": 92,
+        "high_usd_m": 134
       },
       "build_back_better": {
-        "low_usd_m": 52.1,
-        "central_usd_m": 105.2,
-        "high_usd_m": 158.4,
+        "low_usd_m": 56,
+        "central_usd_m": 114,
+        "high_usd_m": 172,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -15113,7 +15113,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ORIKHIV_RESIDENTIAL_2022_08_01",
@@ -15179,19 +15179,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 64.1,
-        "central_usd_m": 138.1,
-        "high_usd_m": 212.0
+        "low_usd_m": 64,
+        "central_usd_m": 139,
+        "high_usd_m": 213
       },
       "code_compliant": {
-        "low_usd_m": 74.0,
-        "central_usd_m": 169.5,
-        "high_usd_m": 265.2
+        "low_usd_m": 74,
+        "central_usd_m": 170,
+        "high_usd_m": 266
       },
       "build_back_better": {
-        "low_usd_m": 83.7,
-        "central_usd_m": 210.9,
-        "high_usd_m": 339.2,
+        "low_usd_m": 84,
+        "central_usd_m": 212,
+        "high_usd_m": 340,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -15302,7 +15302,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "PRYDNIPROVSKA_CHP_2024_03_22",
@@ -15369,19 +15369,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 581.4,
-        "central_usd_m": 916.9,
-        "high_usd_m": 1252.3
+        "low_usd_m": 583,
+        "central_usd_m": 920,
+        "high_usd_m": 1256
       },
       "code_compliant": {
-        "low_usd_m": 669.1,
-        "central_usd_m": 1120.1,
-        "high_usd_m": 1571.1
+        "low_usd_m": 671,
+        "central_usd_m": 1124,
+        "high_usd_m": 1576
       },
       "build_back_better": {
-        "low_usd_m": 756.7,
-        "central_usd_m": 1375.4,
-        "high_usd_m": 1994.1,
+        "low_usd_m": 759,
+        "central_usd_m": 1380,
+        "high_usd_m": 2001,
         "tech_overlays": [
           "combined_cycle_upgrade",
           "heat_pump_integration",
@@ -15500,7 +15500,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SALTIVKA_DISTRICT_KHARKIV_2022_02_24",
@@ -15567,19 +15567,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1455.7,
-        "central_usd_m": 3745.1,
-        "high_usd_m": 6033.5
+        "low_usd_m": 1461,
+        "central_usd_m": 3759,
+        "high_usd_m": 6056
       },
       "code_compliant": {
-        "low_usd_m": 1674.2,
-        "central_usd_m": 4608.2,
-        "high_usd_m": 7542.4
+        "low_usd_m": 1680,
+        "central_usd_m": 4625,
+        "high_usd_m": 7570
       },
       "build_back_better": {
-        "low_usd_m": 1892.7,
-        "central_usd_m": 5773.7,
-        "high_usd_m": 9653.6
+        "low_usd_m": 1900,
+        "central_usd_m": 5795,
+        "high_usd_m": 9689
       }
     },
     "financing_structures": {
@@ -15685,7 +15685,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SIEVIERODONETSK_RESIDENTIAL_2022_06_24",
@@ -15750,19 +15750,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1077.3,
-        "central_usd_m": 1985.0,
-        "high_usd_m": 2893.9
+        "low_usd_m": 1081,
+        "central_usd_m": 1992,
+        "high_usd_m": 2904
       },
       "code_compliant": {
-        "low_usd_m": 1238.2,
-        "central_usd_m": 2427.5,
-        "high_usd_m": 3616.9
+        "low_usd_m": 1243,
+        "central_usd_m": 2436,
+        "high_usd_m": 3630
       },
       "build_back_better": {
-        "low_usd_m": 1400.2,
-        "central_usd_m": 3014.6,
-        "high_usd_m": 4630.1,
+        "low_usd_m": 1405,
+        "central_usd_m": 3026,
+        "high_usd_m": 4647,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -15874,7 +15874,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SKOVORODA_MUSEUM_2022_05_06",
@@ -15945,19 +15945,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 23.0,
-        "central_usd_m": 65.3,
-        "high_usd_m": 108.8
+        "low_usd_m": 22,
+        "central_usd_m": 64,
+        "high_usd_m": 106
       },
       "code_compliant": {
-        "low_usd_m": 26.6,
-        "central_usd_m": 81.0,
-        "high_usd_m": 135.5
+        "low_usd_m": 26,
+        "central_usd_m": 79,
+        "high_usd_m": 132
       },
       "build_back_better": {
-        "low_usd_m": 30.3,
-        "central_usd_m": 101.7,
-        "high_usd_m": 174.2
+        "low_usd_m": 30,
+        "central_usd_m": 99,
+        "high_usd_m": 170
       }
     },
     "financing_structures": {
@@ -16065,7 +16065,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SLOVIANSK_CHP_2022_04_14",
@@ -16130,19 +16130,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 201.3,
-        "central_usd_m": 352.2,
-        "high_usd_m": 503.2
+        "low_usd_m": 202,
+        "central_usd_m": 353,
+        "high_usd_m": 505
       },
       "code_compliant": {
-        "low_usd_m": 231.1,
-        "central_usd_m": 430.5,
-        "high_usd_m": 628.0
+        "low_usd_m": 232,
+        "central_usd_m": 432,
+        "high_usd_m": 630
       },
       "build_back_better": {
-        "low_usd_m": 260.9,
-        "central_usd_m": 529.3,
-        "high_usd_m": 797.6,
+        "low_usd_m": 262,
+        "central_usd_m": 531,
+        "high_usd_m": 800,
         "tech_overlays": [
           "combined_cycle_upgrade",
           "smart_grid_integration",
@@ -16262,7 +16262,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SLOVIANSK_SCHOOL_COMPLEX_2022_04_14",
@@ -16327,19 +16327,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 16.9,
-        "central_usd_m": 29.1,
-        "high_usd_m": 42.3
+        "low_usd_m": 15,
+        "central_usd_m": 26,
+        "high_usd_m": 38
       },
       "code_compliant": {
-        "low_usd_m": 19.4,
-        "central_usd_m": 35.1,
-        "high_usd_m": 52.1
+        "low_usd_m": 18,
+        "central_usd_m": 32,
+        "high_usd_m": 47
       },
       "build_back_better": {
-        "low_usd_m": 21.8,
-        "central_usd_m": 43.5,
-        "high_usd_m": 65.3,
+        "low_usd_m": 20,
+        "central_usd_m": 39,
+        "high_usd_m": 59,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -16452,7 +16452,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SUMY_RESIDENTIAL_2022_03_01",
@@ -16518,19 +16518,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 18.5,
-        "central_usd_m": 62.0,
-        "high_usd_m": 105.4
+        "low_usd_m": 19,
+        "central_usd_m": 62,
+        "high_usd_m": 106
       },
       "code_compliant": {
-        "low_usd_m": 21.7,
-        "central_usd_m": 76.1,
-        "high_usd_m": 131.6
+        "low_usd_m": 22,
+        "central_usd_m": 76,
+        "high_usd_m": 132
       },
       "build_back_better": {
-        "low_usd_m": 23.9,
-        "central_usd_m": 96.7,
-        "high_usd_m": 168.5,
+        "low_usd_m": 24,
+        "central_usd_m": 97,
+        "high_usd_m": 169,
         "tech_overlays": [
           "passive_house_standard",
           "energy_efficiency_envelope"
@@ -16639,7 +16639,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "SVIATOHIRSK_LAVRA_2022_05_30",
@@ -16709,19 +16709,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 219.0,
-        "central_usd_m": 1069.4,
-        "high_usd_m": 1919.9
+        "low_usd_m": 214,
+        "central_usd_m": 1044,
+        "high_usd_m": 1874
       },
       "code_compliant": {
-        "low_usd_m": 251.7,
-        "central_usd_m": 1325.9,
-        "high_usd_m": 2400.1
+        "low_usd_m": 246,
+        "central_usd_m": 1294,
+        "high_usd_m": 2343
       },
       "build_back_better": {
-        "low_usd_m": 284.3,
-        "central_usd_m": 1679.1,
-        "high_usd_m": 3072.7
+        "low_usd_m": 278,
+        "central_usd_m": 1639,
+        "high_usd_m": 2999
       }
     },
     "financing_structures": {
@@ -16829,7 +16829,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: culture & tourism ×1.0952 (Table 1 recovery & reconstruction needs: RDNA4 $10.5B → RDNA5 $11.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "TRYPILSKA_TPP_2024_04_11",
@@ -16908,19 +16908,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 1392.2,
-        "central_usd_m": 2478.7,
-        "high_usd_m": 3565.2
+        "low_usd_m": 1397,
+        "central_usd_m": 2487,
+        "high_usd_m": 3577
       },
       "code_compliant": {
-        "low_usd_m": 1600.9,
-        "central_usd_m": 3028.6,
-        "high_usd_m": 4456.1
+        "low_usd_m": 1606,
+        "central_usd_m": 3038,
+        "high_usd_m": 4470
       },
       "build_back_better": {
-        "low_usd_m": 1809.7,
-        "central_usd_m": 3757.2,
-        "high_usd_m": 5703.0,
+        "low_usd_m": 1816,
+        "central_usd_m": 3769,
+        "high_usd_m": 5721,
         "tech_overlays": [
           "combined_cycle_gas",
           "carbon_capture_ready",
@@ -17045,7 +17045,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "UKRENERGO_PIVNICHNA_SUBSTATION_2024_03_22",
@@ -17106,19 +17106,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 72.7,
-        "central_usd_m": 180.8,
-        "high_usd_m": 287.0
+        "low_usd_m": 73,
+        "central_usd_m": 181,
+        "high_usd_m": 288
       },
       "code_compliant": {
-        "low_usd_m": 83.9,
-        "central_usd_m": 221.8,
-        "high_usd_m": 357.8
+        "low_usd_m": 84,
+        "central_usd_m": 223,
+        "high_usd_m": 359
       },
       "build_back_better": {
-        "low_usd_m": 95.1,
-        "central_usd_m": 277.7,
-        "high_usd_m": 458.5
+        "low_usd_m": 95,
+        "central_usd_m": 279,
+        "high_usd_m": 460
       }
     },
     "financing_structures": {
@@ -17236,7 +17236,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VINNYTSIA_CHPP_2022_07_14",
@@ -17302,19 +17302,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 70.9,
-        "central_usd_m": 115.5,
-        "high_usd_m": 160.2
+        "low_usd_m": 71,
+        "central_usd_m": 116,
+        "high_usd_m": 161
       },
       "code_compliant": {
-        "low_usd_m": 82.1,
-        "central_usd_m": 141.6,
-        "high_usd_m": 199.4
+        "low_usd_m": 82,
+        "central_usd_m": 142,
+        "high_usd_m": 200
       },
       "build_back_better": {
-        "low_usd_m": 93.2,
-        "central_usd_m": 173.3,
-        "high_usd_m": 253.5,
+        "low_usd_m": 94,
+        "central_usd_m": 174,
+        "high_usd_m": 254,
         "tech_overlays": [
           "combined_cycle_upgrade",
           "heat_pump_integration",
@@ -17428,7 +17428,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VINNYTSIA_REGIONAL_HOSPITAL_2022_07_14",
@@ -17495,19 +17495,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 113.7,
-        "central_usd_m": 198.4,
-        "high_usd_m": 283.1
+        "low_usd_m": 123,
+        "central_usd_m": 215,
+        "high_usd_m": 307
       },
       "code_compliant": {
-        "low_usd_m": 131.8,
-        "central_usd_m": 243.1,
-        "high_usd_m": 354.4
+        "low_usd_m": 143,
+        "central_usd_m": 264,
+        "high_usd_m": 384
       },
       "build_back_better": {
-        "low_usd_m": 148.8,
-        "central_usd_m": 301.3,
-        "high_usd_m": 452.4
+        "low_usd_m": 161,
+        "central_usd_m": 327,
+        "high_usd_m": 491
       }
     },
     "financing_structures": {
@@ -17613,7 +17613,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VOLNOVAKHA_RESIDENTIAL_2022_03_12",
@@ -17678,19 +17678,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 169.5,
-        "central_usd_m": 312.0,
-        "high_usd_m": 455.5
+        "low_usd_m": 170,
+        "central_usd_m": 313,
+        "high_usd_m": 457
       },
       "code_compliant": {
-        "low_usd_m": 194.6,
-        "central_usd_m": 381.5,
-        "high_usd_m": 568.6
+        "low_usd_m": 195,
+        "central_usd_m": 383,
+        "high_usd_m": 571
       },
       "build_back_better": {
-        "low_usd_m": 220.6,
-        "central_usd_m": 474.0,
-        "high_usd_m": 728.4,
+        "low_usd_m": 221,
+        "central_usd_m": 476,
+        "high_usd_m": 731,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -17801,7 +17801,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "VUHLEDAR_RESIDENTIAL_2023_02_01",
@@ -17872,19 +17872,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 116.3,
-        "central_usd_m": 228.3,
-        "high_usd_m": 340.3
+        "low_usd_m": 117,
+        "central_usd_m": 229,
+        "high_usd_m": 342
       },
       "code_compliant": {
-        "low_usd_m": 133.7,
-        "central_usd_m": 279.4,
-        "high_usd_m": 425.0
+        "low_usd_m": 134,
+        "central_usd_m": 280,
+        "high_usd_m": 427
       },
       "build_back_better": {
-        "low_usd_m": 151.2,
-        "central_usd_m": 342.4,
-        "high_usd_m": 533.8,
+        "low_usd_m": 152,
+        "central_usd_m": 344,
+        "high_usd_m": 536,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -17998,7 +17998,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_ANTONIVKA_BRIDGE_2022_10_20",
@@ -18064,19 +18064,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 46.2,
-        "central_usd_m": 76.6,
-        "high_usd_m": 107.0
+        "low_usd_m": 47,
+        "central_usd_m": 77,
+        "high_usd_m": 108
       },
       "code_compliant": {
-        "low_usd_m": 52.8,
-        "central_usd_m": 93.8,
-        "high_usd_m": 133.4
+        "low_usd_m": 53,
+        "central_usd_m": 94,
+        "high_usd_m": 134
       },
       "build_back_better": {
-        "low_usd_m": 60.7,
-        "central_usd_m": 114.9,
-        "high_usd_m": 169.1,
+        "low_usd_m": 61,
+        "central_usd_m": 116,
+        "high_usd_m": 170,
         "tech_overlays": [
           "seismic_resilience",
           "smart_monitoring",
@@ -18189,7 +18189,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: transport ×1.2426 (Table 1 recovery & reconstruction needs: RDNA4 $77.5B → RDNA5 $96.3B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_POBYEDA_RESIDENTIAL_2022_03_01",
@@ -18255,19 +18255,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 320.7,
-        "central_usd_m": 845.8,
-        "high_usd_m": 1372.0
+        "low_usd_m": 322,
+        "central_usd_m": 849,
+        "high_usd_m": 1377
       },
       "code_compliant": {
-        "low_usd_m": 368.5,
-        "central_usd_m": 1041.4,
-        "high_usd_m": 1714.4
+        "low_usd_m": 370,
+        "central_usd_m": 1045,
+        "high_usd_m": 1721
       },
       "build_back_better": {
-        "low_usd_m": 416.4,
-        "central_usd_m": 1305.7,
-        "high_usd_m": 2194.9,
+        "low_usd_m": 418,
+        "central_usd_m": 1310,
+        "high_usd_m": 2203,
         "tech_overlays": [
           "passive_house_standard",
           "modular_construction",
@@ -18377,7 +18377,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: housing ×1.0729 (Table 1 recovery & reconstruction needs: RDNA4 $83.7B → RDNA5 $89.8B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_POLYTECHNIC_2022_10_09",
@@ -18443,19 +18443,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 33.9,
-        "central_usd_m": 58.1,
-        "high_usd_m": 83.5
+        "low_usd_m": 31,
+        "central_usd_m": 53,
+        "high_usd_m": 76
       },
       "code_compliant": {
-        "low_usd_m": 38.7,
-        "central_usd_m": 71.4,
-        "high_usd_m": 104.0
+        "low_usd_m": 35,
+        "central_usd_m": 65,
+        "high_usd_m": 94
       },
       "build_back_better": {
-        "low_usd_m": 43.5,
-        "central_usd_m": 88.3,
-        "high_usd_m": 133.1,
+        "low_usd_m": 39,
+        "central_usd_m": 80,
+        "high_usd_m": 121,
         "tech_overlays": [
           "passive_house_standard",
           "microgrid",
@@ -18566,7 +18566,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_REGIONAL_HOSPITAL_2022_10_09",
@@ -18627,19 +18627,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 70.1,
-        "central_usd_m": 122.2,
-        "high_usd_m": 174.2
+        "low_usd_m": 76,
+        "central_usd_m": 132,
+        "high_usd_m": 189
       },
       "code_compliant": {
-        "low_usd_m": 81.0,
-        "central_usd_m": 148.8,
-        "high_usd_m": 217.8
+        "low_usd_m": 88,
+        "central_usd_m": 161,
+        "high_usd_m": 236
       },
       "build_back_better": {
-        "low_usd_m": 91.9,
-        "central_usd_m": 183.9,
-        "high_usd_m": 275.8,
+        "low_usd_m": 100,
+        "central_usd_m": 199,
+        "high_usd_m": 299,
         "tech_overlays": [
           "microgrid",
           "modular_clinical_units",
@@ -18751,7 +18751,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZAPORIZHZHIA_WATER_SUPPLY_2022_10_01",
@@ -18824,19 +18824,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 97.1,
-        "central_usd_m": 160.8,
-        "high_usd_m": 224.6
+        "low_usd_m": 97,
+        "central_usd_m": 160,
+        "high_usd_m": 224
       },
       "code_compliant": {
-        "low_usd_m": 112.2,
-        "central_usd_m": 196.0,
-        "high_usd_m": 279.9
+        "low_usd_m": 112,
+        "central_usd_m": 195,
+        "high_usd_m": 279
       },
       "build_back_better": {
-        "low_usd_m": 127.3,
-        "central_usd_m": 241.3,
-        "high_usd_m": 355.2,
+        "low_usd_m": 127,
+        "central_usd_m": 240,
+        "high_usd_m": 354,
         "tech_overlays": [
           "smart_water_metering",
           "energy_efficient_pumping",
@@ -18950,7 +18950,7 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: water supply & sanitation ×1.5487 (Table 1 recovery & reconstruction needs: RDNA4 $11.3B → RDNA5 $17.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   },
   {
     "asset_id": "ZMIIVSKA_TPP_2024_03_22",
@@ -19017,19 +19017,19 @@
     },
     "cost_paths": {
       "baseline": {
-        "low_usd_m": 2247.6,
-        "central_usd_m": 4066.6,
-        "high_usd_m": 5883.7
+        "low_usd_m": 2255,
+        "central_usd_m": 4080,
+        "high_usd_m": 5903
       },
       "code_compliant": {
-        "low_usd_m": 2585.0,
-        "central_usd_m": 4970.5,
-        "high_usd_m": 7356.1
+        "low_usd_m": 2593,
+        "central_usd_m": 4987,
+        "high_usd_m": 7380
       },
       "build_back_better": {
-        "low_usd_m": 2922.3,
-        "central_usd_m": 6168.9,
-        "high_usd_m": 9415.4
+        "low_usd_m": 2932,
+        "central_usd_m": 6189,
+        "high_usd_m": 9446
       }
     },
     "financing_structures": {
@@ -19148,6 +19148,6 @@
     ],
     "last_reviewed": "2026-12-03",
     "version": "1.0.0",
-    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+    "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: energy ×1.3363 (Table 1 recovery & reconstruction needs: RDNA4 $67.8B → RDNA5 $90.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
   }
 ]

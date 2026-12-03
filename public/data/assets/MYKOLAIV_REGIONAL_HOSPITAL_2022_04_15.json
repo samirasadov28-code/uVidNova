@@ -63,19 +63,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 117.4,
-      "central_usd_m": 206.9,
-      "high_usd_m": 296.4
+      "low_usd_m": 127,
+      "central_usd_m": 224,
+      "high_usd_m": 321
     },
     "code_compliant": {
-      "low_usd_m": 135.5,
-      "central_usd_m": 251.7,
-      "high_usd_m": 370.1
+      "low_usd_m": 147,
+      "central_usd_m": 273,
+      "high_usd_m": 401
     },
     "build_back_better": {
-      "low_usd_m": 152.5,
-      "central_usd_m": 310.9,
-      "high_usd_m": 469.3,
+      "low_usd_m": 165,
+      "central_usd_m": 337,
+      "high_usd_m": 509,
       "tech_overlays": [
         "microgrid",
         "modular_clinical_units",
@@ -188,5 +188,5 @@
   ],
   "last_reviewed": "2026-12-03",
   "version": "1.0.0",
-  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: health ×1.2165 (Table 1 recovery & reconstruction needs: RDNA4 $19.4B → RDNA5 $23.6B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }

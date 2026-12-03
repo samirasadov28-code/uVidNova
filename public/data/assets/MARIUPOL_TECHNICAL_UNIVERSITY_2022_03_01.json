@@ -60,19 +60,19 @@
   },
   "cost_paths": {
     "baseline": {
-      "low_usd_m": 154.8,
-      "central_usd_m": 274.6,
-      "high_usd_m": 393.1
+      "low_usd_m": 140,
+      "central_usd_m": 249,
+      "high_usd_m": 357
     },
     "code_compliant": {
-      "low_usd_m": 177.8,
-      "central_usd_m": 335.1,
-      "high_usd_m": 492.3
+      "low_usd_m": 161,
+      "central_usd_m": 304,
+      "high_usd_m": 447
     },
     "build_back_better": {
-      "low_usd_m": 202.1,
-      "central_usd_m": 416.1,
-      "high_usd_m": 630.2,
+      "low_usd_m": 183,
+      "central_usd_m": 378,
+      "high_usd_m": 572,
       "tech_overlays": [
         "fibre",
         "digital_labs",
@@ -178,5 +178,5 @@
   ],
   "last_reviewed": "2026-12-03",
   "version": "1.0.0",
-  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratios applied: energy ×1.332, housing ×1.069, transport ×1.234, water ×1.554, industry ×0.995, other sectors ×1.122 (overall ratio). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
+  "cost_benchmark": "RDNA5 (World Bank/Government of Ukraine/EC/UN, 23 Feb 2026, covering Feb 2022–Dec 2025); sector needs ratio: education & science ×1.0182 (Table 1 recovery & reconstruction needs: RDNA4 $32.9B → RDNA5 $33.5B). PDF: https://documents1.worldbank.org/curated/en/099022026094036395/pdf/P514499-22f93f3a-4278-42bc-b907-db9553d12069.pdf"
 }
