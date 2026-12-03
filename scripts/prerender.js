@@ -218,7 +218,8 @@ function renderCostPaths(a) {
   return `
     <section class="asset-section" id="cost-paths">
       <h2>Reconstruction Cost Estimates</h2>
-      <p class="disclaimer-inline">Cost figures are estimates derived from published unit-cost benchmarks (RDNA4, KSE Institute) and named comparable Ukrainian precedents. Not guarantees, not procurement quotes. All amounts in USD millions.</p>
+      <p class="disclaimer-inline">Cost figures are estimates derived from published unit-cost benchmarks (RDNA5, KSE Institute) and named comparable Ukrainian precedents. Not guarantees, not procurement quotes. All amounts in USD millions.</p>
+      ${a.cost_benchmark ? `<p class="cost-benchmark-note"><strong>Cost basis:</strong> ${esc(a.cost_benchmark)}</p>` : ''}
       <div class="cost-path-grid">
         ${paths.map(path => {
           const t = cp[path];
@@ -270,7 +271,7 @@ function renderFinancing(a) {
   return `
     <section class="asset-section" id="financing">
       <h2>Financing Structures</h2>
-      <p class="section-note">Twelve-tranche capital stack derived from sector × path templates (RDNA4, EU Facility, EBRD). All tranches sum to 100%.</p>
+      <p class="section-note">Twelve-tranche capital stack derived from sector × path templates (RDNA5, EU Facility, EBRD). All tranches sum to 100%.</p>
       <div class="financing-grid">
         ${paths.map(path => {
           const s = fs[path];
