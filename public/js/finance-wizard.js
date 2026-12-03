@@ -401,7 +401,7 @@ function introHTML() {
       <span class="fw-intro-icon">💰</span>
       <h3 class="fw-intro-title">Finance It — how it works</h3>
     </div>
-    <p class="fw-intro-body">Build a deterministic capital stack for any damaged asset, group, or the entire 100-asset portfolio. Every figure traces to RDNA3 and KSE benchmarks — no AI-generated numbers.</p>
+    <p class="fw-intro-body">Build a deterministic capital stack for any damaged asset, group, or the entire 100-asset portfolio. Every figure traces to RDNA5 and KSE benchmarks — no AI-generated numbers.</p>
     <div class="fw-intro-steps">
       <div class="fw-intro-step">
         <span class="fw-is-num">1</span>
@@ -1552,7 +1552,7 @@ function step4HTML() {
     </div>` : ''}
 
     <div class="fw-disclaimer">
-      Cost and financing figures are estimates derived from published benchmarks (RDNA3, KSE Institute). Not guarantees, procurement quotes, or substitutes for transaction-level due diligence.
+      Cost and financing figures are estimates derived from published benchmarks (RDNA5, KSE Institute). Not guarantees, procurement quotes, or substitutes for transaction-level due diligence.
     </div>
 
     <!-- AI memo (loaded asynchronously after render) -->
@@ -1896,7 +1896,7 @@ ${r.repAmt > 0 ? `
 = <strong>${r.repPctFrozen.toFixed(3)}%</strong> of G7-frozen Russian assets (~$300B)<br>
 Source: KSE Institute "Russia Will Pay" tracker.</p>` : ''}
 
-<div class="disclaimer">Cost and financing-structure figures are estimates derived from published unit-cost benchmarks (RDNA3, KSE Institute) and comparable Ukrainian precedents. They are not guarantees, not procurement quotes, and not a substitute for transaction-level due diligence. uVidNova — uvidnova.netlify.app</div>
+<div class="disclaimer">Cost and financing-structure figures are estimates derived from published unit-cost benchmarks (RDNA5, KSE Institute) and comparable Ukrainian precedents. They are not guarantees, not procurement quotes, and not a substitute for transaction-level due diligence. uVidNova — uvidnova.netlify.app</div>
 </body></html>`;
 
   const blob = new Blob([html], { type: 'text/html' });

@@ -35,6 +35,7 @@ export async function loadAssetsForMap() {
 
     return {
       asset_id: item.asset_id,
+      reporting_status: item.reporting_status ?? null,
       name: {
         en: item.name?.en ?? item.asset_id,
         uk: item.name?.uk ?? item.name?.en ?? item.asset_id,

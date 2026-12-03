@@ -1102,48 +1102,63 @@ function renderMarkers() {
     markerMap.set(asset.asset_id, marker);
   }
 
-  updateAssetCount(visible.length);
+  const assessedCount = visible.filter(a => a.reporting_status !== 'not_yet_assessed').length;
+  updateAssetCount(assessedCount);
   renderAssetList(visible);
   renderAggregation(document.getElementById('aggPanel'), computeAggregation(visible));
 }
 
 // ── Asset list panel ──────────────────────────────────────────────────────────
 
+function renderAssetListItem(asset, list) {
+  const item    = document.createElement('a');
+  item.className = 'asset-list-item';
+  item.href     = `/asset.html?id=${encodeURIComponent(asset.asset_id)}`;
+
+  const name    = getName(asset);
+  const sector  = t(`sector.${asset.sector}`) || SECTOR_LABELS[asset.sector] || asset.sector;
+  const level   = asset.damage?.destruction_level ?? '-';
+  const colour  = SECTOR_COLOURS[asset.sector] ?? '#555';
+  const reCount = asset.damage?.re_damage_count ?? 0;
+  const central = asset.cost_paths?.baseline?.central_usd_m;
+  const costStr = central != null ? ` · $${central}M` : '';
+
+  item.innerHTML = `
+    <span class="ali-dot" style="background:${colour}"></span>
+    <span class="ali-body">
+      <span class="ali-name">${name}</span>
+      <span class="ali-meta">${sector} · ${level}${costStr}${reCount >= 2 ? ' · ⚠ re-damaged' : ''}</span>
+    </span>`;
+
+  item.addEventListener('click', e => {
+    const marker = markerMap.get(asset.asset_id);
+    if (marker && window.innerWidth >= 900) {
+      e.preventDefault();
+      map.setView([asset.location.lat, asset.location.lon], 9);
+      marker.openPopup();
+    }
+  });
+
+  list.appendChild(item);
+}
+
 function renderAssetList(assets) {
   const list = document.getElementById('assetList');
   if (!list) return;
 
   list.innerHTML = '';
-  for (const asset of assets) {
-    const item    = document.createElement('a');
-    item.className = 'asset-list-item';
-    item.href     = `/asset.html?id=${encodeURIComponent(asset.asset_id)}`;
 
-    const name    = getName(asset);
-    const sector  = t(`sector.${asset.sector}`) || SECTOR_LABELS[asset.sector] || asset.sector;
-    const level   = asset.damage?.destruction_level ?? '-';
-    const colour  = SECTOR_COLOURS[asset.sector] ?? '#555';
-    const reCount = asset.damage?.re_damage_count ?? 0;
-    const central = asset.cost_paths?.baseline?.central_usd_m;
-    const costStr = central != null ? ` · $${central}M` : '';
+  const assessed    = assets.filter(a => a.reporting_status !== 'not_yet_assessed');
+  const notAssessed = assets.filter(a => a.reporting_status === 'not_yet_assessed');
 
-    item.innerHTML = `
-      <span class="ali-dot" style="background:${colour}"></span>
-      <span class="ali-body">
-        <span class="ali-name">${name}</span>
-        <span class="ali-meta">${sector} · ${level}${costStr}${reCount >= 2 ? ' · ⚠ re-damaged' : ''}</span>
-      </span>`;
+  for (const asset of assessed) renderAssetListItem(asset, list);
 
-    item.addEventListener('click', e => {
-      const marker = markerMap.get(asset.asset_id);
-      if (marker && window.innerWidth >= 900) {
-        e.preventDefault();
-        map.setView([asset.location.lat, asset.location.lon], 9);
-        marker.openPopup();
-      }
-    });
-
-    list.appendChild(item);
+  if (notAssessed.length > 0) {
+    const sep = document.createElement('div');
+    sep.className = 'asset-list-separator';
+    sep.textContent = 'Reported — not yet assessed (excluded from pipeline total)';
+    list.appendChild(sep);
+    for (const asset of notAssessed) renderAssetListItem(asset, list);
   }
 }
 
