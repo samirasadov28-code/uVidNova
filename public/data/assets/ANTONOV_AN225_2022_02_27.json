@@ -29,7 +29,7 @@
       {
         "title": "CNN: Antonov An-225 Mriya, world largest plane, destroyed in Ukraine",
         "url": "https://www.cnn.com/travel/article/antonov-an-225-largest-plane-destroyed-ukraine-scli-intl",
-        "source_code": "eRECOVERY"
+        "source_code": "CNN"
       },
       {
         "title": "KSE Institute - Russia Will Pay: Damage Assessment Project",
@@ -39,12 +39,12 @@
       {
         "title": "UNOSAT Damage Assessment Overview Map - Hostomel City, Kyiv Oblast (Mar 2022)",
         "url": "https://reliefweb.int/map/ukraine/unosat-damage-assessment-overview-map-ukraine-hostomel-city-kyiv-oblast-imagery-analysis-31-march-2022-published-26-april-2022-v1",
-        "source_code": "BELLINGCAT"
+        "source_code": "UNOSAT"
       },
       {
         "title": "Reuters: Ukraine giant air cargo Mriya burnt in Russian shelling (27 Feb 2022)",
         "url": "https://www.reuters.com/world/europe/ukraine-made-giant-air-cargo-mriya-burnt-russian-shelling-2022-02-27/",
-        "source_code": "OCHA"
+        "source_code": "REUTERS"
       }
     ]
   },
