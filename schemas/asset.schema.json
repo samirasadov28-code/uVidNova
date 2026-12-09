@@ -108,7 +108,7 @@
           "minItems": 1,
           "items": {
             "type": "string",
-            "enum": ["KSE", "UN_OCHA", "UA_MoH", "UA_MoE", "UA_MoD", "BELLINGCAT", "CIR", "ACLED", "eRECOVERY", "EBRD", "EU", "REUTERS", "AP", "BBC", "KYIV_INDEPENDENT", "UA_GOV", "HUMAN_RIGHTS_WATCH", "AMNESTY"]
+            "enum": ["KSE", "UN_OCHA", "UA_MoH", "UA_MoE", "UA_MoD", "BELLINGCAT", "CIR", "ACLED", "eRECOVERY", "EBRD", "EU", "REUTERS", "AP", "BBC", "KYIV_INDEPENDENT", "UA_GOV", "HUMAN_RIGHTS_WATCH", "AMNESTY", "CNN", "UNOSAT", "PRESS"]
           }
         },
         "evidence_sources": {
@@ -122,7 +122,7 @@
               "url": { "type": "string", "format": "uri" },
               "source_code": {
                 "type": "string",
-                "enum": ["RDNA3", "KSE", "EBRD_CASE", "EU_FACILITY", "EIB_UA", "MIGA", "OCHA", "BELLINGCAT", "ACLED", "eRECOVERY"]
+                "enum": ["RDNA3", "KSE", "EBRD_CASE", "EU_FACILITY", "EIB_UA", "MIGA", "OCHA", "BELLINGCAT", "ACLED", "eRECOVERY", "CNN", "REUTERS", "UNOSAT", "PRESS"]
               }
             }
           }
