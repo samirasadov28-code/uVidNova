@@ -87,7 +87,7 @@ const DESTRUCTION_LABELS = {
   light: 'Light (10–25% of replacement cost)',
   moderate: 'Moderate (30–55%)',
   severe: 'Severe (60–85%)',
-  destroyed: 'Destroyed (95–110%)'
+  destroyed: 'Destroyed (95–110% of replacement cost)'
 };
 
 const DE_RISKING_LABELS = {
