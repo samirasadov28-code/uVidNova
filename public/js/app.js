@@ -349,6 +349,7 @@ function showOblastPanel(info, featureName) {
     if (!wrap) return;
     if (imgUrl) {
       wrap.innerHTML = `<img src="${imgUrl}" alt="${name}" class="oblast-photo">`;
+      wrap.querySelector('img').addEventListener('error', () => wrap.remove());
     } else {
       wrap.remove();
     }
