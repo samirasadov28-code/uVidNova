@@ -23,6 +23,10 @@
         "pattern": "^[a-z_]+\\.[a-z_]+$",
         "description": "Must match an entry in data/taxonomy.json."
       },
+      "primary_spec_field": {
+        "type": "string",
+        "description": "Name of the asset physical_specs field the unit cost multiplies, e.g. floor_area_m2 or installed_capacity_mw."
+      },
       "physical_unit": {
         "type": "string",
         "description": "Unit of the physical quantity (m2, MW, km, beds, units, etc.)."
