@@ -108,7 +108,7 @@
           "minItems": 1,
           "items": {
             "type": "string",
-            "enum": ["KSE", "UN_OCHA", "UA_MoH", "UA_MoE", "UA_MoD", "BELLINGCAT", "CIR", "ACLED", "eRECOVERY", "EBRD", "EU", "REUTERS", "AP", "BBC", "KYIV_INDEPENDENT", "UA_GOV", "HUMAN_RIGHTS_WATCH", "AMNESTY", "CNN", "UNOSAT", "PRESS"]
+            "enum": ["KSE", "UN_OCHA", "UA_MoH", "UA_MoE", "UA_MoD", "BELLINGCAT", "CIR", "ACLED", "eRECOVERY", "EBRD", "EU", "REUTERS", "AP", "BBC", "KYIV_INDEPENDENT", "UA_GOV", "HUMAN_RIGHTS_WATCH", "AMNESTY", "CNN", "UNOSAT", "PRESS", "HRW", "UNESCO", "IEA", "UNICEF", "MSF", "DTEK_PRESS", "NAFTOGAZ_PRESS"]
           }
         },
         "evidence_sources": {
@@ -164,9 +164,24 @@
     },
     "cost_paths": {
       "type": "object",
-      "required": ["baseline", "code_compliant", "build_back_better"],
+      "description": "Either the three assessed cost paths, or {not_yet_assessed: true, note} for a documented asset whose cost assessment is still pending (reporting_status: not_yet_assessed).",
+      "anyOf": [
+        { "required": ["baseline", "code_compliant", "build_back_better"] },
+        {
+          "required": ["not_yet_assessed"],
+          "properties": { "not_yet_assessed": { "const": true } }
+        }
+      ],
       "additionalProperties": false,
       "properties": {
+        "not_yet_assessed": {
+          "type": "boolean",
+          "description": "Set true when the asset is documented but not yet cost-assessed. Use with note instead of the three cost paths."
+        },
+        "note": {
+          "type": "string",
+          "description": "Why the cost assessment is pending, for not_yet_assessed records."
+        },
         "pending_methodology": {
           "type": "boolean",
           "description": "Set true when unit_cost_table.json is not yet populated for this asset_type. Values are placeholders."
@@ -178,7 +193,10 @@
     },
     "financing_structures": {
       "type": "object",
-      "required": ["baseline", "code_compliant", "build_back_better"],
+      "anyOf": [
+        { "required": ["baseline", "code_compliant", "build_back_better"] },
+        { "maxProperties": 0 }
+      ],
       "additionalProperties": false,
       "description": "Twelve-tranche capital stacks for each reconstruction path. All *_pct fields must sum to 100 (enforced by validate-all.js). Each path carries a template_id reference to data/financing_templates.json.",
       "properties": {
@@ -188,6 +206,15 @@
       }
     },
     "reparations_layer": { "$ref": "#/$defs/reparations_layer" },
+    "cost_benchmark": {
+      "type": "string",
+      "description": "Named external benchmark behind the cost paths, e.g. the RDNA round, sector needs ratio and source PDF."
+    },
+    "reporting_status": {
+      "type": "string",
+      "enum": ["assessed", "not_yet_assessed"],
+      "description": "not_yet_assessed marks a documented asset with no cost paths or financing structures yet. Absent means assessed."
+    },
     "donor_pathway": {
       "type": "object",
       "additionalProperties": false,

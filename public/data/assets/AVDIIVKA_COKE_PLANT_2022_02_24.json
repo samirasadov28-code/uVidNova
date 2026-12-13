@@ -19,7 +19,7 @@
     "incident_type": "artillery_shelling",
     "destruction_level": "destroyed",
     "re_damage_count": 3,
-    "verified_by": [],
+    "verified_by": ["KSE"],
     "evidence_sources": [
       {
         "title": "KSE Russia Will Pay — Avdiivka Coke Plant",

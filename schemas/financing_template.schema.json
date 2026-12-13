@@ -35,7 +35,9 @@
           "transport_revenue",
           "transport_non_revenue",
           "industrial",
-          "public_administration"
+          "public_administration",
+          "social_infrastructure",
+          "housing"
         ]
       },
       "asset_type_match": {
@@ -55,12 +57,9 @@
           "first_loss_pct",
           "concessional_pct",
           "senior_ifi_pct",
-          "eca_pct",
           "dfi_equity_pct",
           "public_equity_pct",
           "diaspora_pct",
-          "commercial_bank_debt_pct",
-          "institutional_debt_pct",
           "private_equity_pct"
         ],
         "additionalProperties": false,
@@ -76,7 +75,8 @@
           "diaspora_pct":             { "$ref": "#/$defs/tranche_range" },
           "commercial_bank_debt_pct": { "$ref": "#/$defs/tranche_range", "description": "Layer 11 — syndicated bank loans." },
           "institutional_debt_pct":   { "$ref": "#/$defs/tranche_range", "description": "Layer 12 — life insurers, pension funds, infrastructure debt funds." },
-          "private_equity_pct":       { "$ref": "#/$defs/tranche_range" }
+          "private_equity_pct":       { "$ref": "#/$defs/tranche_range" },
+          "commercial_debt_pct":      { "$ref": "#/$defs/tranche_range", "description": "Combined commercial debt layer used by templates, where asset records split commercial_bank_debt_pct and institutional_debt_pct." }
         }
       },
       "pri_wrap": {
@@ -116,7 +116,8 @@
             "donor_interest_rate_subsidy",
             "mini_perm_with_institutional_takeout",
             "mezzanine_layer",
-            "mezzanine"
+            "mezzanine",
+            "ppp_concession"
           ]
         }
       },
