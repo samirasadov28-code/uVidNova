@@ -60,6 +60,24 @@
           "label_uk": "Нафтопереробний завод",
           "physical_unit": "tonnes_per_year",
           "description": "Oil refining and fuel products facility."
+        },
+        "energy.thermal_power_plant": {
+          "label_en": "Thermal Power Plant",
+          "label_uk": "Теплова електростанція",
+          "physical_unit": "MW",
+          "description": "Coal, gas, or oil-fired electricity generation facility. Long-form alias of energy.tpp, used by not-yet-assessed records."
+        },
+        "energy.transmission_substation": {
+          "label_en": "Transmission Substation",
+          "label_uk": "Електрична підстанція",
+          "physical_unit": "MVA",
+          "description": "High-voltage transformer and switching station. Long-form alias of energy.substation, used by not-yet-assessed records."
+        },
+        "energy.gas_production_facility": {
+          "label_en": "Gas Production Facility",
+          "label_uk": "Газовидобувний об'єкт",
+          "physical_unit": "bcm",
+          "description": "Natural gas extraction and primary processing facility."
         }
       }
     },
