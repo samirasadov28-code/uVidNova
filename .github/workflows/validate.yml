@@ -5,14 +5,30 @@ on:
     paths:
       - 'public/data/assets/**'
       - 'public/data/taxonomy.json'
+      - 'public/data/unit_cost_table.json'
+      - 'public/data/financing_templates.json'
+      - 'public/data/precedents.json'
       - 'schemas/**'
       - 'scripts/validate-all.js'
+      - 'scripts/validate-file.js'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/validate.yml'
   pull_request:
     paths:
       - 'public/data/assets/**'
       - 'public/data/taxonomy.json'
+      - 'public/data/unit_cost_table.json'
+      - 'public/data/financing_templates.json'
+      - 'public/data/precedents.json'
       - 'schemas/**'
       - 'scripts/validate-all.js'
+      - 'scripts/validate-file.js'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/validate.yml'
+
+  workflow_dispatch:
 
 jobs:
   validate:
