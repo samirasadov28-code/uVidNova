@@ -178,9 +178,9 @@
       </a>
       <p class="tagline">Ukraine Reconstruction Finance Atlas</p>
       <nav class="site-nav">
-        <a href="/" onclick="try{sessionStorage.setItem('uvidnova_landed','1')}catch(e){}" >&#8592; Map</a>
-        <a href="/finance.html" class="nav-finance-link">Finance It</a>
-        <a href="/trust.html" class="nav-trust-link">Trust</a>
+        <a href="/" data-i18n="nav.map" onclick="try{sessionStorage.setItem('uvidnova_landed','1')}catch(e){}" >&#8592; Map</a>
+        <a href="/finance.html" class="nav-finance-link" data-i18n="nav.finance">Finance It</a>
+        <a href="/trust.html" class="nav-trust-link" data-i18n="nav.trust">Trust</a>
         <button class="lang-toggle" id="langToggle" aria-label="Switch language">🇺🇦 Українська</button>
       </nav>
     </div>
@@ -188,8 +188,8 @@
 
   <main class="about-main" id="top">
 
-    <h1>Methodology and Sources</h1>
-    <p class="about-lead">
+    <h1 data-i18n="about.title">Methodology and Sources</h1>
+    <p data-i18n="about.lead" class="about-lead">
       uVidNova is a project-finance-grade atlas. Every number on this platform traces
       to a named published source. No figures are produced by AI. The platform's value
       is integration of authoritative external data, not invention.
@@ -197,13 +197,13 @@
 
     <!-- ── Table of contents ─────────────────────────────────────────────── -->
     <nav class="about-toc" aria-label="Page sections">
-      <p class="about-toc-title">Contents</p>
+      <p data-i18n="about.toc.title" class="about-toc-title">Contents</p>
       <ol>
-        <li><a href="#methodology">Cost and financing methodology</a></li>
-        <li><a href="#sources">Authoritative reference sources</a></li>
-        <li><a href="#financing">Financing structure methodology</a></li>
-        <li><a href="#trust">Reconstruction Trust methodology</a></li>
-        <li><a href="#disclaimer">Disclaimer</a></li>
+        <li><a data-i18n="about.toc.item1" href="#methodology">Cost and financing methodology</a></li>
+        <li><a data-i18n="about.toc.item2" href="#sources">Authoritative reference sources</a></li>
+        <li><a data-i18n="about.toc.item3" href="#financing">Financing structure methodology</a></li>
+        <li><a data-i18n="about.toc.item4" href="#trust">Reconstruction Trust methodology</a></li>
+        <li><a data-i18n="about.toc.item5" href="#disclaimer">Disclaimer</a></li>
       </ol>
     </nav>
 
@@ -211,12 +211,12 @@
          1. COST AND FINANCING METHODOLOGY
     ═════════════════════════════════════════════════════════════════════════ -->
     <section class="about-section" id="methodology" aria-labelledby="methodology-title">
-      <h2 class="about-section-title" id="methodology-title">1. Cost and financing methodology</h2>
+      <h2 data-i18n="about.s1.title" class="about-section-title" id="methodology-title">1. Cost and financing methodology</h2>
 
       <!-- 1.1 Deterministic formula -->
       <div class="about-subsection">
-        <h3>1.1 The deterministic cost formula</h3>
-        <p>All reconstruction cost estimates are computed deterministically by formula. The AI orchestrator used on this platform (which classifies damage records and generates narrative summaries) <strong>never produces numeric output</strong>. Every number in every cost field derives from lookups against published benchmark tables, computed in <code>scripts/compute-costs.js</code>.</p>
+        <h3 data-i18n="about.s1.1.title">1.1 The deterministic cost formula</h3>
+        <p data-i18n="about.s1.1.p1">All reconstruction cost estimates are computed deterministically by formula. The AI orchestrator used on this platform (which classifies damage records and generates narrative summaries) <strong>never produces numeric output</strong>. Every number in every cost field derives from lookups against published benchmark tables, computed in <code>scripts/compute-costs.js</code>.</p>
         <div class="formula-block">cost = unit_cost
      × physical_quantity
      × destruction_factor
@@ -226,22 +226,22 @@
 
         <table>
           <thead>
-            <tr><th>Variable</th><th>Range / values</th><th>Source</th></tr>
+            <tr><th data-i18n="about.s1.1.table.th1">Variable</th><th data-i18n="about.s1.1.table.th2">Range / values</th><th data-i18n="about.s1.1.table.th3">Source</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>unit_cost</strong></td>
-              <td>USD per m², MW, km, bed, or unit - varies by <code>asset_type</code></td>
-              <td>
+              <td data-i18n="about.s1.1.td.unit_cost"><strong>unit_cost</strong></td>
+              <td data-i18n="about.s1.1.td.unit_cost_range">USD per m², MW, km, bed, or unit - varies by <code>asset_type</code></td>
+              <td data-i18n="about.s1.1.td.unit_cost_source">
                 <code>data/unit_cost_table.json</code>. Every row carries a source code
                 and a <code>vintage_year</code>. Primary sources:
                 [<code>RDNA5</code>] [<code>KSE</code>] [<code>EBRD_CASE</code>]
               </td>
             </tr>
             <tr>
-              <td><strong>physical_quantity</strong></td>
-              <td>m², MW, km, beds, tonnes - depends on <code>asset_type</code></td>
-              <td>
+              <td data-i18n="about.s1.1.td.physical_qty"><strong>physical_quantity</strong></td>
+              <td data-i18n="about.s1.1.td.physical_qty_range">m², MW, km, beds, tonnes - depends on <code>asset_type</code></td>
+              <td data-i18n="about.s1.1.td.physical_qty_source">
                 Per-asset <code>physical_specs</code> field. Every value wrapped
                 <code>{ value, source, ref }</code> where
                 <code>source</code> &#8712; <em>extracted_from_source, estimated_from_photo,
@@ -250,41 +250,41 @@
               </td>
             </tr>
             <tr>
-              <td><strong>destruction_factor</strong></td>
-              <td>
+              <td data-i18n="about.s1.1.td.destruction"><strong>destruction_factor</strong></td>
+              <td data-i18n="about.s1.1.td.destruction_range">
                 light: 0.10&#8211;0.25 &#183;
                 moderate: 0.30&#8211;0.55 &#183;
                 severe: 0.60&#8211;0.85 &#183;
                 destroyed: 0.95&#8211;1.10
               </td>
-              <td>
+              <td data-i18n="about.s1.1.td.destruction_source">
                 <code>data/destruction_factors.json</code>. Ranges calibrated against
                 RDNA5 damage-level definitions and EBRD case-study repair cost ratios.
                 [<code>RDNA5</code>] [<code>EBRD_CASE</code>]
               </td>
             </tr>
             <tr>
-              <td><strong>regional_multiplier</strong></td>
-              <td>Varies by oblast. Frontline regions: higher logistics premium. Western regions: at or below 1.00×.</td>
-              <td>
+              <td data-i18n="about.s1.1.td.regional"><strong>regional_multiplier</strong></td>
+              <td data-i18n="about.s1.1.td.regional_range">Varies by oblast. Frontline regions: higher logistics premium. Western regions: at or below 1.00×.</td>
+              <td data-i18n="about.s1.1.td.regional_source">
                 <code>data/regional_multipliers.json</code>. Derived from RDNA5 regional
                 cost variation analysis and EBRD Ukraine programme procurement premiums.
                 [<code>RDNA5</code>] [<code>EBRD_CASE</code>]
               </td>
             </tr>
             <tr>
-              <td><strong>path_multiplier</strong></td>
-              <td>Baseline: 1.00× &#183; Code-compliant: 1.15&#8211;1.25× &#183; Build-back-better: 1.30&#8211;1.60×</td>
-              <td>
+              <td data-i18n="about.s1.1.td.path"><strong>path_multiplier</strong></td>
+              <td data-i18n="about.s1.1.td.path_range">Baseline: 1.00× &#183; Code-compliant: 1.15&#8211;1.25× &#183; Build-back-better: 1.30&#8211;1.60×</td>
+              <td data-i18n="about.s1.1.td.path_source">
                 <code>data/path_multipliers.json</code>. Derived from EU energy efficiency
                 and accessibility conditionality cost data and RDNA5 build-back-better
                 scenario analysis. [<code>RDNA5</code>] [<code>EU_FACILITY</code>]
               </td>
             </tr>
             <tr>
-              <td><strong>contingency</strong></td>
-              <td>1.15 (15%) for <em>assessed</em> assets &#183; 1.25 (25%) for <em>documented-only</em> assets</td>
-              <td>
+              <td data-i18n="about.s1.1.td.contingency"><strong>contingency</strong></td>
+              <td data-i18n="about.s1.1.td.contingency_range">1.15 (15%) for <em>assessed</em> assets &#183; 1.25 (25%) for <em>documented-only</em> assets</td>
+              <td data-i18n="about.s1.1.td.contingency_source">
                 Standard project-finance contingency for post-conflict environments,
                 consistent with World Bank procurement guidance for Ukraine.
                 [<code>RDNA5</code>]
@@ -293,86 +293,86 @@
           </tbody>
         </table>
 
-        <p>The <code>{low, central, high}</code> triple is generated by walking the low and high ends of each multiplier range simultaneously - not by applying the formula at the central value of each input individually:</p>
+        <p data-i18n="about.s1.1.p2">The <code>{low, central, high}</code> triple is generated by walking the low and high ends of each multiplier range simultaneously - not by applying the formula at the central value of each input individually:</p>
         <ul>
-          <li><strong>low</strong> = formula(all low-end inputs simultaneously)</li>
-          <li><strong>high</strong> = formula(all high-end inputs simultaneously)</li>
-          <li><strong>central</strong> = arithmetic mean of low and high</li>
+          <li data-i18n="about.s1.1.li.low"><strong>low</strong> = formula(all low-end inputs simultaneously)</li>
+          <li data-i18n="about.s1.1.li.high"><strong>high</strong> = formula(all high-end inputs simultaneously)</li>
+          <li data-i18n="about.s1.1.li.central"><strong>central</strong> = arithmetic mean of low and high</li>
         </ul>
-        <p>This is consistent with the RDNA5 uncertainty-range methodology and avoids artificially narrowing the range by mixing low-end and high-end assumptions across different inputs. [<code>RDNA5</code>]</p>
+        <p data-i18n="about.s1.1.p3">This is consistent with the RDNA5 uncertainty-range methodology and avoids artificially narrowing the range by mixing low-end and high-end assumptions across different inputs. [<code>RDNA5</code>]</p>
       </div>
 
       <!-- 1.2 Heritage premium -->
       <div class="about-subsection">
-        <h3>1.2 Heritage and cultural asset premium</h3>
-        <p>Assets classified under <code>heritage.*</code> carry a separate conservation-premium multiplier applied after the standard formula. This multiplier reflects the cost of traditional materials, specialist craftsmanship, archaeological monitoring, and UNESCO and Council of Europe conservation standards that are not captured in standard unit costs.</p>
+        <h3 data-i18n="about.s1.2.title">1.2 Heritage and cultural asset premium</h3>
+        <p data-i18n="about.s1.2.p1">Assets classified under <code>heritage.*</code> carry a separate conservation-premium multiplier applied after the standard formula. This multiplier reflects the cost of traditional materials, specialist craftsmanship, archaeological monitoring, and UNESCO and Council of Europe conservation standards that are not captured in standard unit costs.</p>
         <table>
-          <thead><tr><th>Heritage condition</th><th>Premium multiplier</th></tr></thead>
+          <thead><tr><th data-i18n="about.s1.2.table.th1">Heritage condition</th><th data-i18n="about.s1.2.table.th2">Premium multiplier</th></tr></thead>
           <tbody>
-            <tr><td>Largely intact (light&#8211;moderate damage, recoverable fabric)</td><td>1.8&#215;&#8211;2.2&#215;</td></tr>
-            <tr><td>Substantially destroyed, documented record survives</td><td>2.2&#215;&#8211;2.6&#215;</td></tr>
-            <tr><td>Destroyed, contested historical record, exceptional significance</td><td>2.6&#215;&#8211;3.0&#215;</td></tr>
+            <tr><td data-i18n="about.s1.2.td.row1_condition">Largely intact (light&#8211;moderate damage, recoverable fabric)</td><td data-i18n="about.s1.2.td.row1_mult">1.8&#215;&#8211;2.2&#215;</td></tr>
+            <tr><td data-i18n="about.s1.2.td.row2_condition">Substantially destroyed, documented record survives</td><td data-i18n="about.s1.2.td.row2_mult">2.2&#215;&#8211;2.6&#215;</td></tr>
+            <tr><td data-i18n="about.s1.2.td.row3_condition">Destroyed, contested historical record, exceptional significance</td><td data-i18n="about.s1.2.td.row3_mult">2.6&#215;&#8211;3.0&#215;</td></tr>
           </tbody>
         </table>
-        <p>The heritage premium is held in a separate table in <code>data/unit_cost_table.json</code> and is <strong>not folded into the general regional multiplier</strong>. Any asset receiving the premium displays it explicitly in the "show cost formula" panel on the asset detail page.</p>
+        <p data-i18n="about.s1.2.p2">The heritage premium is held in a separate table in <code>data/unit_cost_table.json</code> and is <strong>not folded into the general regional multiplier</strong>. Any asset receiving the premium displays it explicitly in the "show cost formula" panel on the asset detail page.</p>
       </div>
 
       <!-- 1.3 Three paths -->
       <div class="about-subsection">
-        <h3>1.3 Three reconstruction paths</h3>
-        <p>Every asset is costed across three paths. The path multiplier adjusts the unit cost and unlocks different technology overlays and financing structures.</p>
+        <h3 data-i18n="about.s1.3.title">1.3 Three reconstruction paths</h3>
+        <p data-i18n="about.s1.3.p1">Every asset is costed across three paths. The path multiplier adjusts the unit cost and unlocks different technology overlays and financing structures.</p>
         <table>
-          <thead><tr><th>Path</th><th>Definition</th><th>Multiplier</th><th>Financing logic</th></tr></thead>
+          <thead><tr><th data-i18n="about.s1.3.table.th1">Path</th><th data-i18n="about.s1.3.table.th2">Definition</th><th data-i18n="about.s1.3.table.th3">Multiplier</th><th data-i18n="about.s1.3.table.th4">Financing logic</th></tr></thead>
           <tbody>
             <tr>
-              <td><strong>Baseline</strong></td>
-              <td>Repair or rebuild to pre-war condition and pre-war technical standard.</td>
-              <td>1.00&#215;</td>
-              <td>Lower grant share; fewer EU conditionality levers to activate.</td>
+              <td data-i18n="about.s1.3.td.baseline_name"><strong>Baseline</strong></td>
+              <td data-i18n="about.s1.3.td.baseline_def">Repair or rebuild to pre-war condition and pre-war technical standard.</td>
+              <td data-i18n="about.s1.3.td.baseline_mult">1.00&#215;</td>
+              <td data-i18n="about.s1.3.td.baseline_finance">Lower grant share; fewer EU conditionality levers to activate.</td>
             </tr>
             <tr>
-              <td><strong>Code-compliant</strong></td>
-              <td>Rebuild to current EU and Ukrainian building codes: structural, energy, accessibility, and fire safety standards.</td>
-              <td>1.15&#8211;1.25&#215;</td>
-              <td>EU Facility conditionality partially unlocked; standard concessional mix.</td>
+              <td data-i18n="about.s1.3.td.codecompl_name"><strong>Code-compliant</strong></td>
+              <td data-i18n="about.s1.3.td.codecompl_def">Rebuild to current EU and Ukrainian building codes: structural, energy, accessibility, and fire safety standards.</td>
+              <td data-i18n="about.s1.3.td.codecompl_mult">1.15&#8211;1.25&#215;</td>
+              <td data-i18n="about.s1.3.td.codecompl_finance">EU Facility conditionality partially unlocked; standard concessional mix.</td>
             </tr>
             <tr>
-              <td><strong>Build-back-better</strong></td>
-              <td>Code-compliant plus named technology overlays - microgrids, passive energy standard, mass timber, fibre connectivity, telemedicine, green steel, modular clinical units. Full catalogue in <code>data/tech_overlays.json</code>.</td>
-              <td>1.30&#8211;1.60&#215;</td>
-              <td>Maximum EU grant share via Pillar I green and accessibility conditionalities; EBRD Green Economy concessional; higher first-loss guarantee leverage.</td>
+              <td data-i18n="about.s1.3.td.bbb_name"><strong>Build-back-better</strong></td>
+              <td data-i18n="about.s1.3.td.bbb_def">Code-compliant plus named technology overlays - microgrids, passive energy standard, mass timber, fibre connectivity, telemedicine, green steel, modular clinical units. Full catalogue in <code>data/tech_overlays.json</code>.</td>
+              <td data-i18n="about.s1.3.td.bbb_mult">1.30&#8211;1.60&#215;</td>
+              <td data-i18n="about.s1.3.td.bbb_finance">Maximum EU grant share via Pillar I green and accessibility conditionalities; EBRD Green Economy concessional; higher first-loss guarantee leverage.</td>
             </tr>
           </tbody>
         </table>
-        <p>The build-back-better path costs more in absolute terms but typically attracts a higher grant percentage, compressing the concessional and equity burden on Ukraine's own balance sheet. All three paths are presented side-by-side so users can evaluate the trade-off directly. [<code>EU_FACILITY</code>] [<code>RDNA5</code>]</p>
+        <p data-i18n="about.s1.3.p2">The build-back-better path costs more in absolute terms but typically attracts a higher grant percentage, compressing the concessional and equity burden on Ukraine's own balance sheet. All three paths are presented side-by-side so users can evaluate the trade-off directly. [<code>EU_FACILITY</code>] [<code>RDNA5</code>]</p>
       </div>
 
       <!-- 1.4 Anti-hallucination -->
       <div class="about-subsection">
-        <h3>1.4 Anti-hallucination architecture</h3>
-        <p>A hallucinated reconstruction cost cited in a publication by EBRD, EIB, or a policy team would represent a reputational failure. The architecture eliminates that risk structurally rather than through prompt instruction alone.</p>
+        <h3 data-i18n="about.s1.4.title">1.4 Anti-hallucination architecture</h3>
+        <p data-i18n="about.s1.4.p1">A hallucinated reconstruction cost cited in a publication by EBRD, EIB, or a policy team would represent a reputational failure. The architecture eliminates that risk structurally rather than through prompt instruction alone.</p>
         <ol>
-          <li><strong>Stage 1 - Classification.</strong> The LLM extracts structured fields from OSINT input: <code>asset_type</code>, <code>physical_specs.*</code>, <code>damage.destruction_level</code>, <code>wartime_status.*</code>. All numeric specs are flagged with source provenance. Uncertain values default to <code>pending_data</code>. Temperature: 0.2.</li>
-          <li><strong>Stage 2 - Retrieval and narration.</strong> The server performs all deterministic lookups and computes the cost formula. The LLM receives the complete structured payload and narrates it. It may rephrase; it may not introduce numbers absent from the payload. Temperature: 0.4.</li>
-          <li><strong>Validation gate.</strong> Every numeric token in the narration is extracted via regex and matched against the payload (with formatting tolerance). Any unmatched numeric token aborts publication and routes the entry to human review. Dates are whitelisted; financial and physical-quantity tokens are not. Implemented in <code>functions/lib/validation-gate.js</code>.</li>
+          <li data-i18n="about.s1.4.li1"><strong>Stage 1 - Classification.</strong> The LLM extracts structured fields from OSINT input: <code>asset_type</code>, <code>physical_specs.*</code>, <code>damage.destruction_level</code>, <code>wartime_status.*</code>. All numeric specs are flagged with source provenance. Uncertain values default to <code>pending_data</code>. Temperature: 0.2.</li>
+          <li data-i18n="about.s1.4.li2"><strong>Stage 2 - Retrieval and narration.</strong> The server performs all deterministic lookups and computes the cost formula. The LLM receives the complete structured payload and narrates it. It may rephrase; it may not introduce numbers absent from the payload. Temperature: 0.4.</li>
+          <li data-i18n="about.s1.4.li3"><strong>Validation gate.</strong> Every numeric token in the narration is extracted via regex and matched against the payload (with formatting tolerance). Any unmatched numeric token aborts publication and routes the entry to human review. Dates are whitelisted; financial and physical-quantity tokens are not. Implemented in <code>functions/lib/validation-gate.js</code>.</li>
         </ol>
-        <p>System prompts are version-controlled in <code>functions/_shared/prompts/</code> as Markdown files. No prompts are hardcoded in JS string literals.</p>
+        <p data-i18n="about.s1.4.p2">System prompts are version-controlled in <code>functions/_shared/prompts/</code> as Markdown files. No prompts are hardcoded in JS string literals.</p>
       </div>
 
-      <a href="#top" class="about-back-to-top">Back to top &#8593;</a>
+      <a href="#top" class="about-back-to-top" data-i18n="about.back_to_top">Back to top &#8593;</a>
     </section>
 
     <!-- ════════════════════════════════════════════════════════════════════
          2. AUTHORITATIVE REFERENCE SOURCES
     ═════════════════════════════════════════════════════════════════════════ -->
     <section class="about-section" id="sources" aria-labelledby="sources-title">
-      <h2 class="about-section-title" id="sources-title">2. Authoritative reference sources</h2>
+      <h2 data-i18n="about.s2.title" class="about-section-title" id="sources-title">2. Authoritative reference sources</h2>
 
-      <p>Every figure in the register must cite at least one of these sources by the short code shown. New sources require a pull request to <code>docs/sources.md</code>. Full bibliography including EBRD project identifiers and working paper references is maintained in that file.</p>
+      <p data-i18n="about.s2.p1">Every figure in the register must cite at least one of these sources by the short code shown. New sources require a pull request to <code>docs/sources.md</code>. Full bibliography including EBRD project identifiers and working paper references is maintained in that file.</p>
 
       <table class="sources-table">
         <thead>
-          <tr><th>Code</th><th>Full reference</th></tr>
+          <tr><th data-i18n="about.s2.table.th1">Code</th><th data-i18n="about.s2.table.th2">Full reference</th></tr>
         </thead>
         <tbody>
           <tr>
@@ -381,134 +381,134 @@
           </tr>
           <tr>
             <td class="source-code-cell"><code>KSE</code></td>
-            <td>Kyiv School of Economics Institute. <em>"Russia Will Pay" damage tracker and methodology.</em> Updated periodically. Primary source for asset-level damage records, oblast-level cost totals, and sector damage aggregates. uVidNova cross-checks central cost values against KSE figures where asset-level data is available; divergences greater than &#177;15% are flagged in <code>docs/methodology.md</code>.</td>
+            <td data-i18n="about.s2.td.kse">Kyiv School of Economics Institute. <em>"Russia Will Pay" damage tracker and methodology.</em> Updated periodically. Primary source for asset-level damage records, oblast-level cost totals, and sector damage aggregates. uVidNova cross-checks central cost values against KSE figures where asset-level data is available; divergences greater than &#177;15% are flagged in <code>docs/methodology.md</code>.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>EBRD_CASE</code></td>
-            <td>European Bank for Reconstruction and Development. Ukraine reconstruction case studies, various dates. Source for financing-structure precedents, concessional loan terms, regional cost variation parameters, and capital-stack templates. EBRD is the largest single IFI lender to Ukraine and provides the primary comparables for deal structures.</td>
+            <td data-i18n="about.s2.td.ebrd_case">European Bank for Reconstruction and Development. Ukraine reconstruction case studies, various dates. Source for financing-structure precedents, concessional loan terms, regional cost variation parameters, and capital-stack templates. EBRD is the largest single IFI lender to Ukraine and provides the primary comparables for deal structures.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>EU_FACILITY</code></td>
-            <td>European Union. <em>Ukraine Facility Programme Documents</em> (EUR 50bn, 2024&#8211;27). Ukraine Plan reform and reconstruction milestones; Pillar I non-repayable grants; Pillar II guarantee window terms. Source for grant-eligibility conditionalities that drive the build-back-better financing uplift and for the ERA loan framework.</td>
+            <td data-i18n="about.s2.td.eu_facility">European Union. <em>Ukraine Facility Programme Documents</em> (EUR 50bn, 2024&#8211;27). Ukraine Plan reform and reconstruction milestones; Pillar I non-repayable grants; Pillar II guarantee window terms. Source for grant-eligibility conditionalities that drive the build-back-better financing uplift and for the ERA loan framework.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>EIB_UA</code></td>
-            <td>European Investment Bank. EU4Ukraine investment platform documentation. Source for EIB concessional lending terms, co-financing structures, and the EUR 1.5bn+ emergency lending portfolio extended to Ukraine since February 2022.</td>
+            <td data-i18n="about.s2.td.eib_ua">European Investment Bank. EU4Ukraine investment platform documentation. Source for EIB concessional lending terms, co-financing structures, and the EUR 1.5bn+ emergency lending portfolio extended to Ukraine since February 2022.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>MIGA</code></td>
-            <td>Multilateral Investment Guarantee Agency. War &amp; Civil Disturbance insurance product documentation, Ukraine portfolio. Coverage scope (equity investments, lenders, contractors), pricing parameters, eligible transactions, and Ukraine-specific portfolio target announced at the Ukraine Recovery Conference 2023.</td>
+            <td data-i18n="about.s2.td.miga">Multilateral Investment Guarantee Agency. War &amp; Civil Disturbance insurance product documentation, Ukraine portfolio. Coverage scope (equity investments, lenders, contractors), pricing parameters, eligible transactions, and Ukraine-specific portfolio target announced at the Ukraine Recovery Conference 2023.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>OCHA</code></td>
-            <td>United Nations Office for the Coordination of Humanitarian Affairs. Ukraine flash updates and humanitarian needs overviews. Used for damage verification, population displacement figures, and access-constraint data informing <code>rebuildability</code> classification.</td>
+            <td data-i18n="about.s2.td.ocha">United Nations Office for the Coordination of Humanitarian Affairs. Ukraine flash updates and humanitarian needs overviews. Used for damage verification, population displacement figures, and access-constraint data informing <code>rebuildability</code> classification.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>BELLINGCAT</code></td>
-            <td>Bellingcat / Centre for Information Resilience. Verified-incident mapping and open-source intelligence analysis, Ukraine. Used for independent corroboration of damage incidents, particularly for assets in occupied territory where official sources are unavailable.</td>
+            <td data-i18n="about.s2.td.bellingcat">Bellingcat / Centre for Information Resilience. Verified-incident mapping and open-source intelligence analysis, Ukraine. Used for independent corroboration of damage incidents, particularly for assets in occupied territory where official sources are unavailable.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>ACLED</code></td>
-            <td>Armed Conflict Location &amp; Event Data Project. Ukraine conflict event data, updated weekly. Used for incident-type and location verification and as a secondary cross-check on <code>damage.incident_date</code> and <code>damage.incident_type</code> fields.</td>
+            <td data-i18n="about.s2.td.acled">Armed Conflict Location &amp; Event Data Project. Ukraine conflict event data, updated weekly. Used for incident-type and location verification and as a secondary cross-check on <code>damage.incident_date</code> and <code>damage.incident_type</code> fields.</td>
           </tr>
           <tr>
             <td class="source-code-cell"><code>eRECOVERY</code></td>
-            <td>Government of Ukraine. eRecovery / DREAM (Diia.Recovery for Economic Assistance in Municipalities) platform. Official Government of Ukraine damage registry and reconstruction project tracker. Used for lifecycle status updates, official project identifiers, and government-approved cost assessments.</td>
+            <td data-i18n="about.s2.td.erecovery">Government of Ukraine. eRecovery / DREAM (Diia.Recovery for Economic Assistance in Municipalities) platform. Official Government of Ukraine damage registry and reconstruction project tracker. Used for lifecycle status updates, official project identifiers, and government-approved cost assessments.</td>
           </tr>
         </tbody>
       </table>
 
-      <a href="#top" class="about-back-to-top">Back to top &#8593;</a>
+      <a href="#top" class="about-back-to-top" data-i18n="about.back_to_top">Back to top &#8593;</a>
     </section>
 
     <!-- ════════════════════════════════════════════════════════════════════
          3. FINANCING STRUCTURE METHODOLOGY
     ═════════════════════════════════════════════════════════════════════════ -->
     <section class="about-section" id="financing" aria-labelledby="financing-title">
-      <h2 class="about-section-title" id="financing-title">3. Financing structure methodology</h2>
+      <h2 data-i18n="about.s3.title" class="about-section-title" id="financing-title">3. Financing structure methodology</h2>
 
       <!-- 3.1 Tranche taxonomy -->
       <div class="about-subsection">
-        <h3>3.1 Tranche taxonomy</h3>
-        <p>Ukraine's reconstruction capital stack is more granular than a simple grant/debt split. The platform uses a 12-layer taxonomy ordered from most concessional to most commercial. Every reconstruction deal can be expressed as a combination of these tranches; percentage allocations within a deal must sum to 100. Political-risk insurance (PRI) is modelled as a credit enhancement - a boolean flag with named providers - not as a capital tranche percentage.</p>
+        <h3 data-i18n="about.s3.1.title">3.1 Tranche taxonomy</h3>
+        <p data-i18n="about.s3.1.p1">Ukraine's reconstruction capital stack is more granular than a simple grant/debt split. The platform uses a 12-layer taxonomy ordered from most concessional to most commercial. Every reconstruction deal can be expressed as a combination of these tranches; percentage allocations within a deal must sum to 100. Political-risk insurance (PRI) is modelled as a credit enhancement - a boolean flag with named providers - not as a capital tranche percentage.</p>
 
-        <h4>Public-sector and grant tranches</h4>
+        <h4 data-i18n="about.s3.1.h4.sovereign">Public-sector and grant tranches</h4>
         <table>
-          <thead><tr><th>Tranche</th><th>Code</th><th>Definition and typical range</th></tr></thead>
+          <thead><tr><th data-i18n="about.s3.1.table.th1">Tranche</th><th data-i18n="about.s3.1.table.th2">Code</th><th data-i18n="about.s3.1.table.th3">Definition and typical range</th></tr></thead>
           <tbody>
             <tr>
-              <td><strong>Pure grants</strong></td>
+              <td data-i18n="about.s3.1.td.grant_name"><strong>Pure grants</strong></td>
               <td><code>grant_pct</code></td>
-              <td>Non-repayable. EU Ukraine Facility Pillar I, bilateral grants (KfW/BMZ, USAID legacy, FCDO, JICA), UN agency grants, UNESCO/EU Creative Europe for heritage. 40&#8211;70% for social infrastructure; near-zero for revenue-generating assets. [<code>EU_FACILITY</code>] [<code>RDNA5</code>]</td>
+              <td data-i18n="about.s3.1.td.grant_def">Non-repayable. EU Ukraine Facility Pillar I, bilateral grants (KfW/BMZ, USAID legacy, FCDO, JICA), UN agency grants, UNESCO/EU Creative Europe for heritage. 40&#8211;70% for social infrastructure; near-zero for revenue-generating assets. [<code>EU_FACILITY</code>] [<code>RDNA5</code>]</td>
             </tr>
             <tr>
-              <td><strong>ERA / frozen-asset proceeds</strong></td>
+              <td data-i18n="about.s3.1.td.era_name"><strong>ERA / frozen-asset proceeds</strong></td>
               <td><code>era_pct</code></td>
-              <td>Proceeds from the G7 Extraordinary Revenue Acceleration loan backed by interest on immobilised Russian sovereign reserves (~USD 50bn total envelope). Repayment contingent on Russian reparations - functionally grant-equivalent from Ukraine's balance-sheet perspective. Carried as a distinct tranche because the political conditionality differs from EU Facility grants. [<code>EU_FACILITY</code>]</td>
+              <td data-i18n="about.s3.1.td.era_def">Proceeds from the G7 Extraordinary Revenue Acceleration loan backed by interest on immobilised Russian sovereign reserves (~USD 50bn total envelope). Repayment contingent on Russian reparations - functionally grant-equivalent from Ukraine's balance-sheet perspective. Carried as a distinct tranche because the political conditionality differs from EU Facility grants. [<code>EU_FACILITY</code>]</td>
             </tr>
             <tr>
-              <td><strong>First-loss / guarantee capital</strong></td>
+              <td data-i18n="about.s3.1.td.first_loss_name"><strong>First-loss / guarantee capital</strong></td>
               <td><code>first_loss_pct</code></td>
-              <td>Donor-funded subordinated layers absorbing initial impairment so commercial capital can sit above them. EU Facility Pillar II guarantee window, EBRD RSF first-loss sleeves, DFC first-loss. Typically 5&#8211;15% of stack by size, but does disproportionate leverage work. [<code>EU_FACILITY</code>] [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.1.td.first_loss_def">Donor-funded subordinated layers absorbing initial impairment so commercial capital can sit above them. EU Facility Pillar II guarantee window, EBRD RSF first-loss sleeves, DFC first-loss. Typically 5&#8211;15% of stack by size, but does disproportionate leverage work. [<code>EU_FACILITY</code>] [<code>EBRD_CASE</code>]</td>
             </tr>
           </tbody>
         </table>
 
-        <h4>DFI and IFI tranches</h4>
+        <h4 data-i18n="about.s3.1.h4.dfi">DFI and IFI tranches</h4>
         <table>
-          <thead><tr><th>Tranche</th><th>Code</th><th>Definition and typical range</th></tr></thead>
+          <thead><tr><th data-i18n="about.s3.1.table.th1">Tranche</th><th data-i18n="about.s3.1.table.th2">Code</th><th data-i18n="about.s3.1.table.th3">Definition and typical range</th></tr></thead>
           <tbody>
             <tr>
-              <td><strong>Concessional IFI debt</strong></td>
+              <td data-i18n="about.s3.1.td.concessional_name"><strong>Concessional IFI debt</strong></td>
               <td><code>concessional_pct</code></td>
-              <td>Long-tenor debt (20&#8211;40 years) with grace periods at sub-market pricing. World Bank, EBRD concessional window, EIB EU4Ukraine, AIIB, NIB; bilateral: KfW Entwicklungsbank, AFD, JICA. Typically 25&#8211;45% in mixed-finance social and municipal infrastructure. The workhorse layer. [<code>EBRD_CASE</code>] [<code>EIB_UA</code>]</td>
+              <td data-i18n="about.s3.1.td.concessional_def">Long-tenor debt (20&#8211;40 years) with grace periods at sub-market pricing. World Bank, EBRD concessional window, EIB EU4Ukraine, AIIB, NIB; bilateral: KfW Entwicklungsbank, AFD, JICA. Typically 25&#8211;45% in mixed-finance social and municipal infrastructure. The workhorse layer. [<code>EBRD_CASE</code>] [<code>EIB_UA</code>]</td>
             </tr>
             <tr>
-              <td><strong>Senior IFI debt (near-market)</strong></td>
+              <td data-i18n="about.s3.1.td.senior_ifi_name"><strong>Senior IFI debt (near-market)</strong></td>
               <td><code>senior_ifi_pct</code></td>
-              <td>EBRD, EIB, IFC senior loans to revenue-generating assets: generation capacity, telecoms, port concessions, agri-export logistics. Priced just below commercial. Carries policy conditionality (governance, procurement, ESG). Primarily post-armistice or for assets with clear offtake structures. [<code>EBRD_CASE</code>] [<code>EIB_UA</code>]</td>
+              <td data-i18n="about.s3.1.td.senior_ifi_def">EBRD, EIB, IFC senior loans to revenue-generating assets: generation capacity, telecoms, port concessions, agri-export logistics. Priced just below commercial. Carries policy conditionality (governance, procurement, ESG). Primarily post-armistice or for assets with clear offtake structures. [<code>EBRD_CASE</code>] [<code>EIB_UA</code>]</td>
             </tr>
             <tr>
-              <td><strong>DFI equity and quasi-equity</strong></td>
+              <td data-i18n="about.s3.1.td.dfi_equity_name"><strong>DFI equity and quasi-equity</strong></td>
               <td><code>dfi_equity_pct</code></td>
-              <td>IFC equity, EBRD direct equity, DFC equity, EU4Ukraine equity sleeve. Subordinated debt, convertible notes, preference shares sit here. Used for restructured SOEs, PPP concessionaires, anchor private sponsors. [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.1.td.dfi_equity_def">IFC equity, EBRD direct equity, DFC equity, EU4Ukraine equity sleeve. Subordinated debt, convertible notes, preference shares sit here. Used for restructured SOEs, PPP concessionaires, anchor private sponsors. [<code>EBRD_CASE</code>]</td>
             </tr>
             <tr>
-              <td><strong>ECA buyer credit / direct lending</strong></td>
+              <td data-i18n="about.s3.1.td.eca_name"><strong>ECA buyer credit / direct lending</strong></td>
               <td><code>eca_pct</code></td>
-              <td>Export credit agency instruments: UKEF, Bpifrance, Euler Hermes/SACE, EKF. Pre-armistice: 30&#8211;50% of announced capacity. Expands substantially post-armistice as bank syndication deepens. [<code>MIGA</code>]</td>
+              <td data-i18n="about.s3.1.td.eca_def">Export credit agency instruments: UKEF, Bpifrance, Euler Hermes/SACE, EKF. Pre-armistice: 30&#8211;50% of announced capacity. Expands substantially post-armistice as bank syndication deepens. [<code>MIGA</code>]</td>
             </tr>
           </tbody>
         </table>
 
-        <h4>Sovereign and private-sector tranches</h4>
+        <h4 data-i18n="about.s3.1.h4.sovereign_private">Sovereign and private-sector tranches</h4>
         <table>
-          <thead><tr><th>Tranche</th><th>Code</th><th>Definition and typical range</th></tr></thead>
+          <thead><tr><th data-i18n="about.s3.1.table.th1">Tranche</th><th data-i18n="about.s3.1.table.th2">Code</th><th data-i18n="about.s3.1.table.th3">Definition and typical range</th></tr></thead>
           <tbody>
             <tr>
-              <td><strong>Sovereign / municipal counterpart equity</strong></td>
+              <td data-i18n="about.s3.1.td.pub_equity_name"><strong>Sovereign / municipal counterpart equity</strong></td>
               <td><code>public_equity_pct</code></td>
-              <td>Ukrainian government and oblast/municipal contribution. Often partly in-kind (land, existing structure, regulatory approvals at appraised value), partly budgetary. IFIs typically require 10&#8211;30%. [<code>RDNA5</code>] [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.1.td.pub_equity_def">Ukrainian government and oblast/municipal contribution. Often partly in-kind (land, existing structure, regulatory approvals at appraised value), partly budgetary. IFIs typically require 10&#8211;30%. [<code>RDNA5</code>] [<code>EBRD_CASE</code>]</td>
             </tr>
             <tr>
-              <td><strong>Diaspora capital and patriotic bonds</strong></td>
+              <td data-i18n="about.s3.1.td.diaspora_name"><strong>Diaspora capital and patriotic bonds</strong></td>
               <td><code>diaspora_pct</code></td>
-              <td>Ukrainian war bonds (UAH and FX), diaspora bond issuances modelled on Israel and Ireland precedents. 2&#8211;5% pre-armistice; grows materially post-armistice. Confidence: low. [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.1.td.diaspora_def">Ukrainian war bonds (UAH and FX), diaspora bond issuances modelled on Israel and Ireland precedents. 2&#8211;5% pre-armistice; grows materially post-armistice. Confidence: low. [<code>EBRD_CASE</code>]</td>
             </tr>
             <tr>
-              <td><strong>Commercial bank senior debt</strong></td>
+              <td data-i18n="about.s3.1.td.comm_debt_name"><strong>Commercial bank senior debt</strong></td>
               <td><code>commercial_debt_pct</code></td>
-              <td>Pre-armistice: almost exclusively via IFI A/B structures where the IFI is lender of record and preferred-creditor status passes to B-loan banks. Standalone bank syndicates return post-armistice. Confidence: low pre-armistice. [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.1.td.comm_debt_def">Pre-armistice: almost exclusively via IFI A/B structures where the IFI is lender of record and preferred-creditor status passes to B-loan banks. Standalone bank syndicates return post-armistice. Confidence: low pre-armistice. [<code>EBRD_CASE</code>]</td>
             </tr>
             <tr>
-              <td><strong>Institutional / capital markets debt</strong></td>
+              <td data-i18n="about.s3.1.td.inst_debt_name"><strong>Institutional / capital markets debt</strong></td>
               <td><code>institutional_debt_pct</code></td>
-              <td>EU insurers and pension funds (Solvency II/matching adjustment), UK bulk annuity books, North American pension funds, sovereign wealth funds, global infrastructure debt funds. Most policy-contingent tranche: EU accession stall compresses capacity 40&#8211;60%; acceleration multiplies 1.5&#215;. Confidence: low. [<code>EU_FACILITY</code>]</td>
+              <td data-i18n="about.s3.1.td.inst_debt_def">EU insurers and pension funds (Solvency II/matching adjustment), UK bulk annuity books, North American pension funds, sovereign wealth funds, global infrastructure debt funds. Most policy-contingent tranche: EU accession stall compresses capacity 40&#8211;60%; acceleration multiplies 1.5&#215;. Confidence: low. [<code>EU_FACILITY</code>]</td>
             </tr>
             <tr>
-              <td><strong>Private equity / infrastructure funds</strong></td>
+              <td data-i18n="about.s3.1.td.priv_eq_name"><strong>Private equity / infrastructure funds</strong></td>
               <td><code>private_equity_pct</code></td>
-              <td>Ukraine-dedicated funds (Horizon Capital, Dragon Capital), regional EM infrastructure, impact-mandate global infrastructure. Mostly post-armistice or for narrow asset classes (telecoms, logistics) where revenue visibility justifies risk today. Confidence: low. [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.1.td.priv_eq_def">Ukraine-dedicated funds (Horizon Capital, Dragon Capital), regional EM infrastructure, impact-mandate global infrastructure. Mostly post-armistice or for narrow asset classes (telecoms, logistics) where revenue visibility justifies risk today. Confidence: low. [<code>EBRD_CASE</code>]</td>
             </tr>
           </tbody>
         </table>
@@ -516,105 +516,105 @@
 
       <!-- 3.2 Template assignment -->
       <div class="about-subsection">
-        <h3>3.2 Template assignment - sector × path matrix</h3>
-        <p>Capital-stack templates in <code>data/financing_templates.json</code> are keyed by <code>sector</code> &#215; <code>path</code>. When an asset record specifies both, the platform selects the matching template as the <em>standard stack</em>, with per-asset overrides permitted where named comparable projects justify deviation. Central-tendency grant percentages across the matrix:</p>
+        <h3 data-i18n="about.s3.2.title">3.2 Template assignment - sector × path matrix</h3>
+        <p data-i18n="about.s3.2.p1">Capital-stack templates in <code>data/financing_templates.json</code> are keyed by <code>sector</code> &#215; <code>path</code>. When an asset record specifies both, the platform selects the matching template as the <em>standard stack</em>, with per-asset overrides permitted where named comparable projects justify deviation. Central-tendency grant percentages across the matrix:</p>
         <table>
           <thead>
-            <tr><th>Sector group</th><th>Baseline grant %</th><th>Code-compliant grant %</th><th>BBB grant %</th><th>BBB rationale</th></tr>
+            <tr><th data-i18n="about.s3.2.table.th1">Sector group</th><th data-i18n="about.s3.2.table.th2">Baseline grant %</th><th data-i18n="about.s3.2.table.th3">Code-compliant grant %</th><th data-i18n="about.s3.2.table.th4">BBB grant %</th><th data-i18n="about.s3.2.table.th5">BBB rationale</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td>Healthcare, education, heritage, water &amp; sanitation</td>
+              <td data-i18n="about.s3.2.td.social_sector">Healthcare, education, heritage, water &amp; sanitation</td>
               <td>30%</td><td>40%</td><td>55%</td>
-              <td>EU Pillar I green and accessibility conditionality [<code>EU_FACILITY</code>]</td>
+              <td data-i18n="about.s3.2.td.social_bbb">EU Pillar I green and accessibility conditionality [<code>EU_FACILITY</code>]</td>
             </tr>
             <tr>
-              <td>Residential (district-scale)</td>
+              <td data-i18n="about.s3.2.td.housing_sector">Residential (district-scale)</td>
               <td>25%</td><td>35%</td><td>45%</td>
-              <td>EU Housing Pillar + EBRD Green Cities concessional [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.2.td.housing_bbb">EU Housing Pillar + EBRD Green Cities concessional [<code>EBRD_CASE</code>]</td>
             </tr>
             <tr>
-              <td>Energy - generation and grid</td>
+              <td data-i18n="about.s3.2.td.energy_sector">Energy - generation and grid</td>
               <td>10%</td><td>20%</td><td>30%</td>
-              <td>EU grant for renewables conversion + EBRD Green Economy [<code>EU_FACILITY</code>]</td>
+              <td data-i18n="about.s3.2.td.energy_bbb">EU grant for renewables conversion + EBRD Green Economy [<code>EU_FACILITY</code>]</td>
             </tr>
             <tr>
-              <td>Transport - revenue-generating (ports, toll roads)</td>
+              <td data-i18n="about.s3.2.td.transport_rev_sector">Transport - revenue-generating (ports, toll roads)</td>
               <td>10%</td><td>15%</td><td>20%</td>
-              <td>PPP concession structure limits grant share [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.2.td.transport_rev_bbb">PPP concession structure limits grant share [<code>EBRD_CASE</code>]</td>
             </tr>
             <tr>
-              <td>Transport - non-revenue (rail, bridges)</td>
+              <td data-i18n="about.s3.2.td.transport_pub_sector">Transport - non-revenue (rail, bridges)</td>
               <td>30%</td><td>35%</td><td>40%</td>
-              <td>EU Connectivity Fund; public goods character [<code>EU_FACILITY</code>]</td>
+              <td data-i18n="about.s3.2.td.transport_pub_bbb">EU Connectivity Fund; public goods character [<code>EU_FACILITY</code>]</td>
             </tr>
             <tr>
-              <td>Industrial (steel, coke, agri-processing)</td>
+              <td data-i18n="about.s3.2.td.industrial_sector">Industrial (steel, coke, agri-processing)</td>
               <td>5%</td><td>10%</td><td>15%</td>
-              <td>Private-anchored; strategic investor required [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s3.2.td.industrial_bbb">Private-anchored; strategic investor required [<code>EBRD_CASE</code>]</td>
             </tr>
             <tr>
-              <td>Public administration</td>
+              <td data-i18n="about.s3.2.td.pubadmin_sector">Public administration</td>
               <td>55%</td><td>60%</td><td>65%</td>
-              <td>EU Facility institutional reform track [<code>EU_FACILITY</code>]</td>
+              <td data-i18n="about.s3.2.td.pubadmin_bbb">EU Facility institutional reform track [<code>EU_FACILITY</code>]</td>
             </tr>
           </tbody>
         </table>
-        <p>Full templates including all 12 tranche allocations, PRI wrap flags, and structure patterns are in <code>data/financing_templates.json</code>. Template rationale for each sector is documented in <code>docs/financing_tranches.md</code>.</p>
+        <p data-i18n="about.s3.2.p2">Full templates including all 12 tranche allocations, PRI wrap flags, and structure patterns are in <code>data/financing_templates.json</code>. Template rationale for each sector is documented in <code>docs/financing_tranches.md</code>.</p>
       </div>
 
       <!-- 3.3 Wartime compression -->
       <div class="about-subsection">
-        <h3>3.3 Wartime adjustment rules</h3>
-        <p>In pre-armistice conditions, commercial capital tranches are materially compressed relative to a peacetime template. Rules from <code>data/wartime_adjustment_rules.json</code>:</p>
+        <h3 data-i18n="about.s3.3.title">3.3 Wartime adjustment rules</h3>
+        <p data-i18n="about.s3.3.p1">In pre-armistice conditions, commercial capital tranches are materially compressed relative to a peacetime template. Rules from <code>data/wartime_adjustment_rules.json</code>:</p>
         <table>
-          <thead><tr><th>Tranche</th><th>Pre-armistice retain fraction</th><th>Remainder redirected to</th></tr></thead>
+          <thead><tr><th data-i18n="about.s3.3.table.th1">Tranche</th><th data-i18n="about.s3.3.table.th2">Pre-armistice retain fraction</th><th data-i18n="about.s3.3.table.th3">Remainder redirected to</th></tr></thead>
           <tbody>
-            <tr><td>Commercial bank debt</td><td>30%</td><td>Concessional IFI debt</td></tr>
-            <tr><td>Institutional debt</td><td>20%</td><td>50% ERA proceeds, 50% concessional IFI debt</td></tr>
+            <tr><td data-i18n="about.s3.3.td.comm_bank">Commercial bank debt</td><td data-i18n="about.s3.3.td.comm_bank_redir">30%</td><td data-i18n="about.s3.3.td.inst_debt">Concessional IFI debt</td></tr>
+            <tr><td data-i18n="about.s3.3.td.inst_debt_redir">Institutional debt</td><td data-i18n="about.s3.3.td.priv_eq">20%</td><td data-i18n="about.s3.3.td.priv_eq_redir">50% ERA proceeds, 50% concessional IFI debt</td></tr>
             <tr><td>Private equity</td><td>30%</td><td>60% DFI equity, 40% grant</td></tr>
           </tbody>
         </table>
-        <p>PRI wrap is required on all retained commercial bank debt, institutional debt, and private equity in the pre-armistice state. The rationale is risk pricing: in active conflict, commercial lenders face loss scenarios that are not insurable at standard premiums without IFI first-loss and guarantee layering. Adjustments are informed by EBRD Ukraine portfolio deal structures and bilateral ECA utilisation rates. [<code>EBRD_CASE</code>] [<code>MIGA</code>]</p>
-        <p>In post-armistice fragile conditions, compression eases to 60% retention for commercial debt and private equity. Full drawback to peacetime templates requires durable peace and a sovereign-risk band of <em>low</em> or <em>elevated</em>.</p>
+        <p data-i18n="about.s3.3.p2">PRI wrap is required on all retained commercial bank debt, institutional debt, and private equity in the pre-armistice state. The rationale is risk pricing: in active conflict, commercial lenders face loss scenarios that are not insurable at standard premiums without IFI first-loss and guarantee layering. Adjustments are informed by EBRD Ukraine portfolio deal structures and bilateral ECA utilisation rates. [<code>EBRD_CASE</code>] [<code>MIGA</code>]</p>
+        <p data-i18n="about.s3.3.p3">In post-armistice fragile conditions, compression eases to 60% retention for commercial debt and private equity. Full drawback to peacetime templates requires durable peace and a sovereign-risk band of <em>low</em> or <em>elevated</em>.</p>
       </div>
 
       <!-- 3.4 Confidence levels -->
       <div class="about-subsection">
-        <h3>3.4 Confidence levels</h3>
+        <h3 data-i18n="about.s3.4.title">3.4 Confidence levels</h3>
         <table>
-          <thead><tr><th>Level</th><th>Tranches</th><th>Meaning</th></tr></thead>
+          <thead><tr><th data-i18n="about.s3.4.table.th1">Level</th><th data-i18n="about.s3.4.table.th2">Tranches</th><th data-i18n="about.s3.4.table.th3">Meaning</th></tr></thead>
           <tbody>
             <tr>
-              <td><span class="confidence-high">High</span></td>
-              <td>Pure grants, ERA proceeds, PRI wrap, ECA buyer credit</td>
-              <td>Capacity figures explicit in named source programme documents. Confirmed in published policy commitments.</td>
+              <td><span data-i18n="about.s3.4.td.high_label" class="confidence-high">High</span></td>
+              <td data-i18n="about.s3.4.td.high_tranches">Pure grants, ERA proceeds, PRI wrap, ECA buyer credit</td>
+              <td data-i18n="about.s3.4.td.high_meaning">Capacity figures explicit in named source programme documents. Confirmed in published policy commitments.</td>
             </tr>
             <tr>
-              <td><span class="confidence-medium">Medium</span></td>
-              <td>First-loss capital, concessional IFI debt, senior IFI debt, DFI equity, public equity</td>
-              <td>Aggregate commitments announced; deployment ratios and project-level splits inferred from comparable deal structures.</td>
+              <td><span data-i18n="about.s3.4.td.medium_label" class="confidence-medium">Medium</span></td>
+              <td data-i18n="about.s3.4.td.medium_tranches">First-loss capital, concessional IFI debt, senior IFI debt, DFI equity, public equity</td>
+              <td data-i18n="about.s3.4.td.medium_meaning">Aggregate commitments announced; deployment ratios and project-level splits inferred from comparable deal structures.</td>
             </tr>
             <tr>
-              <td><span class="confidence-low">Low</span></td>
-              <td>Diaspora bonds, commercial bank debt, institutional debt, private equity</td>
-              <td>Estimated from analogues and fund-manager soundings. Post-armistice figures are theoretical capacity modelling, not confirmed commitments.</td>
+              <td><span data-i18n="about.s3.4.td.low_label" class="confidence-low">Low</span></td>
+              <td data-i18n="about.s3.4.td.low_tranches">Diaspora bonds, commercial bank debt, institutional debt, private equity</td>
+              <td data-i18n="about.s3.4.td.low_meaning">Estimated from analogues and fund-manager soundings. Post-armistice figures are theoretical capacity modelling, not confirmed commitments.</td>
             </tr>
           </tbody>
         </table>
-        <p><span class="confidence-low">Low-confidence</span> tranches carry the widest uncertainty bands and are most sensitive to EU accession trajectory and peace-state scenario. The Finance It tool exposes scenario toggles for these variables.</p>
+        <p data-i18n="about.s3.4.p1"><span class="confidence-low">Low-confidence</span> tranches carry the widest uncertainty bands and are most sensitive to EU accession trajectory and peace-state scenario. The Finance It tool exposes scenario toggles for these variables.</p>
       </div>
 
-      <a href="#top" class="about-back-to-top">Back to top &#8593;</a>
+      <a href="#top" class="about-back-to-top" data-i18n="about.back_to_top">Back to top &#8593;</a>
     </section>
 
     <!-- ════════════════════════════════════════════════════════════════════
          4. RECONSTRUCTION TRUST METHODOLOGY
     ═════════════════════════════════════════════════════════════════════════ -->
     <section class="about-section" id="trust" aria-labelledby="trust-title">
-      <h2 class="about-section-title" id="trust-title">4. Reconstruction Trust methodology</h2>
+      <h2 data-i18n="about.s4.title" class="about-section-title" id="trust-title">4. Reconstruction Trust methodology</h2>
 
-      <p class="about-lead">
+      <p data-i18n="about.s4.lead" class="about-lead">
         The Reconstruction Trust is a modelling construct: a financing mechanism that
         would allow reconstruction to begin now against a future stream of reparations
         proceeds, rather than waiting for a lump-sum political settlement. This section
@@ -624,122 +624,122 @@
 
       <!-- 4.1 Historical precedents -->
       <div class="about-subsection">
-        <h3>4.1 Historical precedents</h3>
+        <h3 data-i18n="about.s4.1.title">4.1 Historical precedents</h3>
 
         <div class="trust-precedent">
-          <p class="trust-precedent-title">Dawes Plan (1924) and Young Plan (1929) - annuity-backed reconstruction finance</p>
-          <p>Following Germany's default on WWI reparations in 1923, the Dawes Committee restructured the obligation into long-term annuities backed by German railway receipts, industrial bonds, and a first-charge on the national budget. A Reparations Agent (S. Parker Gilbert) was given access to German revenue streams and authority to issue bonds on international capital markets backed by those streams. Germany raised approximately USD 800m in foreign loans in 1924&#8211;29 on this basis - funds that financed industrial reconstruction - while the reparations annuity was paid from operating revenues rather than from a lump sum Germany could never have assembled.</p>
-          <p>The Young Plan (1929) commercialised the structure further: Germany issued bonds on international markets directly, and the Bank for International Settlements - established simultaneously - acted as trustee. The BIS's existence is itself a legacy of this annuity-backed structure.</p>
-          <p><strong>Key lesson:</strong> annuity-based structures allow reconstruction to proceed before the underlying liability is politically resolved. The creditor receives a flow; the debtor finances reconstruction from the same asset that generates the flow. Lump-sum settlement is not a prerequisite for productive use of the liability.</p>
+          <p data-i18n="about.s4.1.dawes.title" class="trust-precedent-title">Dawes Plan (1924) and Young Plan (1929) - annuity-backed reconstruction finance</p>
+          <p data-i18n="about.s4.1.dawes.p1">Following Germany's default on WWI reparations in 1923, the Dawes Committee restructured the obligation into long-term annuities backed by German railway receipts, industrial bonds, and a first-charge on the national budget. A Reparations Agent (S. Parker Gilbert) was given access to German revenue streams and authority to issue bonds on international capital markets backed by those streams. Germany raised approximately USD 800m in foreign loans in 1924&#8211;29 on this basis - funds that financed industrial reconstruction - while the reparations annuity was paid from operating revenues rather than from a lump sum Germany could never have assembled.</p>
+          <p data-i18n="about.s4.1.dawes.p2">The Young Plan (1929) commercialised the structure further: Germany issued bonds on international markets directly, and the Bank for International Settlements - established simultaneously - acted as trustee. The BIS's existence is itself a legacy of this annuity-backed structure.</p>
+          <p data-i18n="about.s4.1.dawes.p3"><strong>Key lesson:</strong> annuity-based structures allow reconstruction to proceed before the underlying liability is politically resolved. The creditor receives a flow; the debtor finances reconstruction from the same asset that generates the flow. Lump-sum settlement is not a prerequisite for productive use of the liability.</p>
         </div>
 
         <div class="trust-precedent">
-          <p class="trust-precedent-title">Marshall Plan (1948&#8211;51) - conditioned multi-year disbursement</p>
-          <p>The European Recovery Program disbursed USD 13.3bn (approximately USD 160bn in 2024 terms) across 16 European countries in four annual tranches from 1948 to 1952. Critically, it was not a lump-sum transfer but a multi-year availability commitment: recipient countries knew the quantum and schedule of disbursements in advance, which allowed investment planning, procurement pipelines, and counterpart budget allocations to be established years ahead of actual receipt.</p>
-          <p>The programme was conditioned on two things: economic policy reform (the OEEC coordination mechanism, predecessor to the OECD) and trade liberalisation among recipients. The combination of conditioned disbursement and multi-year commitment is the structural feature that distinguished the Marshall Plan from both the unconditional reparations transfers that preceded WWII and the debt rescheduling that followed it.</p>
-          <p><strong>Key lesson:</strong> a known, committed, multi-year disbursement schedule is more useful to reconstruction planners than either a large uncertain lump sum or a series of ad hoc tranches. The EU Facility for Ukraine reproduces this structure with its EUR 50bn seven-year envelope and annual milestone-based tranches. [<code>EU_FACILITY</code>]</p>
+          <p data-i18n="about.s4.1.marshall.title" class="trust-precedent-title">Marshall Plan (1948&#8211;51) - conditioned multi-year disbursement</p>
+          <p data-i18n="about.s4.1.marshall.p1">The European Recovery Program disbursed USD 13.3bn (approximately USD 160bn in 2024 terms) across 16 European countries in four annual tranches from 1948 to 1952. Critically, it was not a lump-sum transfer but a multi-year availability commitment: recipient countries knew the quantum and schedule of disbursements in advance, which allowed investment planning, procurement pipelines, and counterpart budget allocations to be established years ahead of actual receipt.</p>
+          <p data-i18n="about.s4.1.marshall.p2">The programme was conditioned on two things: economic policy reform (the OEEC coordination mechanism, predecessor to the OECD) and trade liberalisation among recipients. The combination of conditioned disbursement and multi-year commitment is the structural feature that distinguished the Marshall Plan from both the unconditional reparations transfers that preceded WWII and the debt rescheduling that followed it.</p>
+          <p data-i18n="about.s4.1.marshall.p3"><strong>Key lesson:</strong> a known, committed, multi-year disbursement schedule is more useful to reconstruction planners than either a large uncertain lump sum or a series of ad hoc tranches. The EU Facility for Ukraine reproduces this structure with its EUR 50bn seven-year envelope and annual milestone-based tranches. [<code>EU_FACILITY</code>]</p>
         </div>
 
         <div class="trust-precedent">
-          <p class="trust-precedent-title">UN Compensation Commission (1991&#8211;2022) - flow-based levy mechanism</p>
-          <p>The UNCC administered Iraq's reparations to Kuwait and other claimants through a levy on Iraqi oil export revenues, initially set at 30% of proceeds under the UN Oil-for-Food Programme. Over 31 years the Commission adjudicated 2.68 million claims and disbursed approximately USD 52.4bn. The final Iraqi payment was made in February 2022.</p>
-          <p>The UNCC mechanism demonstrated three things directly relevant to Ukraine. First, a percentage-of-revenue levy is more practically recoverable over time than a demand for immediate lump-sum payment: Iraq could not have paid USD 52bn in 1991, but it could sustain a 25&#8211;30% levy across three decades. Second, a multilateral trustee with independent adjudication authority sitting under the UN Security Council provided sufficient legitimacy that claimants accepted the process rather than pursuing parallel tracks. Third, flow-based structures could in principle support front-loaded financing: annual levy receipts could have backed bonds issued against the projected 30-year revenue stream, had the political will existed.</p>
-          <p><strong>Key lesson:</strong> a flow-based mechanism - a percentage of a predictable revenue stream - proved more practically recoverable over time than a lump-sum demand. For Ukraine, the analogous stream is the interest accruing on frozen Russian sovereign reserves, with principal seizure as a step-up scenario.</p>
+          <p data-i18n="about.s4.1.uncc.title" class="trust-precedent-title">UN Compensation Commission (1991&#8211;2022) - flow-based levy mechanism</p>
+          <p data-i18n="about.s4.1.uncc.p1">The UNCC administered Iraq's reparations to Kuwait and other claimants through a levy on Iraqi oil export revenues, initially set at 30% of proceeds under the UN Oil-for-Food Programme. Over 31 years the Commission adjudicated 2.68 million claims and disbursed approximately USD 52.4bn. The final Iraqi payment was made in February 2022.</p>
+          <p data-i18n="about.s4.1.uncc.p2">The UNCC mechanism demonstrated three things directly relevant to Ukraine. First, a percentage-of-revenue levy is more practically recoverable over time than a demand for immediate lump-sum payment: Iraq could not have paid USD 52bn in 1991, but it could sustain a 25&#8211;30% levy across three decades. Second, a multilateral trustee with independent adjudication authority sitting under the UN Security Council provided sufficient legitimacy that claimants accepted the process rather than pursuing parallel tracks. Third, flow-based structures could in principle support front-loaded financing: annual levy receipts could have backed bonds issued against the projected 30-year revenue stream, had the political will existed.</p>
+          <p data-i18n="about.s4.1.uncc.p3"><strong>Key lesson:</strong> a flow-based mechanism - a percentage of a predictable revenue stream - proved more practically recoverable over time than a lump-sum demand. For Ukraine, the analogous stream is the interest accruing on frozen Russian sovereign reserves, with principal seizure as a step-up scenario.</p>
         </div>
       </div>
 
       <!-- 4.2 GPFG parallel -->
       <div class="about-subsection">
-        <h3>4.2 The sovereign wealth fund parallel - Norway's Government Pension Fund Global</h3>
-        <p>Norway's GPFG is the closest structural analogue to a Ukraine Reconstruction Trust. The Fund holds approximately USD 1.6 trillion in assets (2024) derived from North Sea oil revenues, governed under a rule that limits annual drawdowns to the expected real return - initially 4%, revised to approximately 3% of fund market value. Annual parliamentary appropriations may not exceed this limit except in extraordinary circumstances. The rule creates a fund that can deliver a predictable annual disbursement without depleting the corpus.</p>
-        <p>The structural parallel: a corpus derived from a windfall asset (frozen Russian reserves in place of oil revenues), governed under a drawdown rule (2.5%&#8211;5.0% depending on political will), converting the corpus into an annual availability payment that is known, predictable, and schedulable. This is precisely the feature that Marshall Plan experience shows is most valuable to reconstruction planners: not the size of the transfer, but its predictability.</p>
-        <p>The GPFG parallel also illustrates the governance requirement. Norway's rule works because it is legislated, administered by an independent manager (Norges Bank Investment Management), and subject to annual parliamentary scrutiny. A Ukraine Trust would require analogous governance - multilateral trusteeship, independent management, and regular public reporting - to provide the credibility on which institutional investors would rely when financing reconstruction projects against anticipated Trust disbursements.</p>
+        <h3 data-i18n="about.s4.2.title">4.2 The sovereign wealth fund parallel - Norway's Government Pension Fund Global</h3>
+        <p data-i18n="about.s4.2.p1">Norway's GPFG is the closest structural analogue to a Ukraine Reconstruction Trust. The Fund holds approximately USD 1.6 trillion in assets (2024) derived from North Sea oil revenues, governed under a rule that limits annual drawdowns to the expected real return - initially 4%, revised to approximately 3% of fund market value. Annual parliamentary appropriations may not exceed this limit except in extraordinary circumstances. The rule creates a fund that can deliver a predictable annual disbursement without depleting the corpus.</p>
+        <p data-i18n="about.s4.2.p2">The structural parallel: a corpus derived from a windfall asset (frozen Russian reserves in place of oil revenues), governed under a drawdown rule (2.5%&#8211;5.0% depending on political will), converting the corpus into an annual availability payment that is known, predictable, and schedulable. This is precisely the feature that Marshall Plan experience shows is most valuable to reconstruction planners: not the size of the transfer, but its predictability.</p>
+        <p data-i18n="about.s4.2.p3">The GPFG parallel also illustrates the governance requirement. Norway's rule works because it is legislated, administered by an independent manager (Norges Bank Investment Management), and subject to annual parliamentary scrutiny. A Ukraine Trust would require analogous governance - multilateral trusteeship, independent management, and regular public reporting - to provide the credibility on which institutional investors would rely when financing reconstruction projects against anticipated Trust disbursements.</p>
       </div>
 
       <!-- 4.3 Mechanism as modelled -->
       <div class="about-subsection">
-        <h3>4.3 The Trust mechanism as modelled on uVidNova</h3>
+        <h3 data-i18n="about.s4.3.title">4.3 The Trust mechanism as modelled on uVidNova</h3>
 
         <table>
-          <thead><tr><th>Parameter</th><th>Value / assumption</th><th>Source / basis</th></tr></thead>
+          <thead><tr><th data-i18n="about.s4.3.table.th1">Parameter</th><th data-i18n="about.s4.3.table.th2">Value / assumption</th><th data-i18n="about.s4.3.table.th3">Source / basis</th></tr></thead>
           <tbody>
             <tr>
-              <td><strong>Corpus</strong></td>
-              <td>Frozen Russian sovereign reserves placed under international trusteeship. Central estimate: USD 280&#8211;300bn principal. Platform default scenario: USD 50bn ERA proceeds only (G7 ERA loan on accrued interest).</td>
-              <td>G7 ERA agreement; public reporting on immobilised Euroclear holdings. [<code>EU_FACILITY</code>]</td>
+              <td data-i18n="about.s4.3.td.corpus_name"><strong>Corpus</strong></td>
+              <td data-i18n="about.s4.3.td.corpus_val">Frozen Russian sovereign reserves placed under international trusteeship. Central estimate: USD 280&#8211;300bn principal. Platform default scenario: USD 50bn ERA proceeds only (G7 ERA loan on accrued interest).</td>
+              <td data-i18n="about.s4.3.td.corpus_src">G7 ERA agreement; public reporting on immobilised Euroclear holdings. [<code>EU_FACILITY</code>]</td>
             </tr>
             <tr>
-              <td><strong>Drawdown rate</strong></td>
-              <td>2.5%&#8211;5.0% of corpus per annum. Default: 4.0%.</td>
-              <td>Calibrated against GPFG drawdown rule and UNCC levy precedent.</td>
+              <td data-i18n="about.s4.3.td.drawdown_name"><strong>Drawdown rate</strong></td>
+              <td data-i18n="about.s4.3.td.drawdown_val">2.5%&#8211;5.0% of corpus per annum. Default: 4.0%.</td>
+              <td data-i18n="about.s4.3.td.drawdown_src">Calibrated against GPFG drawdown rule and UNCC levy precedent.</td>
             </tr>
             <tr>
-              <td><strong>Annual availability payment</strong></td>
-              <td><code>corpus &#215; drawdown_pct &#215; (1 &#8722; operating_cost_pct)</code>. At USD 286bn corpus, 4.0% drawdown, 0.1% operating cost: approximately USD 11.4bn/year.</td>
-              <td>Modelling construct. Formula in <code>data/trust/trust_config.json</code>.</td>
+              <td data-i18n="about.s4.3.td.ap_name"><strong>Annual availability payment</strong></td>
+              <td data-i18n="about.s4.3.td.ap_val"><code>corpus &#215; drawdown_pct &#215; (1 &#8722; operating_cost_pct)</code>. At USD 286bn corpus, 4.0% drawdown, 0.1% operating cost: approximately USD 11.4bn/year.</td>
+              <td data-i18n="about.s4.3.td.ap_src">Modelling construct. Formula in <code>data/trust/trust_config.json</code>.</td>
             </tr>
             <tr>
-              <td><strong>Nominal yield on corpus</strong></td>
-              <td>4.0% (ECB AAA-rated euro-area sovereign average, 5-year duration, 2026-Q1 vintage).</td>
-              <td><code>data/trust/trust_config.json</code>. Source: ECB yield curve data.</td>
+              <td data-i18n="about.s4.3.td.return_name"><strong>Nominal yield on corpus</strong></td>
+              <td data-i18n="about.s4.3.td.return_val">4.0% (ECB AAA-rated euro-area sovereign average, 5-year duration, 2026-Q1 vintage).</td>
+              <td data-i18n="about.s4.3.td.return_src"><code>data/trust/trust_config.json</code>. Source: ECB yield curve data.</td>
             </tr>
             <tr>
-              <td><strong>Use of availability payments</strong></td>
-              <td>Annual Trust payments service concessional debt drawn to fund reconstruction projects in the current period, rather than waiting for political resolution of the lump-sum reparations claim.</td>
-              <td>Mechanism design; informed by UNCC and Dawes Plan precedents.</td>
+              <td data-i18n="about.s4.3.td.use_name"><strong>Use of availability payments</strong></td>
+              <td data-i18n="about.s4.3.td.use_val">Annual Trust payments service concessional debt drawn to fund reconstruction projects in the current period, rather than waiting for political resolution of the lump-sum reparations claim.</td>
+              <td data-i18n="about.s4.3.td.use_src">Mechanism design; informed by UNCC and Dawes Plan precedents.</td>
             </tr>
             <tr>
-              <td><strong>Financing multiplier</strong></td>
-              <td>USD 1 of annual Trust availability supports approximately USD 5 of upfront project financing via concessional debt (at 5.0% coupon over 25 years with 1.25 DSCR). Sector-specific parameters in <code>data/availability_payment_params.json</code>.</td>
-              <td>Standard project-finance sizing at sector-specific coupon rates. [<code>EBRD_CASE</code>]</td>
+              <td data-i18n="about.s4.3.td.multiplier_name"><strong>Financing multiplier</strong></td>
+              <td data-i18n="about.s4.3.td.multiplier_val">USD 1 of annual Trust availability supports approximately USD 5 of upfront project financing via concessional debt (at 5.0% coupon over 25 years with 1.25 DSCR). Sector-specific parameters in <code>data/availability_payment_params.json</code>.</td>
+              <td data-i18n="about.s4.3.td.multiplier_src">Standard project-finance sizing at sector-specific coupon rates. [<code>EBRD_CASE</code>]</td>
             </tr>
           </tbody>
         </table>
 
-        <p>The annuity arithmetic illustrates why the Trust structure matters. A 4% drawdown on USD 286bn equals approximately USD 11.4bn per year - a contracted annual stream, unlike the uncertain and politically fraught prospect of a lump-sum settlement. At a 5&#215; financing multiplier, that stream supports approximately USD 57bn in reconstruction investment per year without requiring any political agreement on the total reparations amount.</p>
-        <p>In the current platform default (proceeds only, pre-armistice), the ERA envelope is approximately USD 50bn total - a one-time financing against accrued interest, not an annual stream. The principal-seizure scenario (USD 280&#8211;300bn corpus) is what unlocks the annuity logic and its financing multiplier. Users can toggle between these scenarios in the Finance It tool.</p>
+        <p data-i18n="about.s4.3.p1">The annuity arithmetic illustrates why the Trust structure matters. A 4% drawdown on USD 286bn equals approximately USD 11.4bn per year - a contracted annual stream, unlike the uncertain and politically fraught prospect of a lump-sum settlement. At a 5&#215; financing multiplier, that stream supports approximately USD 57bn in reconstruction investment per year without requiring any political agreement on the total reparations amount.</p>
+        <p data-i18n="about.s4.3.p2">In the current platform default (proceeds only, pre-armistice), the ERA envelope is approximately USD 50bn total - a one-time financing against accrued interest, not an annual stream. The principal-seizure scenario (USD 280&#8211;300bn corpus) is what unlocks the annuity logic and its financing multiplier. Users can toggle between these scenarios in the Finance It tool.</p>
       </div>
 
       <!-- 4.4 Trust disclaimer -->
       <div class="about-subsection">
-        <h3>4.4 Disclaimer - Trust mechanism</h3>
+        <h3 data-i18n="about.s4.4.title">4.4 Disclaimer - Trust mechanism</h3>
         <div class="disclaimer-box">
-          <p>The Reconstruction Trust mechanism described on this platform is a <strong>modelling construct based on historical precedents and current legal proposals</strong>. It does not reflect confirmed government policy, a concluded international agreement, or any specific legislative or judicial outcome regarding frozen Russian sovereign assets.</p>
-          <p>The legality, enforceability, and quantum of any reparations claim by Ukraine against the Russian Federation remain contested in international law. The platform takes no position on these legal questions. Trust corpus and availability-payment figures are scenario assumptions for financing-structure modelling, not forecasts or legal assessments.</p>
-          <p>Users incorporating Trust mechanism assumptions into transaction models, investment memoranda, or public communications should make clear the conditional and illustrative nature of these figures.</p>
+          <p data-i18n="about.s4.4.disclaimer.p1">The Reconstruction Trust mechanism described on this platform is a <strong>modelling construct based on historical precedents and current legal proposals</strong>. It does not reflect confirmed government policy, a concluded international agreement, or any specific legislative or judicial outcome regarding frozen Russian sovereign assets.</p>
+          <p data-i18n="about.s4.4.disclaimer.p2">The legality, enforceability, and quantum of any reparations claim by Ukraine against the Russian Federation remain contested in international law. The platform takes no position on these legal questions. Trust corpus and availability-payment figures are scenario assumptions for financing-structure modelling, not forecasts or legal assessments.</p>
+          <p data-i18n="about.s4.4.disclaimer.p3">Users incorporating Trust mechanism assumptions into transaction models, investment memoranda, or public communications should make clear the conditional and illustrative nature of these figures.</p>
         </div>
       </div>
 
-      <a href="#top" class="about-back-to-top">Back to top &#8593;</a>
+      <a href="#top" class="about-back-to-top" data-i18n="about.back_to_top">Back to top &#8593;</a>
     </section>
 
     <!-- ════════════════════════════════════════════════════════════════════
          5. DISCLAIMER
     ═════════════════════════════════════════════════════════════════════════ -->
     <section class="about-section" id="disclaimer" aria-labelledby="disclaimer-title">
-      <h2 class="about-section-title" id="disclaimer-title">5. Disclaimer</h2>
+      <h2 class="about-section-title" id="disclaimer-title" data-i18n="about.s5.title">5. Disclaimer</h2>
 
       <div class="disclaimer-box">
-        <p><strong>Cost and financing-structure estimates.</strong> Cost and financing-structure figures on this platform are estimates derived from published unit-cost benchmarks (RDNA5, KSE Institute) and named comparable Ukrainian precedents. They are not guarantees, not procurement quotes, and not a substitute for transaction-level due diligence. Actual project costs will depend on scope, procurement, timing, site conditions, contractor market conditions, and the political and security environment at the time of execution.</p>
+        <p data-i18n="about.s5.p1"><strong>Cost and financing-structure estimates.</strong> Cost and financing-structure figures on this platform are estimates derived from published unit-cost benchmarks (RDNA5, KSE Institute) and named comparable Ukrainian precedents. They are not guarantees, not procurement quotes, and not a substitute for transaction-level due diligence. Actual project costs will depend on scope, procurement, timing, site conditions, contractor market conditions, and the political and security environment at the time of execution.</p>
 
-        <p><strong>Re-damaged assets.</strong> Assets with <code>re_damage_count &#8805; 2</code> are flagged with a warning indicator on the map and in the asset detail page. This is a <strong>material investor-information field</strong>: re-damage events affect insurance pricing, schedule risk, and the case for hardened build-back-better designs. Re-damaged assets are not hidden or downweighted - they are documented with full transparency because suppressing this information would undermine the platform's purpose.</p>
+        <p data-i18n="about.s5.p2"><strong>Re-damaged assets.</strong> Assets with <code>re_damage_count &#8805; 2</code> are flagged with a warning indicator on the map and in the asset detail page. This is a <strong>material investor-information field</strong>: re-damage events affect insurance pricing, schedule risk, and the case for hardened build-back-better designs. Re-damaged assets are not hidden or downweighted - they are documented with full transparency because suppressing this information would undermine the platform's purpose.</p>
 
-        <p><strong>Occupied and frontline-adjacent assets.</strong> Assets classified as <em>occupied</em> or <em>frontline-adjacent</em> are documented in the register as pipeline only. They are excluded from the default map view and from aggregate cost and financing-capacity figures. The Rebuildability filter exposes them for planning purposes. No reconstruction finance deployment is modelled for these assets in current conditions.</p>
+        <p data-i18n="about.s5.p3"><strong>Occupied and frontline-adjacent assets.</strong> Assets classified as <em>occupied</em> or <em>frontline-adjacent</em> are documented in the register as pipeline only. They are excluded from the default map view and from aggregate cost and financing-capacity figures. The Rebuildability filter exposes them for planning purposes. No reconstruction finance deployment is modelled for these assets in current conditions.</p>
 
         <p><strong>Data vintage.</strong> RDNA5 is the February 2026 fifth edition, covering February 2022 to December 2025. The KSE "Russia Will Pay" tracker is updated periodically; figures cited reflect the version current at each asset record's <code>last_reviewed</code> date. No real-time damage feeds are used. This is a register, not a wire service.</p>
 
-        <p><strong>Independence.</strong> uVidNova is a not-for-profit platform. It does not receive fees from any financing institution, donor, or government body. It has no affiliation with the Ukrainian government, the World Bank, EBRD, EIB, or any other institution whose data it cites. Citations do not imply endorsement by those institutions.</p>
+        <p data-i18n="about.s5.p5"><strong>Independence.</strong> uVidNova is a not-for-profit platform. It does not receive fees from any financing institution, donor, or government body. It has no affiliation with the Ukrainian government, the World Bank, EBRD, EIB, or any other institution whose data it cites. Citations do not imply endorsement by those institutions.</p>
 
-        <p><strong>Corrections.</strong> If you identify a factual error, a missing source citation, a figure inconsistent with a named reference, or an asset that should be in the register, use the Feedback button on the map page. Corrections are reviewed and committed as verified pull requests. All data is version-controlled and publicly auditable.</p>
+        <p data-i18n="about.s5.p6"><strong>Corrections.</strong> If you identify a factual error, a missing source citation, a figure inconsistent with a named reference, or an asset that should be in the register, use the Feedback button on the map page. Corrections are reviewed and committed as verified pull requests. All data is version-controlled and publicly auditable.</p>
       </div>
 
-      <p style="margin-top:1.25rem;font-size:0.85rem;color:var(--colour-text-muted);">
+      <p style="margin-top:1.25rem;font-size:0.85rem;color:var(--colour-text-muted);" data-i18n="about.s5.byline">
         uVidNova is built and maintained by <strong>Samir Asadov, CFA</strong>.
         For partnership enquiries from KSE analysts, EBRD investment officers, or policy researchers,
         please use the feedback form on the map page.
       </p>
 
-      <a href="#top" class="about-back-to-top">Back to top &#8593;</a>
+      <a href="#top" class="about-back-to-top" data-i18n="about.back_to_top">Back to top &#8593;</a>
     </section>
 
   </main>
@@ -749,9 +749,17 @@
     <span class="version-label">v0.2.7</span>
   </div>
   <script type="module">
-    import { initLangToggle } from '/js/lang.js';
+    import { initLangToggle, t } from '/js/lang.js';
     const btn = document.getElementById('langToggle');
     if (btn) initLangToggle(btn);
+    function applyI18n() {
+      for (const el of document.querySelectorAll('[data-i18n]')) {
+        const val = t(el.dataset.i18n);
+        if (val !== el.dataset.i18n) el.innerHTML = val;
+      }
+    }
+    applyI18n();
+    document.addEventListener('langChanged', applyI18n);
   </script>
 </body>
 </html>

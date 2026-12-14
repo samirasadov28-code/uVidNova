@@ -12,7 +12,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="uVidNova">
-  <meta name="app-version" content="0.7.0">
+  <meta name="app-version" content="0.7.1">
 
   <!-- Open Graph -->
   <meta property="og:type"        content="website">
@@ -229,7 +229,7 @@
       </p>
       <div class="landing-actions">
         <button class="lang-toggle landing-lang-toggle" id="landingLangToggle" aria-label="Switch language">🇺🇦 Українська</button>
-        <span class="landing-version">v0.7.3</span>
+        <span class="landing-version">v0.7.4</span>
         <button class="landing-force-reload" id="landingForceReload" title="Clear cache and reload latest version">↻ Force update</button>
       </div>
       <div class="landing-legal">
@@ -467,7 +467,7 @@
       <!-- Right: About + lang toggle -->
       <nav class="site-nav">
         <a href="/about.html" class="nav-link" data-page="about" data-i18n="nav.methodology">About</a>
-        <a href="/privacy" class="nav-link" data-page="privacy" style="font-size:0.72rem;opacity:0.7;">Privacy</a>
+        <a data-i18n="nav.privacy" href="/privacy" class="nav-link" data-page="privacy" style="font-size:0.72rem;opacity:0.7;">Privacy</a>
         <button class="lang-toggle" id="langToggle" aria-label="Switch language">🇺🇦 Українська</button>
       </nav>
     </div>
@@ -603,11 +603,11 @@
 
   <!-- ── War-mode occupation legend ───────────────────────────────────────── -->
   <div class="war-legend" id="warLegend" hidden>
-    <div class="war-legend-title">Conflict status (2024–25)</div>
-    <div class="war-legend-row"><span class="war-legend-swatch" style="background:#3d0000;border:2px solid #cc0000"></span>Crimea - Russian-controlled</div>
-    <div class="war-legend-row"><span class="war-legend-swatch" style="background:#5a0800;border:2px solid #cc2200"></span>Luhansk - largely Russian-controlled</div>
-    <div class="war-legend-row"><span class="war-legend-swatch" style="background:#7a1e08;border:2px dashed #cc4400"></span>Donetsk · Zaporizhzhia · Kherson - contested</div>
-    <div class="war-legend-note">Frontline indicative only.</div>
+    <div data-i18n="bar.legend.title" class="war-legend-title">Conflict status (2024–25)</div>
+    <div class="war-legend-row"><span data-i18n="bar.legend.crimea" class="war-legend-swatch" style="background:#3d0000;border:2px solid #cc0000"></span>Crimea - Russian-controlled</div>
+    <div class="war-legend-row"><span data-i18n="bar.legend.luhansk" class="war-legend-swatch" style="background:#5a0800;border:2px solid #cc2200"></span>Luhansk - largely Russian-controlled</div>
+    <div class="war-legend-row"><span data-i18n="bar.legend.donetsk" class="war-legend-swatch" style="background:#7a1e08;border:2px dashed #cc4400"></span>Donetsk · Zaporizhzhia · Kherson - contested</div>
+    <div data-i18n="bar.legend.note" class="war-legend-note">Frontline indicative only.</div>
   </div>
 
 
