@@ -108,7 +108,7 @@
           "minItems": 1,
           "items": {
             "type": "string",
-            "enum": ["KSE", "UN_OCHA", "UA_MoH", "UA_MoE", "UA_MoD", "BELLINGCAT", "CIR", "ACLED", "eRECOVERY", "EBRD", "EU", "REUTERS", "AP", "BBC", "KYIV_INDEPENDENT", "UA_GOV", "HUMAN_RIGHTS_WATCH", "AMNESTY"]
+            "enum": ["KSE", "UN_OCHA", "UA_MoH", "UA_MoE", "UA_MoD", "BELLINGCAT", "CIR", "ACLED", "eRECOVERY", "EBRD", "EU", "REUTERS", "AP", "BBC", "KYIV_INDEPENDENT", "UA_GOV", "HUMAN_RIGHTS_WATCH", "AMNESTY", "PRESS", "UNOSAT", "UNESCO", "UNICEF", "IEA", "MSF"]
           }
         },
         "evidence_sources": {
@@ -186,6 +186,10 @@
         "code_compliant": { "$ref": "#/$defs/financing_stack" },
         "build_back_better": { "$ref": "#/$defs/financing_stack" }
       }
+    },
+    "cost_benchmark": {
+      "type": "string",
+      "description": "Free-text citation of the benchmark source the cost_paths were calibrated against (e.g. RDNA3/RDNA4 sector ratios)."
     },
     "reparations_layer": { "$ref": "#/$defs/reparations_layer" },
     "donor_pathway": {

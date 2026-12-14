@@ -10,6 +10,7 @@
     "required": [
       "asset_type",
       "physical_unit",
+      "primary_spec_field",
       "usd_per_unit_low",
       "usd_per_unit_central",
       "usd_per_unit_high",
@@ -26,6 +27,11 @@
       "physical_unit": {
         "type": "string",
         "description": "Unit of the physical quantity (m2, MW, km, beds, units, etc.)."
+      },
+      "primary_spec_field": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+$",
+        "description": "Key in an asset's physical_specs that supplies the physical quantity for this asset_type (e.g. installed_capacity_mw). Read by compute-costs.js, cost-calculator.js and retrieval.js."
       },
       "usd_per_unit_low": {
         "type": "number",

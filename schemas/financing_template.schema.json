@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://uvidnova.org/schemas/financing_template.schema.json",
   "title": "uVidNova Financing Template",
-  "description": "Array of standard capital-stack templates keyed by sector_group × reconstruction path. Twelve tranche layers per the Ukraine post-war 13-tranche financing taxonomy (reparations_availability_pct is asset-level only). Sum of tranches.*.central must equal 100 (enforced by validate-all.js). pri_wrap is a credit enhancement, not part of the sum.",
+  "description": "Array of standard capital-stack templates keyed by sector_group × reconstruction path. Tranche layers follow the Ukraine post-war 13-tranche financing taxonomy (reparations_availability_pct is asset-level only); commercial debt may be given as one aggregate commercial_debt_pct or split into commercial_bank_debt_pct + institutional_debt_pct, and eca_pct is optional. Sum of tranches.*.central must equal 100 (enforced by validate-all.js). pri_wrap is a credit enhancement, not part of the sum.",
   "type": "array",
   "minItems": 1,
   "items": {
@@ -26,6 +26,8 @@
       "sector_group": {
         "type": "string",
         "enum": [
+          "social_infrastructure",
+          "housing",
           "healthcare",
           "education",
           "heritage_and_culture",
@@ -55,13 +57,14 @@
           "first_loss_pct",
           "concessional_pct",
           "senior_ifi_pct",
-          "eca_pct",
           "dfi_equity_pct",
           "public_equity_pct",
           "diaspora_pct",
-          "commercial_bank_debt_pct",
-          "institutional_debt_pct",
           "private_equity_pct"
+        ],
+        "anyOf": [
+          { "required": ["commercial_debt_pct"] },
+          { "required": ["commercial_bank_debt_pct", "institutional_debt_pct"] }
         ],
         "additionalProperties": false,
         "properties": {
@@ -70,11 +73,12 @@
           "first_loss_pct":           { "$ref": "#/$defs/tranche_range" },
           "concessional_pct":         { "$ref": "#/$defs/tranche_range" },
           "senior_ifi_pct":           { "$ref": "#/$defs/tranche_range" },
-          "eca_pct":                  { "$ref": "#/$defs/tranche_range", "description": "Layer 6 — ECA buyer credit and direct lending." },
+          "eca_pct":                  { "$ref": "#/$defs/tranche_range", "description": "Layer 6 — ECA buyer credit and direct lending. Optional: templates that do not break out ECA omit it." },
           "dfi_equity_pct":           { "$ref": "#/$defs/tranche_range" },
           "public_equity_pct":        { "$ref": "#/$defs/tranche_range" },
           "diaspora_pct":             { "$ref": "#/$defs/tranche_range" },
-          "commercial_bank_debt_pct": { "$ref": "#/$defs/tranche_range", "description": "Layer 11 — syndicated bank loans." },
+          "commercial_debt_pct":      { "$ref": "#/$defs/tranche_range", "description": "Aggregate commercial debt (layers 11 + 12 combined). Use instead of the commercial_bank_debt_pct / institutional_debt_pct split when the template does not split them." },
+          "commercial_bank_debt_pct": { "$ref": "#/$defs/tranche_range", "description": "Layer 11 — syndicated bank loans. Use together with institutional_debt_pct, as an alternative to commercial_debt_pct." },
           "institutional_debt_pct":   { "$ref": "#/$defs/tranche_range", "description": "Layer 12 — life insurers, pension funds, infrastructure debt funds." },
           "private_equity_pct":       { "$ref": "#/$defs/tranche_range" }
         }
@@ -116,7 +120,8 @@
             "donor_interest_rate_subsidy",
             "mini_perm_with_institutional_takeout",
             "mezzanine_layer",
-            "mezzanine"
+            "mezzanine",
+            "ppp_concession"
           ]
         }
       },

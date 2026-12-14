@@ -19,7 +19,10 @@
     "incident_type": "ground_combat",
     "destruction_level": "severe",
     "re_damage_count": 2,
-    "verified_by": [],
+    "verified_by": [
+      "KSE",
+      "UN_OCHA"
+    ],
     "evidence_sources": [
       {
         "title": "KSE Ukraine damage assessment — Mykolaiv water crisis",
