@@ -1070,6 +1070,8 @@ function renderMarkers() {
   if (mapViewMode === 'ukraine') {
     updateAssetCount(0);
     renderAssetList([]);
+    // Clear totals from the previous view so they cannot go stale
+    renderAggregation(document.getElementById('aggPanel'), computeAggregation([]));
     return;
   }
 
@@ -1077,6 +1079,8 @@ function renderMarkers() {
   if (mapViewMode === 'development') {
     updateAssetCount(0);
     renderAssetList([]);
+    // Clear totals from the previous view so they cannot go stale
+    renderAggregation(document.getElementById('aggPanel'), computeAggregation([]));
     return;
   }
 
@@ -1148,6 +1152,33 @@ function renderAssetList(assets) {
   if (!list) return;
 
   list.innerHTML = '';
+
+  if (assets.length === 0) {
+    const empty = document.createElement('div');
+    empty.className = 'agg-empty';
+    const msg = t('agg.no_assets');
+    empty.textContent = msg && msg !== 'agg.no_assets'
+      ? msg
+      : 'No assets match current filters.';
+    list.appendChild(empty);
+    // Filters only drive the Damaged view, so only offer Reset there.
+    // Reuse the existing Reset button so chip state stays in sync.
+    if (mapViewMode === 'damaged') {
+      const resetBtn = document.createElement('button');
+      resetBtn.type = 'button';
+      resetBtn.className = 'reset-filters-btn';
+      const resetLabel = t('filter.reset');
+      resetBtn.textContent = resetLabel && resetLabel !== 'filter.reset'
+        ? resetLabel
+        : 'Reset';
+      resetBtn.addEventListener('click', () => {
+        document.getElementById('resetFilters')?.click();
+      });
+      empty.appendChild(document.createElement('br'));
+      empty.appendChild(resetBtn);
+    }
+    return;
+  }
 
   const assessed    = assets.filter(a => a.reporting_status !== 'not_yet_assessed');
   const notAssessed = assets.filter(a => a.reporting_status === 'not_yet_assessed');
