@@ -19,6 +19,10 @@ function rebuildabilityLabel(key) {
 // ── Compute ───────────────────────────────────────────────────────────────────
 
 export function computeAggregation(assets) {
+  // Not-yet-assessed assets have no cost baseline and are excluded from
+  // the "assets shown" count, so exclude them here too - otherwise the
+  // sector/rebuildability/oblast counts sum to more than that count.
+  assets = assets.filter(a => a.reporting_status !== 'not_yet_assessed');
   let totalUSD = 0;
   const bySector        = {};
   const byRebuildability = {};
